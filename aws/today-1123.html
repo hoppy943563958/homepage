@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/23）</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/23）</h1>
+  <p>今天两场：先做 8 题弱项加练，成绩 5/8（机制闭环才计过）；再按考试形态做 65 题模拟，60 对 5 错。本套 65 题全部计分。这是等权练习分，不能换算成官方 100–1000 的量表分。用它预测官方分数的参考价值是 0%；诊断价值大约八成。考试日期按本人说明为 11 月 26 日。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">模拟计分</div><div class="v">60/65</div></div>
+  <div class="metric"><div class="k">模拟错误</div><div class="v">5 题</div></div>
+  <div class="metric"><div class="k">加练</div><div class="v">5/8</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 3 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">先看结论</div>
+  CloudFront、Global Accelerator、根用户 MFA、GuardDuty / Inspector / Macie 在模拟里都选对了。没过关的集中在存储和位置：托管 RDS 与自管 EC2、EBS 与 EFS、S3 生命周期与 RDS、可用区与边缘位置；安全组能选到，却配上了网络 ACL。早上加练里 NAT 和 CloudFront / Global Accelerator 还错过，安全组机制也写不出来。60/65 不能证明已经到了官方 700 分。
+</div>
+<p><a href="today-1122.html" style="color:var(--accent)">11/22 模拟 52/65</a> · <a href="today-1121.html" style="color:var(--accent)">11/21 模拟 56/64</a> · <a href="today-1120-mock.html" style="color:var(--accent)">11/20 模拟 56/65</a> · <a href="mistakes.html" style="color:var(--accent)">错题归档</a> · <a href="today.html" style="color:var(--accent)">11/19 滚动 30 题</a></p>
+
+<h2>和真实考试差在哪</h2>
+<p>官方说明来自 <a href="https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html" style="color:var(--accent)">CLF-C02 考试指南</a> 和 <a href="https://aws.amazon.com/certification/policies/after-testing/" style="color:var(--accent)">考后政策</a>：65 题、90 分钟；其中 50 题计分、15 题不计分且不作标记；题型包括单选和多选，多选会标明要选几个；成绩是 100–1000 的量表分，及格 700，换算公式不公开；四个域按计分题加权，不必每个域都单独及格。未答的计分题按错计，猜错没有额外扣分。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>项目</th><th>真实考试</th><th>今天这套</th><th>差距</th></tr></thead>
+<tbody>
+<tr><td>题量</td><td>65 题（50 计分 + 15 不计分且不作标记）</td><td>65 题全部计分</td><td>无法知道真考哪 15 题不计分，60/65 不能换算成 700 分</td></tr>
+<tr><td>题型</td><td>单选 + 多选，并标明要选几个</td><td>含多选，且标明数量</td><td>不能复刻官方原题和量表难度</td></tr>
+<tr><td>计分</td><td>量表分 100–1000，及格 700，换算公式不公开</td><td>等权练习分</td><td>只能用来查漏洞，不能报一个官方分。预测官方分数的参考价值是 0%</td></tr>
+<tr><td>施测方式</td><td>提交前可以返回、标记和改答案；限时 90 分钟</td><td>对话逐题推进，未严格卡 90 分钟</td><td>节奏和可回看体验不同</td></tr>
+</tbody>
+</table></div>
+
+<h2>11/23 加练（5/8）</h2>
+<p>机制闭环才计过。第 1、3、5、6、8 题过关；第 2、4 题选错；第 7 题选项对但机制未闭环，不计过。</p>
+<div class="card"><div><span class="qnum">加练 Q2</span> 你选 C，正解 B</div><p>私有子网要出站下载补丁、又不接受互联网直接连入，应在公有子网部署 NAT Gateway。</p><p>不能靠再挂一个互联网网关让私有子网出站。</p></div>
+<div class="card"><div><span class="qnum">加练 Q4</span> 你选 C，正解 B</div><p>静态图片和 HTML 的全球就近缓存，应选 CloudFront。</p><p>把 Global Accelerator 的「全球 TCP/UDP、静态任播 IP」套到了缓存场景。</p></div>
+<div class="card"><div><span class="qnum">加练 Q7</span> 选项 B 对，机制未闭环</div><p>安全组有状态、作用在弹性网卡，入站放行后回程自动允许。</p><p>网络 ACL 无状态、作用在子网，回程必须另写规则。</p></div>
+
+<h2>模拟错的 5 题</h2>
+<div class="card"><div><span class="qnum">Q10</span> 你选 A+C，正解 A+B</div><p>要在弹性网卡上放行办公网 443、且回程自动允许，应使用安全组；安全组有状态，不必另写回程规则。</p><p>网络 ACL 作用在子网且无状态，不符合这题约束。多选全对才计分。</p></div>
+<div class="card"><div><span class="qnum">Q15</span> 你选 A，正解 B</div><p>要 AWS 负责底层补丁和多可用区故障转移的托管关系库，应选 Amazon RDS。</p><p>在 EC2 上自管 MySQL，补丁和故障转移都要自己做。</p></div>
+<div class="card"><div><span class="qnum">Q37</span> 你选 A，正解 B</div><p>单块磁盘挂到一台 EC2 做块存储，应选 Amazon EBS。</p><p>EFS 是多实例 NFS 共享文件系统。</p></div>
+<div class="card"><div><span class="qnum">Q47</span> 你选 D，正解 B</div><p>对象存储并按生命周期自动转入更低成本存储类，应选 Amazon S3。</p><p>RDS 是关系型数据库，不管对象生命周期。</p></div>
+<div class="card"><div><span class="qnum">Q49</span> 你选 A，正解 B</div><p>同一区域内互不共享单点故障的隔离位置，是可用区（Availability Zone）。</p><p>边缘位置用于就近缓存等内容分发，不是可用区。</p></div>
+
+<h2>反复出错的点，以及对应情境图</h2>
+<div class="scenario"><div class="cap">安全组 ↔ 网络 ACL · 回潮。11/22 模拟 Q6 后，今天加练 Q7 选项对但写不出机制；模拟 Q10 选了安全组，却配上了网络 ACL。安全组有状态、作用在弹性网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝，回程要另写规则。</div><img src="img/scenarios/38-sg-vs-nacl.jpg" alt="安全组有状态、作用在网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝"/></div>
+<div class="scenario"><div class="cap">托管 RDS ≠ EC2 自管库 · 新错。模拟 Q15 要把底层补丁和多 AZ 故障转移交给 AWS，选成了在 EC2 上自管 MySQL。</div><img src="img/scenarios/44-rds-vs-ec2-mysql.jpg" alt="要 AWS 负责底层补丁和多 AZ 故障转移，选 RDS，不是 EC2 自管库"/></div>
+<div class="scenario"><div class="cap">EBS ≠ EFS · 新错。模拟 Q37 把单机块存储选成了 EFS。EBS 是一块盘挂一台机器；EFS 是多机 NFS 共享文件。</div><img src="img/scenarios/45-ebs-vs-efs.jpg" alt="单块磁盘挂到一台 EC2 选 EBS，不是 EFS"/></div>
+<div class="scenario"><div class="cap">S3 生命周期 ≠ RDS · 新错。模拟 Q47 把对象按生命周期降成本选成了 RDS。对象存储和存储类切换是 S3 的事。</div><img src="img/scenarios/46-s3-lifecycle-vs-rds.jpg" alt="对象按生命周期转入更低成本存储类，选 S3，不是 RDS"/></div>
+<div class="scenario"><div class="cap">可用区 ≠ 边缘位置 · 新错。模拟 Q49 把区域内隔离位置选成了边缘位置。可用区用来提高区域内可用性；边缘位置是就近缓存，不能代替多 AZ。</div><img src="img/scenarios/47-az-vs-edge.jpg" alt="同一区域内互不共享单点故障的隔离位置是可用区，不是边缘位置"/></div>
+<div class="scenario"><div class="cap">NAT Gateway · 加练回潮，模拟选对。加练 Q2 想再挂一个互联网网关。私有子网要出站、不能被直接连入，用公有子网里的 NAT Gateway。</div><img src="img/scenarios/10-nat-igw.jpg" alt="私有子网只出不进用 NAT 网关，公有子网双向进出用 Internet Gateway"/></div>
+<div class="scenario"><div class="cap">CloudFront ≠ Global Accelerator · 加练回潮，模拟选对。加练 Q4 把静态缓存选成了 Global Accelerator。静态内容用 CloudFront；全球 TCP/UDP 和静态任播 IP 用 Global Accelerator。</div><img src="img/scenarios/43-global-accelerator.jpg" alt="全球 TCP/UDP 和静态任播 IP 用 Global Accelerator，不是内容缓存，也不是数据库容灾"/></div>
+
+<h2>接下来优先盯这几组</h2>
+<div class="row"><div class="t">EBS ↔ EFS ↔ S3 ↔ RDS</div><div class="d">今天模拟连错三题。单机块存储是 EBS；多机共享文件是 EFS；对象和生命周期是 S3；托管关系库是 RDS。</div></div>
+<div class="row"><div class="t">可用区 ↔ 边缘位置</div><div class="d">Q49。区域内互不共享单点故障的隔离位置是可用区，不是边缘位置。</div></div>
+<div class="row"><div class="t">安全组 ↔ 网络 ACL</div><div class="d">加练 Q7 写不清，模拟 Q10 配错项。安全组有状态、在网卡上；网络 ACL 无状态、在子网。</div></div>
+
+<h2>今天稳住的点</h2>
+<p>模拟里根用户 MFA、CloudFront 与 Global Accelerator、GuardDuty / Inspector / Macie、NAT、CloudTrail、SQS / SNS 都选对了。这些对照隔几天再换情境抽查，防回潮。</p>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

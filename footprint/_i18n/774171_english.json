@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "appid": 774171,
+    "language": "english",
+    "count": 39,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "welcome",
+      "name": "Welcome to Muse Dash",
+      "description": "Complete the tutorial stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "first_time",
+      "name": "The First Time",
+      "description": "Clear a stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "the_strong_of_the_weak",
+      "name": "The Strongest among the Weak",
+      "description": "Clear 20 stages",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "mainstay",
+      "name": "Tower of Strength",
+      "description": "Clear 20 Hard Mode stages",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "big_shot",
+      "name": "You’ve Conquered It!",
+      "description": "Clear 10 Master Mode stages",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "get_s",
+      "name": "S",
+      "description": "Achieve grade \"S\" in a stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "new_type",
+      "name": "NewType",
+      "description": "Achieve grade \"S\" in a Lv.7 or Lv.7+ stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "full_combo",
+      "name": "Full Combo!!",
+      "description": "Get Full Combo in a stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "combo_master",
+      "name": "Full Combo Master",
+      "description": "Get Full Combo in 30 different stages",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "three_hundred",
+      "name": "300 Combo!",
+      "description": "Reach 300 Combo in a stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "have_a_great",
+      "name": "You Have a Great",
+      "description": "Clear a stage with only one \"Great\"",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "close_combat",
+      "name": "Melee Fight",
+      "description": "Totally knock back 100 BOSS's melee attacks",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "precise_location",
+      "name": "Accurate Positioning",
+      "description": "Select a song through Music Index, Difficulty Filter or Search and play it",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "point_to_walk",
+      "name": "Walk on the Tip of a Blade",
+      "description": "Clear a song with Little Devil Marija",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "genre_of_awareness",
+      "name": "Stream of Consciousness",
+      "description": "Totally knock back 300 Ghosts",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "love_fill_the_home",
+      "name": "Love Actually",
+      "description": "Totally collect 300 Red Hearts",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "note_collector",
+      "name": "Blue Notes Hunter",
+      "description": "Totally collect 500 Notes",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "several_jobs_in_time",
+      "name": "Playing along Both Lines",
+      "description": "Totally knock back 100 enemies or BOSS's remote attacks while playing a Sheet (hold note)",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "some_shojo",
+      "name": "Is the Order a Lovely Girl? ~ I started from scratch and did everything I could to become a Muse master with 14 lovely girls. However, when I looked forward to a happy life in this exotic world, I was suddenly thrown into a \"scene of carnage\" of gears and hanging hammers. There must be something wrong with my Lovely Girl Monogatari~ For these girls’ bright future, I must successfully play Lv.12 songs!",
+      "description": "Totally unlock 14 characters",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "musemon_master",
+      "name": "Musemon Master",
+      "description": "Totally collect 8 elfins",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "illustration_collection",
+      "name": "Illustration Collection",
+      "description": "Totally collect 20 illustrations",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "trytry",
+      "name": "Have a Try?",
+      "description": "Play a Lv.11 stage",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "sancheck",
+      "name": "Sancheck",
+      "description": "Clear a Mopemope stage at any difficulty level",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "rear_end",
+      "name": "Uh-oh, a Rear-end Collision…",
+      "description": "Clear a Blackest Luxury Car stage at any difficulty level",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "found_icon",
+      "name": "APP Logo Found!",
+      "description": "Clear a Lights of Muse stage at any difficulty level",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "christmas",
+      "name": "I don't care about Christmas though",
+      "description": "Clear a stage of I don’t care about Christmas though at any difficulty level",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "trick_or_treat",
+      "name": "Trick or treat?",
+      "description": "Clear an umpopoff stage at difficulty level \"?\"",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "village",
+      "name": "Conquering the Newbie Zone",
+      "description": "Finish the tutorial April Fool's Day ver",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "otherworld",
+      "name": "Inner World",
+      "description": "Play any hidden sheet",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "abandoning_treatment",
+      "name": "Give Up Treatment",
+      "description": "Clear a Lv.4 or Lv.4+ stage without collecting Red Hearts",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "gentleman",
+      "name": "GENTLEMAN",
+      "description": "Hit the mascot character on the ENTER screen more than 10 times in a row",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "does_it_works",
+      "name": "Is That OK? ",
+      "description": "Clear a stage without knocking back enemies",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "peak_of_life",
+      "name": "You Peak at It",
+      "description": "Achieve grade \"Silver S\" in a Lv.7 or Lv.7+ stage",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "just_one",
+      "name": "One More Needed",
+      "description": "Achieve only 1 \"Miss\" judgement in a Lv.7 or Lv.7+ stage",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "god_finger",
+      "name": "Hands of God",
+      "description": "Achieve 100% accuracy in a Lv.6 or Lv.6+ stage",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "the_new_teaching",
+      "name": "Tutorial",
+      "description": "Achieve grade \"Silver S\" of Heart-Pounding Flight on hard mode",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "no_man_land",
+      "name": "Mujinku",
+      "description": "Achieve grade \"S\" of Mujinku-Vacuum Track#ADD8E6 on hard or master mode",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "muse_master",
+      "name": "Muse Master",
+      "description": "Get all achievements except hidden ones",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "the_muse_master",
+      "name": "THE MUSEM@STER",
+      "description": "Get all achievements",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 知识地图</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html" class="active">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 知识地图</h1>
+  <p>四域短测 27/32，11/14 混合卷 13/20，11/15 滚动 21/30，11/16 滚动 27/30，11/17 滚动 21/30，11/18 滚动 16/30。稳过靠循环今晚 14 道未过题，同时滚动出新题。</p>
+</header>
+<div class="meta"><div class="metric"><div class="k">四域短测</div><div class="v">27/32</div></div><div class="metric"><div class="k">11/14 混合卷</div><div class="v">13/20</div></div><div class="metric"><div class="k">11/18 滚动</div><div class="v">16/30</div></div><div class="metric"><div class="k">及格线</div><div class="v">700/1000</div></div></div>
+
+<div class="callout">
+  <div class="lead">怎么循环到 11/24</div>
+  每天 30 题混合滚动（新题为主，错过的隔一两天插回来）。会选但说不清楚，也要回炉。11/18 已完成 16/30。11/21 比赛日只看错题卡。
+</div>
+<h2>四域：堆在哪、错在哪</h2>
+<div class="flow">
+  <div class="box main">CLF-C02</div>
+  <div class="arrow">→</div>
+  <div class="box">概念 24% · 7/8</div>
+  <div class="box">安全 30% · 7/8</div>
+  <div class="box">技术 34% · 7/8</div>
+  <div class="box">计费 12% · 6/8</div>
+</div>
+<div class="row"><div class="t">Domain 1 概念 <span class="tag ok">今日已对</span></div><div class="d">11/18：多可用区是可靠性，已选对并说出机制。D1 本轮 1/1。</div></div>
+<div class="row"><div class="t">Domain 2 安全 <span class="tag danger">仍有硬错</span></div><div class="d">11/18 硬错：阻止公共访问仍错；S3 权限字母对但把财务报表说成临时访问；WAF 选成 Shield（回潮）。KMS、VPN、EC2 系统补丁、GuardDuty、IAM 角色当晚已对。D2 本轮 4/7。</div></div>
+<div class="row"><div class="t">Domain 3 技术 <span class="tag danger">仍有硬错</span></div><div class="d">11/18 是失分主因（7/18）。硬错：多表关联+事务仍选成 DynamoDB；EBS/EFS/FSx 互相选错；Instance Store 当成会像 EBS 一样保留；Multi-AZ 端点回潮；SNS 再选成 CloudWatch；Aurora、NAT 字母对但机制没讲清。DynamoDB 毫秒读写、SQS、CloudFront、Route 53、Lambda、RDS 自动备份 35 天当晚已对。</div></div>
+<div class="row"><div class="t">Domain 4 计费 <span class="tag ok">今日已对</span></div><div class="d">11/18：D4 本轮 4/4。合并账单、Spot、Cost Explorer、Developer（Basic 没有技术工单；Developer 是工作时间邮件技术支持）已选对并说出机制。</div></div>
+
+<h2>优先循环（先打这些）</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>优先级</th><th>考点</th><th>钉死的一句</th><th>现状</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>EBS ↔ EFS ↔ FSx</td><td>EBS 是单机低延迟块盘；EFS 是多台 Linux 用 NFS 同时挂同一目录；FSx for Windows File Server 给 Windows 应用提供 SMB 共享。S3 不能当普通磁盘挂上去</td><td><span class="tag danger">今日仍错</span></td></tr>
+<tr><td>1</td><td>RDS ↔ DynamoDB</td><td>多表关联+事务用 RDS；按主键毫秒读写、不必管库服务器用 DynamoDB</td><td><span class="tag danger">事务仍错</span></td></tr>
+<tr><td>1</td><td>Aurora</td><td>兼容 MySQL 和 PostgreSQL，是 RDS 提供的一种托管关系库；现有 MySQL 应用通常少改代码可迁。不是 NoSQL，不是对象存储，引擎补丁主要由 AWS 负责</td><td><span class="tag danger">机制没讲清</span></td></tr>
+<tr><td>1</td><td>SNS ≠ CloudWatch</td><td>一次发布、同时邮件和短信通知多人是 SNS；CloudWatch 是监控，扇出通知仍走 SNS</td><td><span class="tag danger">今日仍错</span></td></tr>
+<tr><td>1</td><td>WAF ≠ Shield</td><td>WAF 过滤 SQL 注入和 XSS；Shield 挡大规模流量型 DDoS</td><td><span class="tag danger">今日回潮</span></td></tr>
+<tr><td>1</td><td>阻止公共访问 / 谁能读 S3</td><td>BPA 会盖过允许公开读的策略和 ACL，不关 CloudTrail；对象权限靠 IAM 或存储桶策略，不靠安全组</td><td><span class="tag danger">今日仍错</span></td></tr>
+<tr><td>1</td><td>Instance Store ≠ EBS</td><td>实例存储是临时盘，停止或终止后数据通常丢失；停机还要留着用 EBS</td><td><span class="tag danger">今日仍错</span></td></tr>
+<tr><td>1</td><td>RDS Multi-AZ 端点</td><td>要重连，连接地址/主机名不用改（终端节点名称不变，DNS 指向新主库）</td><td><span class="tag danger">今日回潮</span></td></tr>
+<tr><td>1</td><td>NAT ≠ IGW</td><td>私有子网只出不进用 NAT 网关；IGW 是有公网 IP 的子网双向进出，不是默认只出不进</td><td><span class="tag danger">机制没讲清</span></td></tr>
+<tr><td>2</td><td>VPN / 合并账单 / KMS / DynamoDB 毫秒</td><td>尽快加密走公网连 VPC 用 Site-to-Site VPN；用量加在一起可能更便宜；控密钥并审计用 KMS；按主键毫秒读写用 DynamoDB</td><td><span class="tag ok">今日已对</span></td></tr>
+<tr><td>2</td><td>SQS / 可靠性 / Spot / CloudFront / Route 53 / Lambda</td><td>先存单再取是 SQS；多可用区是可靠性；可中断压费用用 Spot；就近分发是 CloudFront；域名解析是 Route 53；短任务用 Lambda</td><td><span class="tag ok">今日已对</span></td></tr>
+<tr><td>3</td><td>Artifact / CloudWatch 指标 / Snow / CloudFormation / 安全组 / Config</td><td>合规报告、指标报警、海量搬家、模板建资源；安全组有状态；Config 是台账</td><td><span class="tag ok">抽查</span></td></tr>
+</tbody>
+</table></div>
+
+<h2>九对对照（带你的现状）</h2>
+<div class="row"><div class="t">S3 ↔ EBS</div><div class="d">对象柜 ↔ 单机盘；S3 不能当普通磁盘挂上去 <span class="tag danger">今日仍错</span></div></div>
+<div class="row"><div class="t">EBS ↔ EFS ↔ FSx</div><div class="d">单机块盘 ↔ Linux NFS 共享 ↔ Windows SMB 共享 <span class="tag danger">今日仍错</span></div></div>
+<div class="row"><div class="t">S3 ↔ Glacier</div><div class="d">热 ↔ 冷</div></div>
+<div class="row"><div class="t">IGW ↔ NAT</div><div class="d">公有双向 ↔ 私有只出；IGW 不是默认只出不进 <span class="tag danger">机制没讲清</span></div></div>
+<div class="row"><div class="t">IAM ↔ 安全组</div><div class="d">钥匙 ↔ 门洞；S3 对象权限靠策略，不靠安全组 <span class="tag danger">机制没讲清</span></div></div>
+<div class="row"><div class="t">Watch ↔ Trail</div><div class="d">指标 ↔ 谁调 API <span class="tag ok">今日已对</span></div></div>
+<div class="row"><div class="t">Config ↔ GuardDuty</div><div class="d">台账 ↔ 保安 <span class="tag warn">Config 选对但先说不出</span></div></div>
+<div class="row"><div class="t">Lambda ↔ EC2</div><div class="d">跑腿 ↔ 养车；EC2 操作系统补丁由客户负责 <span class="tag ok">今日已对</span></div></div>
+<div class="row"><div class="t">Spot ↔ RI / 按需</div><div class="d">可收回的闲置容量 ↔ 承诺折扣 ↔ 随时开关更贵 <span class="tag ok">今日已对</span></div></div>
+
+<h2>考前还剩什么</h2>
+<div class="row"><div class="t">11/14–19 · 滚动训练</div><div class="d">11/18 已完成 16/30。继续每天 30 题：新题为主，今晚 14 道未过题隔一两天插回来。做完当场只过当天错的。</div></div>
+<div class="row"><div class="t">11/20 · 第一套完整模拟</div><div class="d">按 65 题、90 分钟来；错题立刻回档，薄弱点第二天加练。</div></div>
+<div class="row"><div class="t">11/21 · 比赛日轻量</div><div class="d">上午香港公开赛。当天只看错题卡 30–45 分钟，不学新东西。</div></div>
+<div class="row"><div class="t">11/22 · 第二套模拟</div><div class="d">再考一套，并扫 SNS/SQS、Trusted Advisor、Health Dashboard 这类零散门牌。</div></div>
+<div class="row"><div class="t">11/23–24 · 收口</div><div class="d">23 日只看错题和对照，早点睡。24 日入场前过一遍 Region/AZ、S3 类、购买选项；空题也要猜，猜也不扣分。</div></div>
+
+
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

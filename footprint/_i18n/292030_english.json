@@ -1,0 +1,634 @@
+{
+  "meta": {
+    "appid": 292030,
+    "language": "english",
+    "count": 78,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "LILAC",
+      "name": "Lilac and Gooseberries",
+      "description": "Find Yennefer of Vengerberg.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FRIEND_IN_NEED",
+      "name": "A Friend in Need",
+      "description": "Find and free Dandelion.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NECROMANCER",
+      "name": "Necromancer",
+      "description": "Help Yennefer extract information from Skjall's body.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FAMILY_COUNSELOR",
+      "name": "Family Counselor",
+      "description": "Find the baron's wife and daughter.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "SOMETHING_MORE",
+      "name": "Something More",
+      "description": "Find Ciri.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "XENONAUT",
+      "name": "Xenonaut",
+      "description": "Visit Tir ná Lia and convince Ge'els to betray Eredin.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_KING",
+      "name": "The King is Dead",
+      "description": "Defeat Eredin.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PASSED_THE_TRIAL",
+      "name": "Passed the Trial",
+      "description": "Finish the game on any difficulty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RAN_THE_GAUNTLET",
+      "name": "Ran the Gauntlet",
+      "description": "Finish the game on the \"Blood and Broken Bones!\" or \"Death March!\" difficulty levels.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WALKED_THE_PATH",
+      "name": "Walked the Path",
+      "description": "Finish the game on the \"Death March!\" difficulty level.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_PROFESSIONAL",
+      "name": "Geralt: The Professional",
+      "description": "Complete all witcher contracts.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MAKER",
+      "name": "Kingmaker",
+      "description": "Complete the subplot about choosing Skellige's ruler.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ASSASSIN",
+      "name": "Assassin of Kings",
+      "description": "Take part in the assassination of King Radovid.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FRIENDS_WITH_BENEFITS",
+      "name": "Friends With Benefits",
+      "description": "Complete the subplot involving Keira Metz.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FULL_CREW",
+      "name": "Full Crew",
+      "description": "Bring all possible allies to Kaer Morhen for the battle against the Hunt.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DENDROLOGIST",
+      "name": "Dendrologist",
+      "description": "Acquire all the Abilities in one tree.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ENEMY_OF_MY_ENEMY",
+      "name": "The Enemy of My Enemy",
+      "description": "Use the Axii Sign to force one opponent to kill another. Do this 20 times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "HUMPTY_DUMPTY",
+      "name": "Humpty Dumpty",
+      "description": "Kill 10 opponents by knocking them off somewhere high with the Aard Sign.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ENVIRONMENTALLY_UNFRIENDLY",
+      "name": "Environmentally Unfriendly",
+      "description": "Kill 50 opponents using the environment (e.g. swamp gas, insects or objects).",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KAER_MORHEN_TRAINED",
+      "name": "Kaer Morhen Trained",
+      "description": "Perform 10 effective counterattacks in a row without getting hit or parrying.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CANT_TOUCH_THIS",
+      "name": "Can't Touch This!",
+      "description": "Kill 5 foes in a fight without taking damage (except for Toxicity) and without using the Quen Sign.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_EVILEST_THING",
+      "name": "That Is the Evilest Thing",
+      "description": "Ignite the gas produced by a Dragon's Dream bomb using a burning opponent. Do this 10 times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MUTANT",
+      "name": "Mutant",
+      "description": "Fill all mutagen slots.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BUTCHER_OF_BLAVIKEN",
+      "name": "Butcher of Blaviken",
+      "description": "Kill at least 5 opponents in under 10 seconds.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TRIPLE_THREAT",
+      "name": "Triple Threat",
+      "description": "Kill 3 opponents in one fight using 3 different methods (swords, bombs, crossbow, Signs, etc.).",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BRAWLER",
+      "name": "Brawler",
+      "description": "Defeat Olaf, the Skellige champion of unarmed combat.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "OVERKILL",
+      "name": "Overkill",
+      "description": "Make an opponent suffer from bleeding, poisoning and burning simultaneously. Do this 10 times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MASTER_MARKSMAN",
+      "name": "Master Marksman",
+      "description": "Kill 50 human and nonhuman opponents by striking them in the head with a crossbow bolt.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WHAT_WAS_THAT",
+      "name": "What Was That?",
+      "description": "Attack, counter, cast a Sign and throw a bomb (in any order) in under 4 seconds.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EVEN_ODDS",
+      "name": "Even Odds",
+      "description": "Kill 2 monsters you have a contract on without using Signs, potions, mutagens, oils or bombs.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GLOBETROTTER",
+      "name": "Globetrotter",
+      "description": "Discover 100 fast travel points.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PEST_CONTROL",
+      "name": "Pest Control",
+      "description": "Destroy all monster nests in the Velen / Novigrad region, or in Skellige.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CARD_COLLECTOR",
+      "name": "Card Collector",
+      "description": "Acquire all gwent cards available in the base version of the game.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GWENT_MASTER",
+      "name": "Gwent Master",
+      "description": "Defeat Tybalt and win the gwent tournament held at the Passiflora.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "LETS_COOK",
+      "name": "Let's Cook!",
+      "description": "Learn 12 potion formulae.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BOMBARDIER",
+      "name": "Bombardier",
+      "description": "Collect the formulae for 6 different bomb types.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BOOKWORM",
+      "name": "Bookworm",
+      "description": "Read 30 books, journals or other documents.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ARMED_AND_DANGEROUS",
+      "name": "Armed and Dangerous",
+      "description": "Find and equip all the elements of one set of witcher gear.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "POWER_OVERWHELMING",
+      "name": "Power Overwhelming",
+      "description": "Have all possible Place of Power bonuses active at the same time.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BRAWL_MASTER",
+      "name": "Brawl Master",
+      "description": "Complete all fistfighting quests in Velen, Skellige and Novigrad.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FAST_AND_FURIOUS",
+      "name": "Fast and Furious",
+      "description": "Win all the horse races in the game.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MUNCHKIN",
+      "name": "Munchkin",
+      "description": "Reach character development level 35.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FIRE_IN_THE_HOLE",
+      "name": "Fire in the Hole",
+      "description": "Destroy 10 monster nests using bombs.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FIST_OF_THE_SOUTH_STAR",
+      "name": "Fist of the South Star",
+      "description": "Defeat an opponent in a fistfight without taking any damage.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GERALT_AND_FRIENDS",
+      "name": "Geralt and Friends",
+      "description": "Win a round of gwent using only neutral cards.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ALL_IN",
+      "name": "All In",
+      "description": "Play three hero cards in one round of gwent and win the match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "SHRIEKER",
+      "name": "Shrieker",
+      "description": "Complete the contract on the shrieker.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FEARLESS_VAMPIRE_SLAYER",
+      "name": "Fearless Vampire Slayer",
+      "description": "Complete the contract on Sarasti.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WOODLAND_SPIRIT",
+      "name": "Woodland Spirit",
+      "description": "Complete the contract on the Woodland Spirit.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FIEND_OR_FOE",
+      "name": "Fiend or Foe?",
+      "description": "Complete the contract on Morvudd.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ASHES_TO_ASHES",
+      "name": "Ashes to Ashes",
+      "description": "Complete the contract on Therazane.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_DOPPLER_EFFECT",
+      "name": "The Doppler Effect",
+      "description": "Resolve the doppler problem in Novigrad.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_1",
+      "name": "I'm Not Kissing That",
+      "description": "Kill the prince cursed into a toad.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_2",
+      "name": "Let the Good Times Roll!",
+      "description": "Participate in all the activities at the wedding.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_3",
+      "name": "Shopaholic",
+      "description": "Buy all the items put on the block at the Borsodis' Auction House.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_4",
+      "name": "Curator of Nightmares",
+      "description": "Recreate all of Iris' nightmares in the Painted World.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_5",
+      "name": "Pacta Sunt Servanda",
+      "description": "Finish the \"Hearts of Stone\" expansion.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_6",
+      "name": "When It's Many Against One…",
+      "description": "Provoke all Iris von Everec's Nightmares into fighting you at the same time and defeat them.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_7",
+      "name": "Return to Sender",
+      "description": "Kill 3 opponents with their own arrows.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_8",
+      "name": "Can Quit Anytime I Want",
+      "description": "Be under the influence of seven potions or decoctions at the same time.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_9",
+      "name": "Wild Rose Dethorned",
+      "description": "Defeat all the fallen knights and loot their campsites.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_10",
+      "name": "I Wore Ofieri Before It Was Cool",
+      "description": "Collect all available Ofieri armor and horse gear, and at least one Ofieri sword.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_11",
+      "name": "Moo-rderer",
+      "description": "Kill 20 cows.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_12",
+      "name": "Rad Steez, Bro!",
+      "description": "Slide downhill uninterrupted for at least 10 seconds.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_13",
+      "name": "Killed It",
+      "description": "Win a round of gwent with a total strength of at least 187.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_1",
+      "name": "The Witcher's Gone South",
+      "description": "Travel to the Duchy of Toussaint.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_2",
+      "name": "Last Action Hero",
+      "description": "Be decorated with the Order of Vitis Vinifera.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_3",
+      "name": "Kling of the Clink",
+      "description": "Serve time in Toussaint.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_4",
+      "name": "A Knight to Remember",
+      "description": "Obtain a flawless victory in all the competitions during the knights' tourney.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_5",
+      "name": "Embodiment of the Five Virtues",
+      "description": "Be given Aerondight by the Lady of the Lake.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_6",
+      "name": "Playing House",
+      "description": "Use all available options for developing Corvo Bianco.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_7",
+      "name": "Turned Every Stone",
+      "description": "Find all grandmaster diagrams for each witcher school.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_8",
+      "name": "I Have a Gwent Problem",
+      "description": "Collect all the cards in the Skellige deck.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_9",
+      "name": "The Grapes of Wrath Stomped",
+      "description": "Help unite the warring vineyards and have a wine named in your honor.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_10",
+      "name": "Dressed to Kill",
+      "description": "Unlock the bonus for equipping all the witcher gear elements from one School.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_11",
+      "name": "Weapon \"W\"",
+      "description": "Develop a mutation.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_12",
+      "name": "Hasta la Vista™",
+      "description": "Kill a frozen opponent with a crossbow bolt.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_13",
+      "name": "David and Golyat",
+      "description": "Kill Golyat with a crossbow bolt to his eye.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

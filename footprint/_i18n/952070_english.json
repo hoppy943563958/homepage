@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "appid": 952070,
+    "language": "english",
+    "count": 51,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "1",
+      "name": "Smells Like Team Spirit",
+      "description": "Escape with your whole team alive using each Survivor character.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "2",
+      "name": "You Cannot Escape From Death",
+      "description": "Finish a match without letting any Survivors escape using each Mastermind character.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "3",
+      "name": "Bye Bye Bye",
+      "description": "Pass through an Exit during Overtime using any Survivor character.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "4",
+      "name": "Ground Zero",
+      "description": "Escape as a Survivor with 3rd phase infection.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "5",
+      "name": "That's Not A Gun, This Is A Gun",
+      "description": "Defeat 2 Survivors using a single camera-mounted firearm.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "6",
+      "name": "Can I Offer You a Cough Drop?",
+      "description": "Make Survivors cough 30 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "7",
+      "name": "Gotta Go Fast",
+      "description": "Escape within 10 minutes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "8",
+      "name": "Premature Annihilation",
+      "description": "Win a match before the Survivors clear Area 2 as the Mastermind.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "9",
+      "name": "Lab Rat",
+      "description": "Complete the Survivor tutorial.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "10",
+      "name": "Blocked",
+      "description": "Have 2 cameras disabled simultaneously in a level.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "11",
+      "name": "Gotta Get That Boom Boom Boom",
+      "description": "Use explosive-type weapons to kill 3 enemies at once.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "12",
+      "name": "Sharing is Caring",
+      "description": "Have all Survivors possess at least 1 special weapon at the same time.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "13",
+      "name": "Weapons Don't Grow on Trees",
+      "description": "Break 3 melee weapons in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "14",
+      "name": "Meddling Kids",
+      "description": "Incapacitate the bioweapon 3 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "15",
+      "name": "Get Back to Work",
+      "description": "Save every member of your team in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "16",
+      "name": "Eat This",
+      "description": "Counter 3 enemies in a single match using Valerie's Explosive Knowledge - Counterattack.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "17",
+      "name": "Putting the Team Back Together",
+      "description": "As Valerie, use Modified First Aid Spray to help defeated teammates 3 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "18",
+      "name": "ICU",
+      "description": "Mark 40 items or threats in a single match using Valerie's Survival Instinct.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "19",
+      "name": "Jan Shot First",
+      "description": "As Jan, disable a firearm-equipped camera before the Mastermind has a chance to fire.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "20",
+      "name": "Over Watched",
+      "description": "Disable cameras 15 times in a single match using Jan.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "21",
+      "name": "Pay to Win",
+      "description": "Buy a special weapon from the Armory using Jan's Cyber Monday - Arsenal.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "22",
+      "name": "Kneel Before Your Queen",
+      "description": "Kill 5 enemies in a single match while using Becca's Sentry Stance.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "23",
+      "name": "Guns N' Powder",
+      "description": "As Becca, expend 300 Ammo in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "24",
+      "name": "Destruction 100",
+      "description": "Shoot 100 bullets in a single activation of Becca's Bullet Storm.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "25",
+      "name": "Bet You Didn't See That Coming",
+      "description": "Using Martin's Flash Baton, interrupt a bioweapon that has grabbed a teammate.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "26",
+      "name": "Does This Spark Joy?",
+      "description": "Shock 3 enemies at once with landmines using Martin's Makeshift Mine - Shock.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "27",
+      "name": "Y'all Got Any More of Them Traps?",
+      "description": "Disarm or destroy 10 traps in a single match using Martin's Sapper.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "28",
+      "name": "You Are Filled With Determination",
+      "description": "Save another Survivor after saving yourself using Tyrone's Determination - Second Wind.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "29",
+      "name": "Two Enemies One Kick",
+      "description": "Send 2 enemies flying with one kick using Tyrone's Power Kick.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30",
+      "name": "Can't Touch This",
+      "description": "As Tyrone, escape without being grabbed by enemies.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "31",
+      "name": "My Iron Body is Invincible",
+      "description": "Activate Sam's Fists of Iron twice within 90 seconds.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "32",
+      "name": "Omae Wa Mou Shindeiru",
+      "description": "As Sam, kill 5 creatures within 30 seconds using melee attacks.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "33",
+      "name": "I Need Healing",
+      "description": "As Sam, escape without using health-recovering items (Can still be healed by teammates).",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "34",
+      "name": "Look At Me—I'm the Mastermind Now",
+      "description": "Complete the Mastermind tutorial.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "35",
+      "name": "Powerbuff Girl",
+      "description": "As Annette, have a creature with 3 buffs survive for 1 minute.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "36",
+      "name": "I Work Out",
+      "description": "As Annette, have 8 creatures with at least 1 buff in the game simultaneously.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "37",
+      "name": "Will of the G",
+      "description": "Successfully use G-Birkin's Overkill 2 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "38",
+      "name": "Minesweeper",
+      "description": "As Alex, use traps to defeat Survivors 4 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "39",
+      "name": "Work Hard Plague Hard",
+      "description": "Use Alex's Biohazard - Epidemic to buff 4 creatures with infections in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "40",
+      "name": "When the Explosion is Just Right",
+      "description": "As Alex, use Yateveo's Self Destruct to defeat 1 Survivor during a match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "41",
+      "name": "Time's Up, Let's Do This!",
+      "description": "As Spencer, run out the clock and win a match while your Disintegration Field is active.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "42",
+      "name": "Power Overwhelming",
+      "description": "As Spencer, maintain 8 units or more of Bio Energy for 2 minutes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "43",
+      "name": "Deal With It",
+      "description": "As Spencer, activate 10 skill cards within 1 minute.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "44",
+      "name": "Well That Escalated Quickly",
+      "description": "As Daniel, use controlled creatures to defeat Survivors 2 or more times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "45",
+      "name": "Weird Flex but OK",
+      "description": "As Daniel, use Creature Cards that cost 4 or more Bio Energy units 4 consecutive times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "46",
+      "name": "One Punch",
+      "description": "Defeat Survivors using the Tyrant's Bull Rush 2 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "47",
+      "name": "Payback Time",
+      "description": "Win as the Mastermind while the Final Exit is open.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "48",
+      "name": "Put That Thing Back Where it Came From",
+      "description": "Defeat a Survivor while they are holding a puzzle piece in Area 1.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "49",
+      "name": "Thou Shalt Not Pass",
+      "description": "Lock doors 10 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "50",
+      "name": "Hello Darkness My Old Friend",
+      "description": "Turn off lights 10 times in a single match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "51",
+      "name": "The Best Defense Is a Good Offense",
+      "description": "Defeat a Survivor using a controlled Security Guard Zombie in Area 2.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

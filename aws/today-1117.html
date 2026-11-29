@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 11/17 复习归档</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习归档（11/17）</h1>
+  <p>滚动 30 题成绩 21/30。先不要往下翻「对答案」，把这 9 道错题再口答一遍，并说出为什么。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">今日成绩</div><div class="v">21/30</div></div>
+  <div class="metric"><div class="k">要过的错题</div><div class="v">9 道</div></div>
+  <div class="metric"><div class="k">建议用时</div><div class="v">20–25 分钟</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 7 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">怎么过这 9 道</div>
+  只点对字母还不够，要能说出机制。选对但先说不出、或只写「不知道 / 解释不了」的，也记错，要用自己的话再讲一遍。
+</div>
+<p><a href="today-1118.html" style="color:var(--accent)">查看 11/18 复习归档（16/30）</a> · <a href="today-1116.html" style="color:var(--accent)">查看 11/16 复习归档（27/30）</a> · <a href="today-1115.html" style="color:var(--accent)">查看 11/15 复习归档（21/30）</a> · <a href="today-1114.html" style="color:var(--accent)">查看 11/14 复习归档（13/20）</a></p>
+
+<h2>今晚对照里钉住的句子</h2>
+<div class="row"><div class="t">VPN ↔ IGW ↔ Direct Connect</div><div class="d">尽快加密走公共互联网连 VPC，用 Site-to-Site VPN。Internet Gateway 是 VPC 进出公网的门，不是把机房整网连进来。更稳定的物理专线以后再上 Direct Connect。</div></div>
+<div class="row"><div class="t">RDS ↔ DynamoDB</div><div class="d">多表关联 + 事务（一起成功或一起回滚）用 RDS；按键做毫秒级读写、不必管库服务器，用 DynamoDB。</div></div>
+<div class="row"><div class="t">EBS ↔ S3</div><div class="d">单机低延迟块盘是 EBS；S3 是对象存储，不能当普通磁盘挂上去。</div></div>
+<div class="row"><div class="t">合并账单</div><div class="d">用量加在一起计算，可能拿到更低分级单价，通常只付一张账单。不会把三个账户合成一个，也不会自动各买一份预留实例。</div></div>
+<div class="row"><div class="t">阻止公共访问</div><div class="d">Block Public Access 会盖过允许公开读的存储桶策略和 ACL。安全组不管 S3 对象权限。</div></div>
+<div class="row"><div class="t">谁能删 S3 对象</div><div class="d">靠 IAM 策略或存储桶策略。安全组只管端口，不能规定谁能删对象。</div></div>
+<div class="row"><div class="t">KMS</div><div class="d">要自己控制密钥权限、还能审计谁用过，用 AWS KMS（例如 S3 的 SSE-KMS）。开 443 或上 CloudFront，都不会代替这件事。</div></div>
+<div class="row"><div class="t">SNS ↔ CloudWatch</div><div class="d">一次发布、同时用邮件和短信通知多人，是 SNS。CloudWatch 是监控，可以触发告警，但扇出通知仍应走 SNS。</div></div>
+
+<h2>先自测（先别往后翻）</h2>
+<div class="card"><div><span class="qnum">Q7</span>学校机房这周就要连上实验用的 Amazon VPC，可以接受先加密走公共互联网，以后再升级更稳定的专线。眼前应先用什么？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS Site-to-Site VPN</li><li>B. AWS Direct Connect</li><li>C. Internet Gateway</li><li>D. Amazon CloudFront</li></ol></div>
+<div class="card"><div><span class="qnum">Q8</span>会员积分系统需要做多表关联查询，并保证下单扣积分这类操作要么一起成功、要么一起回滚。应优先选择哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon DynamoDB</li><li>B. Amazon SQS</li><li>C. Amazon S3</li><li>D. Amazon RDS</li></ol></div>
+<div class="card"><div><span class="qnum">Q9</span>游戏排行榜只需要按玩家 ID 做毫秒级读写，不需要复杂的表连接，也不想自己管理数据库服务器。应优先选择哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon DynamoDB</li><li>B. Amazon RDS</li><li>C. Amazon ElastiCache</li><li>D. Amazon EFS</li></ol></div>
+<div class="card"><div><span class="qnum">Q11</span>一台数据库 EC2 需要一块低延迟的磁盘来存放数据文件，目前只有这一台实例会使用这块盘。应优先选择哪个？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon EFS</li><li>B. Amazon EBS</li><li>C. Amazon S3</li><li>D. Amazon SQS</li></ol></div>
+<div class="card"><div><span class="qnum">Q12</span>社团有三个 AWS 账户，开通 Organizations 的合并账单之后，哪一项是正确的？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 系统会自动为这三个账户各买一份预留实例</li><li>B. 三个账户会合并成一个账户，原来的权限和资源都会消失</li><li>C. 用量加在一起计算，可能拿到更低的分级单价，通常也只需付一张账单</li><li>D. 合并账单只是把三张发票订在一起，用量仍然完全分开计价，不可能有任何价格变化</li></ol></div>
+<div class="card"><div><span class="qnum">Q16</span>一个内部资料桶的策略里不小心写了允许公开读取。为什么打开「阻止公共访问」（Block Public Access）之后，外网通常还是读不到这些对象？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 这项设置会盖过允许公开访问的策略和 ACL</li><li>B. 这项设置其实不起作用，必须改安全组才能挡住对 S3 的访问</li><li>C. 这项设置只会改对象的文件名，不会影响权限</li><li>D. 这项设置会自动关闭 CloudTrail，所以外面就看不到文件了</li></ol></div>
+<div class="card"><div><span class="qnum">Q19</span>要限制哪些身份可以删除某个 Amazon S3 存储桶里的对象，应主要使用什么？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. IAM 策略或存储桶策略</li><li>B. 安全组规则</li><li>C. AWS Secrets Manager</li><li>D. 只使用 STS，因为临时凭证可以代替所有权限设置</li></ol></div>
+<div class="card"><div><span class="qnum">Q25</span>要把报表文件加密后存进 Amazon S3，并且希望自己控制密钥的使用权限、还能审计谁用过这把密钥。应优先使用什么？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 只给存储桶所在 VPC 打开 443 端口</li><li>B. 把密钥明文写在对象标签里</li><li>C. 使用 AWS KMS 管理的密钥来加密（例如 SSE-KMS）</li><li>D. 只使用 Amazon CloudFront，因为它会自动加密所有源站对象</li></ol></div>
+<div class="card"><div><span class="qnum">Q30</span>库存低于阈值时，希望一次发布消息，同时用邮件和短信通知多名值班人员。应优先使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon SQS</li><li>B. Amazon SNS</li><li>C. Amazon CloudWatch</li><li>D. AWS Artifact</li></ol></div>
+
+<h2>对答案</h2>
+<div class="card">
+  <div><span class="qnum">Q7</span>学校机房这周就要连上实验用的 Amazon VPC，可以接受先加密走公共互联网，以后再升级更稳定的专线。眼前应先用什么？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>机制说对了（先加密走公网，专线以后再上），但字母选成了 Internet Gateway。</p>
+  <p><strong>下次看什么：</strong>把办公室或机房尽快连进 VPC、可以先走公共互联网，用 Site-to-Site VPN。IGW 是 VPC 进出公网的门，不是把整网连进来。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q8</span>会员积分系统需要做多表关联查询，并保证下单扣积分这类操作要么一起成功、要么一起回滚。应优先选择哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">D</span>。</p>
+  <p><strong>错在哪：</strong>说不知道，选成了 DynamoDB。</p>
+  <p><strong>下次看什么：</strong>多表关联 + 事务，用 RDS。DynamoDB 擅长按主键毫秒级读写，不是做复杂关联查询的首选。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q9</span>游戏排行榜只需要按玩家 ID 做毫秒级读写，不需要复杂的表连接，也不想自己管理数据库服务器。应优先选择哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>说不知道，选成了 EFS。</p>
+  <p><strong>下次看什么：</strong>按玩家 ID 做毫秒级读写、不必自己管库服务器，是 DynamoDB。EFS 是共享文件系统，不是数据库。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q11</span>一台数据库 EC2 需要一块低延迟的磁盘来存放数据文件，目前只有这一台实例会使用这块盘。应优先选择哪个？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把低延迟磁盘选成了 S3。</p>
+  <p><strong>下次看什么：</strong>单机低延迟块盘是 EBS。S3 是对象存储，不能当普通磁盘挂上去；EFS 才是多台同时挂同一份文件。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q12</span>社团有三个 AWS 账户，开通 Organizations 的合并账单之后，哪一项是正确的？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>选项碰巧选对，但说不知道，按猜对不给分记错。</p>
+  <p><strong>下次看什么：</strong>合并账单是把多账户用量加在一起，可能拿到更低分级单价，通常只付一张账单。不会合成一个账户，也不会自动各买一份预留实例。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q16</span>一个内部资料桶的策略里不小心写了允许公开读取。为什么打开「阻止公共访问」（Block Public Access）之后，外网通常还是读不到这些对象？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>说解释不了，选成了会自动关闭 CloudTrail。</p>
+  <p><strong>下次看什么：</strong>阻止公共访问会盖过允许公开读的策略和 ACL。它不改文件名，也不关 CloudTrail；安全组不管 S3 对象权限。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q19</span>要限制哪些身份可以删除某个 Amazon S3 存储桶里的对象，应主要使用什么？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>选项碰巧选对，但把 IAM 策略和安全组混在一起。</p>
+  <p><strong>下次看什么：</strong>限制谁能删对象，靠 IAM 策略或存储桶策略。安全组只管实例或网卡的端口，不管对象权限。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q25</span>要把报表文件加密后存进 Amazon S3，并且希望自己控制密钥的使用权限、还能审计谁用过这把密钥。应优先使用什么？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>选项碰巧选对，但说解释不了，按猜对不给分记错。</p>
+  <p><strong>下次看什么：</strong>要自己控密钥权限、还能审计谁用过，用 AWS KMS（例如 SSE-KMS）。开 443 或只用 CloudFront，都不能代替存储加密和密钥审计。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q30</span>库存低于阈值时，希望一次发布消息，同时用邮件和短信通知多名值班人员。应优先使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把一次通知多人理解成了 CloudWatch 告警。</p>
+  <p><strong>下次看什么：</strong>一次发布、同时用邮件和短信通知多人，是 SNS。CloudWatch 是监控，可以触发告警，但把消息扇出给多人仍应走 SNS。</p>
+</div>
+
+<div class="callout ok">
+  <div class="lead">今天选对、并且机制说过关的点</div>
+  SQS、多可用区是可靠性、Spot、VPC、IGW 双向进出、安全组有状态、Business 全天候生产支持、Shield 挡流量型 DDoS、Config 记配置变化、给 EC2 附加 IAM 角色拿临时凭证、Lambda 按请求跑短任务、Secrets Manager 存并轮换密码、SCP 是账户权限护栏、RDS 引擎补丁由 AWS 负责、Auto Scaling、负载均衡、Glacier Deep Archive、Trusted Advisor、预留实例/节省计划用承诺换低单价。这些隔几天再换问法抽一次即可。
+</div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

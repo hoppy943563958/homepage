@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "appid": 304390,
+    "language": "english",
+    "count": 60,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "ForHonor_Ach_1",
+      "name": "Dishonorable Discharge",
+      "description": "Complete the Knight Chapter.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_2",
+      "name": "Working Hard for the Loot",
+      "description": "Complete the Viking Chapter.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_3",
+      "name": "If you want peace, prepare for war",
+      "description": "Complete the Samurai Chapter.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_4",
+      "name": "Welcome To The Blackstone Legion",
+      "description": "Complete Mission 1.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_5",
+      "name": "Hooligan",
+      "description": "Get 100 % of the Breakables from all Missions in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_6",
+      "name": "Lore Master",
+      "description": "Get 100 % of the Observables from all Missions in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_7",
+      "name": "An Average Accomplishment",
+      "description": "Complete Story Mode at Normal difficulty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_8",
+      "name": "A Remarkable Accomplishment",
+      "description": "Complete Story Mode at Hard difficulty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_9",
+      "name": "An Exceptional Accomplishment",
+      "description": "Complete Story Mode at Realistic difficulty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_10",
+      "name": "A Beginning",
+      "description": "Reach Story Level 10 in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_11",
+      "name": "A Middle",
+      "description": "Reach Story Level 20  in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_12",
+      "name": "An End",
+      "description": "Reach maximum Story Level 30 in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_13",
+      "name": "Getting the band back together",
+      "description": "Recruit 4 Heroes of a single Faction.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_14",
+      "name": "Get Knighted",
+      "description": "Reach Reputation 1 with one of the Knight Heroes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_15",
+      "name": "Impressive",
+      "description": "Reach Reputation 1 with one of the Samurai Heroes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_16",
+      "name": "I've Heard Your Name",
+      "description": "Reach Reputation 1 with one of the Viking Heroes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_17",
+      "name": "Legendary Hero",
+      "description": "Reach Reputation 5 with any Hero.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_18",
+      "name": "Long Way Down",
+      "description": "Kill 50 Opponents by throwing them off a ledge.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_19",
+      "name": "Anything Can Be A Weapon",
+      "description": "Throw an opponent into fire or spikes 50 times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_20",
+      "name": "Unfair Fight",
+      "description": "Kill an enemy in a 1V2 situation in PvP.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_21",
+      "name": "Heads Up!",
+      "description": "Kill 25 Heroes by attacking them from above in PvP.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_22",
+      "name": "Principled Warrior",
+      "description": "Complete a Dominion PvP match without a single Dishonorable Kill.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_23",
+      "name": "Do it for the Honor!",
+      "description": "Complete 50 Honorable Kills in 4v4 PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_24",
+      "name": "I've Got Your Back!",
+      "description": "Save an ally 50 times in 4v4 PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_25",
+      "name": "You're On Fire!",
+      "description": "Get 5 Kill Streaks of 5 kills in Elimination or Skirmish in PvP.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_26",
+      "name": "Look At All These Feats",
+      "description": "Get the max Renown level 50 times in Dominion PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_27",
+      "name": "Revenge Spammer",
+      "description": "Activate Revenge mode 50 times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_28",
+      "name": "You Can't Touch This",
+      "description": "Parry attacks 50 Times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_29",
+      "name": "Like Killing Ants",
+      "description": "Kill 5000 soldiers.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_30",
+      "name": "Duelist",
+      "description": "Win your first Duel PvP match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_31",
+      "name": "Duel Master",
+      "description": "Win 20 Duel PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_32",
+      "name": "Brawler",
+      "description": "Win your first Brawl PvP match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_33",
+      "name": "Brawl Master",
+      "description": "Win 20 Brawl PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_34",
+      "name": "Dominator",
+      "description": "Win your first Dominion PvP match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_35",
+      "name": "Dominion Master",
+      "description": "Win 20 Dominion PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_36",
+      "name": "Skirmisher",
+      "description": "Win your first Skirmish PvP match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_37",
+      "name": "Skirmish Master",
+      "description": "Win 20 Skirmish PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_38",
+      "name": "Eliminator",
+      "description": "Win your first Elimination PvP match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_39",
+      "name": "Elimination Master",
+      "description": "Win 20 Elimination PvP matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_40",
+      "name": "Gear Head",
+      "description": "Level up a piece of Gear of any rarity to its maximum level.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_41",
+      "name": "Discerning Taste",
+      "description": "Equip your first Symbol, Paint Pattern and Color Swatch on any Hero.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_42",
+      "name": "Play Your Way",
+      "description": "Equip a different Effect, Emote and Execution on a single Hero.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_43",
+      "name": "Swag Up",
+      "description": "Equip a Hero with Heroic Armor and Weapons in all Gear slots.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_44",
+      "name": "Makeover!",
+      "description": "Change the visual of any piece of Gear.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_45",
+      "name": "Evening Wear",
+      "description": "Update a second loadout for a Hero by setting a feat other than the default.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_46",
+      "name": "You're So Vain",
+      "description": "Equip an Ornament on 4 Heroes of a single Faction.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_47",
+      "name": "You're A Wizard",
+      "description": "Set 4 non-default Feats for a single Hero.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_48",
+      "name": "Cry Havoc",
+      "description": "Manually deploy Troops on a territory for the first time.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_49",
+      "name": "Let Slip The Dogs Of War",
+      "description": "Manually deploy Troops on territories 100 times.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_50",
+      "name": "For Honor!",
+      "description": "Participate in a Season and come back to see the results at the start of the next Season.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_51",
+      "name": "A Reservist",
+      "description": "Manually deploy Troops in 5 different Campaigns.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_52",
+      "name": "Active Duty",
+      "description": "Manually deploy Troops in 50 different Battles.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_53",
+      "name": "Warmonger",
+      "description": "Manually deploy Troops on 10 enemy territories.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_54",
+      "name": "Protector",
+      "description": "Manually deploy Troops on 10 friendly territories.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_55",
+      "name": "Breach Apprentice",
+      "description": "Win your first Breach match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_56",
+      "name": "Breach Master",
+      "description": "Complete 15 Breach matches.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_57",
+      "name": "Quest for Glory",
+      "description": "Complete your first Quest in Arcade.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_58",
+      "name": "Serial Quester",
+      "description": "Complete Quests of 5 different rarity levels.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_59",
+      "name": "An Unstoppable Force",
+      "description": "Complete 10 matches with any Wu Lin Hero.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_60",
+      "name": "Loyalty and Righteousness",
+      "description": "Reach Reputation 7 with one of the Wu Lin Heroes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

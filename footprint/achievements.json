@@ -1,0 +1,1214 @@
+{
+  "source_hours": "https://steamcommunity.com/profiles/76561199356140649/?xml=1",
+  "captured_at": "2026-11-27T20:12:00+08:00",
+  "steamid64": "76561199356140649",
+  "games": [
+    {
+      "appid": 2358720,
+      "name": "黑神话：悟空",
+      "hours_display": "120.9 小时",
+      "xml_status": "xml",
+      "unlocked": 68,
+      "total": 81,
+      "unlocks": [
+        {
+          "name": "Home is Behind",
+          "unlockTimestamp": 1726926240,
+          "time": "2024年9月21日 21:44"
+        },
+        {
+          "name": "Hammer and Hew",
+          "unlockTimestamp": 1727788393,
+          "time": "2024年10月1日 21:13"
+        },
+        {
+          "name": "Warring with Wolves",
+          "unlockTimestamp": 1727789686,
+          "time": "2024年10月1日 21:34"
+        },
+        {
+          "name": "Absorb and Cultivate",
+          "unlockTimestamp": 1727790685,
+          "time": "2024年10月1日 21:51"
+        },
+        {
+          "name": "Brew of Bravery",
+          "unlockTimestamp": 1727949140,
+          "time": "2024年10月3日 17:52"
+        },
+        {
+          "name": "Slithering Snake",
+          "unlockTimestamp": 1728727162,
+          "time": "2024年10月12日 17:59"
+        },
+        {
+          "name": "Enduring Echoes",
+          "unlockTimestamp": 1728727936,
+          "time": "2024年10月12日 18:12"
+        },
+        {
+          "name": "Handy and Hardy",
+          "unlockTimestamp": 1728790610,
+          "time": "2024年10月13日 11:36"
+        },
+        {
+          "name": "Temple of Taint",
+          "unlockTimestamp": 1729256464,
+          "time": "2024年10月18日 21:01"
+        },
+        {
+          "name": "Blazing Black Wind",
+          "unlockTimestamp": 1783945389,
+          "time": "2026年7月13日 20:23"
+        },
+        {
+          "name": "Creative Concoction",
+          "unlockTimestamp": 1783954895,
+          "time": "2026年7月13日 23:01"
+        },
+        {
+          "name": "Sound in Stone",
+          "unlockTimestamp": 1784018971,
+          "time": "2026年7月14日 16:49"
+        },
+        {
+          "name": "Cursed Clan",
+          "unlockTimestamp": 1784021727,
+          "time": "2026年7月14日 17:35"
+        },
+        {
+          "name": "The Stone's Secret",
+          "unlockTimestamp": 1784041542,
+          "time": "2026年7月14日 23:05"
+        },
+        {
+          "name": "Oṃ Maṇi Padme Hūm",
+          "unlockTimestamp": 1784041662,
+          "time": "2026年7月14日 23:07"
+        },
+        {
+          "name": "Gleams of Gold",
+          "unlockTimestamp": 1784116044,
+          "time": "2026年7月15日 19:47"
+        },
+        {
+          "name": "Buried in the Sand",
+          "unlockTimestamp": 1784187928,
+          "time": "2026年7月16日 15:45"
+        },
+        {
+          "name": "The Tiger Family",
+          "unlockTimestamp": 1784187933,
+          "time": "2026年7月16日 15:45"
+        },
+        {
+          "name": "Cage of Claws",
+          "unlockTimestamp": 1784191115,
+          "time": "2026年7月16日 16:38"
+        },
+        {
+          "name": "Precious Pills",
+          "unlockTimestamp": 1784623990,
+          "time": "2026年7月21日 16:53"
+        },
+        {
+          "name": "Death in Despair",
+          "unlockTimestamp": 1784883611,
+          "time": "2026年7月24日 17:00"
+        },
+        {
+          "name": "Shifting Sands",
+          "unlockTimestamp": 1785070847,
+          "time": "2026年7月26日 21:00"
+        },
+        {
+          "name": "A Great Gust",
+          "unlockTimestamp": 1785071846,
+          "time": "2026年7月26日 21:17"
+        },
+        {
+          "name": "Voice Vanquished",
+          "unlockTimestamp": 1785136445,
+          "time": "2026年7月27日 15:14"
+        },
+        {
+          "name": "Karma of Kang-Jin",
+          "unlockTimestamp": 1785139302,
+          "time": "2026年7月27日 16:01"
+        },
+        {
+          "name": "Shell and Scales",
+          "unlockTimestamp": 1785200662,
+          "time": "2026年7月28日 09:04"
+        },
+        {
+          "name": "Thousand-Mile Quest",
+          "unlockTimestamp": 1785314546,
+          "time": "2026年7月29日 16:42"
+        },
+        {
+          "name": "Corrupted Captains",
+          "unlockTimestamp": 1785315180,
+          "time": "2026年7月29日 16:53"
+        },
+        {
+          "name": "Secret in the Scroll",
+          "unlockTimestamp": 1785316416,
+          "time": "2026年7月29日 17:13"
+        },
+        {
+          "name": "Boundless Bitterness",
+          "unlockTimestamp": 1785483252,
+          "time": "2026年7月31日 15:34"
+        },
+        {
+          "name": "Pound and Perfect",
+          "unlockTimestamp": 1785483525,
+          "time": "2026年7月31日 15:38"
+        },
+        {
+          "name": "Happy Harvest",
+          "unlockTimestamp": 1785677250,
+          "time": "2026年8月2日 21:27"
+        },
+        {
+          "name": "Devoted Disciples",
+          "unlockTimestamp": 1785743448,
+          "time": "2026年8月3日 15:50"
+        },
+        {
+          "name": "Lust and Dust",
+          "unlockTimestamp": 1785745256,
+          "time": "2026年8月3日 16:20"
+        },
+        {
+          "name": "Marvelous Melon",
+          "unlockTimestamp": 1785746080,
+          "time": "2026年8月3日 16:34"
+        },
+        {
+          "name": "Matches with the Macaque",
+          "unlockTimestamp": 1785808897,
+          "time": "2026年8月4日 10:01"
+        },
+        {
+          "name": "Nifty Nonsense",
+          "unlockTimestamp": 1785810129,
+          "time": "2026年8月4日 10:22"
+        },
+        {
+          "name": "Mud on His Face",
+          "unlockTimestamp": 1785983469,
+          "time": "2026年8月6日 10:31"
+        },
+        {
+          "name": "Gnashing Grudge",
+          "unlockTimestamp": 1785988357,
+          "time": "2026年8月6日 11:52"
+        },
+        {
+          "name": "Passion Passes",
+          "unlockTimestamp": 1785989870,
+          "time": "2026年8月6日 12:17"
+        },
+        {
+          "name": "Secret in Purple Cloud",
+          "unlockTimestamp": 1786074298,
+          "time": "2026年8月7日 11:44"
+        },
+        {
+          "name": "The Wayward Ways",
+          "unlockTimestamp": 1786075838,
+          "time": "2026年8月7日 12:10"
+        },
+        {
+          "name": "Misfit with Merit",
+          "unlockTimestamp": 1786088755,
+          "time": "2026年8月7日 15:45"
+        },
+        {
+          "name": "The Cockerel Crowed",
+          "unlockTimestamp": 1786527976,
+          "time": "2026年8月12日 17:46"
+        },
+        {
+          "name": "Behold the Betrayal",
+          "unlockTimestamp": 1786610007,
+          "time": "2026年8月13日 16:33"
+        },
+        {
+          "name": "The Furnace Boy",
+          "unlockTimestamp": 1786778351,
+          "time": "2026年8月15日 15:19"
+        },
+        {
+          "name": "Urge Unfulfilled",
+          "unlockTimestamp": 1786779855,
+          "time": "2026年8月15日 15:44"
+        },
+        {
+          "name": "A Willing Warrior",
+          "unlockTimestamp": 1786798380,
+          "time": "2026年8月15日 20:53"
+        },
+        {
+          "name": "Three Teams of Two",
+          "unlockTimestamp": 1786799032,
+          "time": "2026年8月15日 21:03"
+        },
+        {
+          "name": "Souls in the Stalks",
+          "unlockTimestamp": 1786870372,
+          "time": "2026年8月16日 16:52"
+        },
+        {
+          "name": "The Soaring Slash",
+          "unlockTimestamp": 1786871449,
+          "time": "2026年8月16日 17:10"
+        },
+        {
+          "name": "Flaming Fury",
+          "unlockTimestamp": 1787112555,
+          "time": "2026年8月19日 12:09"
+        },
+        {
+          "name": "Treasure Trove",
+          "unlockTimestamp": 1787122467,
+          "time": "2026年8月19日 14:54"
+        },
+        {
+          "name": "Brews and Barrels",
+          "unlockTimestamp": 1787124643,
+          "time": "2026年8月19日 15:30"
+        },
+        {
+          "name": "The Loong Pattern",
+          "unlockTimestamp": 1787127103,
+          "time": "2026年8月19日 16:11"
+        },
+        {
+          "name": "The Cloud Claimed",
+          "unlockTimestamp": 1787197730,
+          "time": "2026年8月20日 11:48"
+        },
+        {
+          "name": "Guardian of Gear",
+          "unlockTimestamp": 1787302371,
+          "time": "2026年8月21日 16:52"
+        },
+        {
+          "name": "The Clamor of Frogs",
+          "unlockTimestamp": 1787303883,
+          "time": "2026年8月21日 17:18"
+        },
+        {
+          "name": "The Five Skandhas",
+          "unlockTimestamp": 1787380893,
+          "time": "2026年8月22日 14:41"
+        },
+        {
+          "name": "Frost and Flame",
+          "unlockTimestamp": 1787399116,
+          "time": "2026年8月22日 19:45"
+        },
+        {
+          "name": "Mei of Memory",
+          "unlockTimestamp": 1787477599,
+          "time": "2026年8月23日 17:33"
+        },
+        {
+          "name": "Scenic Seeker",
+          "unlockTimestamp": 1788064019,
+          "time": "2026年8月30日 12:26"
+        },
+        {
+          "name": "Meet the Match",
+          "unlockTimestamp": 1788340136,
+          "time": "2026年9月2日 17:08"
+        },
+        {
+          "name": "Full of Forms",
+          "unlockTimestamp": 1788340460,
+          "time": "2026年9月2日 17:14"
+        },
+        {
+          "name": "A Duel of Destiny",
+          "unlockTimestamp": 1788529735,
+          "time": "2026年9月4日 21:48"
+        },
+        {
+          "name": "Six Senses Secured",
+          "unlockTimestamp": 1788531939,
+          "time": "2026年9月4日 22:25"
+        },
+        {
+          "name": "Master of Magic",
+          "unlockTimestamp": 1788531943,
+          "time": "2026年9月4日 22:25"
+        },
+        {
+          "name": "Medicine Meal",
+          "unlockTimestamp": 1788588665,
+          "time": "2026年9月5日 14:11"
+        }
+      ]
+    },
+    {
+      "appid": 1091500,
+      "name": "赛博朋克 2077",
+      "hours_display": "91 小时",
+      "xml_status": "xml",
+      "unlocked": 32,
+      "total": 57,
+      "unlocks": [
+        {
+          "name": "The Fool",
+          "unlockTimestamp": 1765632930,
+          "time": "2025年12月13日 21:35"
+        },
+        {
+          "name": "Right Back At Ya",
+          "unlockTimestamp": 1767258654,
+          "time": "2026年1月1日 17:10"
+        },
+        {
+          "name": "The Lovers",
+          "unlockTimestamp": 1767871321,
+          "time": "2026年1月8日 19:22"
+        },
+        {
+          "name": "Gun Fu",
+          "unlockTimestamp": 1767871806,
+          "time": "2026年1月8日 19:30"
+        },
+        {
+          "name": "The Wheel of Fortune",
+          "unlockTimestamp": 1769239831,
+          "time": "2026年1月24日 15:30"
+        },
+        {
+          "name": "Life of the Road",
+          "unlockTimestamp": 1769255670,
+          "time": "2026年1月24日 19:54"
+        },
+        {
+          "name": "Stanislavski's Method",
+          "unlockTimestamp": 1769255670,
+          "time": "2026年1月24日 19:54"
+        },
+        {
+          "name": "True Soldier",
+          "unlockTimestamp": 1770458013,
+          "time": "2026年2月7日 17:53"
+        },
+        {
+          "name": "The Hermit",
+          "unlockTimestamp": 1770458724,
+          "time": "2026年2月7日 18:05"
+        },
+        {
+          "name": "Christmas Tree Attack",
+          "unlockTimestamp": 1770460003,
+          "time": "2026年2月7日 18:26"
+        },
+        {
+          "name": "The High Priestess",
+          "unlockTimestamp": 1770462086,
+          "time": "2026年2月7日 19:01"
+        },
+        {
+          "name": "Bushido and Chill",
+          "unlockTimestamp": 1770467412,
+          "time": "2026年2月7日 20:30"
+        },
+        {
+          "name": "All the President's Men",
+          "unlockTimestamp": 1771135397,
+          "time": "2026年2月15日 14:03"
+        },
+        {
+          "name": "Arachnophobia",
+          "unlockTimestamp": 1771137834,
+          "time": "2026年2月15日 14:43"
+        },
+        {
+          "name": "Full Body Conversion",
+          "unlockTimestamp": 1771144665,
+          "time": "2026年2月15日 16:37"
+        },
+        {
+          "name": "Two Heads, One Bullet",
+          "unlockTimestamp": 1771250457,
+          "time": "2026年2月16日 22:00"
+        },
+        {
+          "name": "Spin Doctor",
+          "unlockTimestamp": 1771751039,
+          "time": "2026年2月22日 17:03"
+        },
+        {
+          "name": "The Sun",
+          "unlockTimestamp": 1771837807,
+          "time": "2026年2月23日 17:10"
+        },
+        {
+          "name": "The World",
+          "unlockTimestamp": 1771837807,
+          "time": "2026年2月23日 17:10"
+        },
+        {
+          "name": "Temperance",
+          "unlockTimestamp": 1771923523,
+          "time": "2026年2月24日 16:58"
+        },
+        {
+          "name": "King of Wands",
+          "unlockTimestamp": 1772079946,
+          "time": "2026年2月26日 12:25"
+        },
+        {
+          "name": "The APB is Not Enough",
+          "unlockTimestamp": 1772171077,
+          "time": "2026年2月27日 13:44"
+        },
+        {
+          "name": "Master Crafter",
+          "unlockTimestamp": 1772172492,
+          "time": "2026年2月27日 14:08"
+        },
+        {
+          "name": "To Protect and Serve",
+          "unlockTimestamp": 1772182787,
+          "time": "2026年2月27日 16:59"
+        },
+        {
+          "name": "Legend of The Afterlife",
+          "unlockTimestamp": 1772251631,
+          "time": "2026年2月28日 12:07"
+        },
+        {
+          "name": "The Star",
+          "unlockTimestamp": 1772856748,
+          "time": "2026年3月7日 12:12"
+        },
+        {
+          "name": "King of Pentacles",
+          "unlockTimestamp": 1775234487,
+          "time": "2026年4月4日 00:41"
+        },
+        {
+          "name": "The Tower",
+          "unlockTimestamp": 1775244039,
+          "time": "2026年4月4日 03:20"
+        },
+        {
+          "name": "The Quick and the Dead",
+          "unlockTimestamp": 1775368772,
+          "time": "2026年4月5日 13:59"
+        },
+        {
+          "name": "V for Vendetta",
+          "unlockTimestamp": 1780127108,
+          "time": "2026年5月30日 15:45"
+        },
+        {
+          "name": "Judy vs Night City",
+          "unlockTimestamp": 1781159254,
+          "time": "2026年6月11日 14:27"
+        },
+        {
+          "name": "Judgement Day",
+          "unlockTimestamp": 1781938179,
+          "time": "2026年6月20日 14:49"
+        }
+      ]
+    },
+    {
+      "appid": 4115450,
+      "name": "影之刃零",
+      "hours_display": "50 小时",
+      "xml_status": "xml",
+      "unlocked": 52,
+      "total": 66,
+      "unlocks": [
+        {
+          "name": "The Heart's Journey",
+          "unlockTimestamp": 1793252522,
+          "time": "2026年10月29日 13:42"
+        },
+        {
+          "name": "Way of the Phantom",
+          "unlockTimestamp": 1793284921,
+          "time": "2026年10月29日 22:42"
+        },
+        {
+          "name": "The Rusted Blade",
+          "unlockTimestamp": 1793285645,
+          "time": "2026年10月29日 22:54"
+        },
+        {
+          "name": "The Axe's Grudge",
+          "unlockTimestamp": 1793285814,
+          "time": "2026年10月29日 22:56"
+        },
+        {
+          "name": "An Unwavering Heart",
+          "unlockTimestamp": 1793286930,
+          "time": "2026年10月29日 23:15"
+        },
+        {
+          "name": "The Hunt",
+          "unlockTimestamp": 1793329180,
+          "time": "2026年10月30日 10:59"
+        },
+        {
+          "name": "Blotting Out the Sky",
+          "unlockTimestamp": 1793329378,
+          "time": "2026年10月30日 11:02"
+        },
+        {
+          "name": "A Thousand Cups Drained",
+          "unlockTimestamp": 1793334171,
+          "time": "2026年10月30日 12:22"
+        },
+        {
+          "name": "A Drunken Dream",
+          "unlockTimestamp": 1793334842,
+          "time": "2026年10月30日 12:34"
+        },
+        {
+          "name": "Way of the Blade",
+          "unlockTimestamp": 1793350086,
+          "time": "2026年10月30日 16:48"
+        },
+        {
+          "name": "The Blade's Thirst",
+          "unlockTimestamp": 1793367298,
+          "time": "2026年10月30日 21:34"
+        },
+        {
+          "name": "The Shattered Mirror",
+          "unlockTimestamp": 1793369904,
+          "time": "2026年10月30日 22:18"
+        },
+        {
+          "name": "Nowhere to Stand",
+          "unlockTimestamp": 1793370153,
+          "time": "2026年10月30日 22:22"
+        },
+        {
+          "name": "Fists of Fury",
+          "unlockTimestamp": 1793430534,
+          "time": "2026年10月31日 15:08"
+        },
+        {
+          "name": "A Friend from Thin Air",
+          "unlockTimestamp": 1793458445,
+          "time": "2026年10月31日 22:54"
+        },
+        {
+          "name": "Scarlet Wraithblade",
+          "unlockTimestamp": 1793523544,
+          "time": "2026年11月1日 16:59"
+        },
+        {
+          "name": "Blossom of False Salvation",
+          "unlockTimestamp": 1793529061,
+          "time": "2026年11月1日 18:31"
+        },
+        {
+          "name": "Will We Meet Again?",
+          "unlockTimestamp": 1793529061,
+          "time": "2026年11月1日 18:31"
+        },
+        {
+          "name": "A Wanderer's Honor",
+          "unlockTimestamp": 1793593850,
+          "time": "2026年11月2日 12:30"
+        },
+        {
+          "name": "Into the Deadly Trap",
+          "unlockTimestamp": 1793594703,
+          "time": "2026年11月2日 12:45"
+        },
+        {
+          "name": "Delayed Blast",
+          "unlockTimestamp": 1793597452,
+          "time": "2026年11月2日 13:30"
+        },
+        {
+          "name": "Sword Against the Seven-Stars",
+          "unlockTimestamp": 1793716035,
+          "time": "2026年11月3日 22:27"
+        },
+        {
+          "name": "The Last of Baishan",
+          "unlockTimestamp": 1793765963,
+          "time": "2026年11月4日 12:19"
+        },
+        {
+          "name": "Who Can Judge?",
+          "unlockTimestamp": 1793766055,
+          "time": "2026年11月4日 12:20"
+        },
+        {
+          "name": "Listen to Every Flower",
+          "unlockTimestamp": 1793766126,
+          "time": "2026年11月4日 12:22"
+        },
+        {
+          "name": "The Lion's Spirit Lives On",
+          "unlockTimestamp": 1793768679,
+          "time": "2026年11月4日 13:04"
+        },
+        {
+          "name": "Three Wardens Fall",
+          "unlockTimestamp": 1793793157,
+          "time": "2026年11月4日 19:52"
+        },
+        {
+          "name": "A World Gone Hollow",
+          "unlockTimestamp": 1793793492,
+          "time": "2026年11月4日 19:58"
+        },
+        {
+          "name": "Turning the Tide",
+          "unlockTimestamp": 1793847765,
+          "time": "2026年11月5日 11:02"
+        },
+        {
+          "name": "Together Till the End",
+          "unlockTimestamp": 1793848852,
+          "time": "2026年11月5日 11:20"
+        },
+        {
+          "name": "Collector’s Notes",
+          "unlockTimestamp": 1793851794,
+          "time": "2026年11月5日 12:09"
+        },
+        {
+          "name": "Crossroads of Blood",
+          "unlockTimestamp": 1793883624,
+          "time": "2026年11月5日 21:00"
+        },
+        {
+          "name": "Where Have Old Friends Gone?",
+          "unlockTimestamp": 1793883921,
+          "time": "2026年11月5日 21:05"
+        },
+        {
+          "name": "Nothing Goes to Waste",
+          "unlockTimestamp": 1793885048,
+          "time": "2026年11月5日 21:24"
+        },
+        {
+          "name": "Master of the Misty Waters",
+          "unlockTimestamp": 1793886112,
+          "time": "2026年11月5日 21:41"
+        },
+        {
+          "name": "Phantom Arsenal",
+          "unlockTimestamp": 1793888728,
+          "time": "2026年11月5日 22:25"
+        },
+        {
+          "name": "Overwhelming Force",
+          "unlockTimestamp": 1793893651,
+          "time": "2026年11月5日 23:47"
+        },
+        {
+          "name": "The White Shadow",
+          "unlockTimestamp": 1793931836,
+          "time": "2026年11月6日 10:23"
+        },
+        {
+          "name": "Forbidden Arts Beneath the Lake",
+          "unlockTimestamp": 1793931949,
+          "time": "2026年11月6日 10:25"
+        },
+        {
+          "name": "Muddy Waters Run Deep",
+          "unlockTimestamp": 1793932131,
+          "time": "2026年11月6日 10:28"
+        },
+        {
+          "name": "Phantom and Blade",
+          "unlockTimestamp": 1793948599,
+          "time": "2026年11月6日 15:03"
+        },
+        {
+          "name": "All Return to Dust",
+          "unlockTimestamp": 1793951553,
+          "time": "2026年11月6日 15:52"
+        },
+        {
+          "name": "Blood Heralds the Dawn",
+          "unlockTimestamp": 1793951830,
+          "time": "2026年11月6日 15:57"
+        },
+        {
+          "name": "A Tempered Ten",
+          "unlockTimestamp": 1793952444,
+          "time": "2026年11月6日 16:07"
+        },
+        {
+          "name": "Skill Over Strength",
+          "unlockTimestamp": 1793952634,
+          "time": "2026年11月6日 16:10"
+        },
+        {
+          "name": "Saw It Through",
+          "unlockTimestamp": 1793953501,
+          "time": "2026年11月6日 16:25"
+        },
+        {
+          "name": "The Four Freed",
+          "unlockTimestamp": 1793956628,
+          "time": "2026年11月6日 17:17"
+        },
+        {
+          "name": "Spectral Blade",
+          "unlockTimestamp": 1794026103,
+          "time": "2026年11月7日 12:35"
+        },
+        {
+          "name": "Even Trees Know Sorrow",
+          "unlockTimestamp": 1794031098,
+          "time": "2026年11月7日 13:58"
+        },
+        {
+          "name": "Through Frost and Snow",
+          "unlockTimestamp": 1794033288,
+          "time": "2026年11月7日 14:34"
+        },
+        {
+          "name": "All Dreams Must End",
+          "unlockTimestamp": 1794034937,
+          "time": "2026年11月7日 15:02"
+        },
+        {
+          "name": "With Heart and Blood",
+          "unlockTimestamp": 1794036139,
+          "time": "2026年11月7日 15:22"
+        }
+      ]
+    },
+    {
+      "appid": 413150,
+      "name": "星露谷物语",
+      "hours_display": "39 小时",
+      "xml_status": "xml",
+      "unlocked": 9,
+      "total": 49,
+      "unlocks": [
+        {
+          "name": "Greenhorn",
+          "unlockTimestamp": 1792725234,
+          "time": "2026年10月23日 11:13"
+        },
+        {
+          "name": "Cowpoke",
+          "unlockTimestamp": 1792821531,
+          "time": "2026年10月24日 13:58"
+        },
+        {
+          "name": "Fisherman",
+          "unlockTimestamp": 1792830786,
+          "time": "2026年10月24日 16:33"
+        },
+        {
+          "name": "Moving Up",
+          "unlockTimestamp": 1792833670,
+          "time": "2026年10月24日 17:21"
+        },
+        {
+          "name": "Mother Catch",
+          "unlockTimestamp": 1792988125,
+          "time": "2026年10月26日 12:15"
+        },
+        {
+          "name": "A New Friend",
+          "unlockTimestamp": 1793075558,
+          "time": "2026年10月27日 12:32"
+        },
+        {
+          "name": "D.I.Y.",
+          "unlockTimestamp": 1793110741,
+          "time": "2026年10月27日 22:19"
+        },
+        {
+          "name": "Monoculture",
+          "unlockTimestamp": 1794054993,
+          "time": "2026年11月7日 20:36"
+        },
+        {
+          "name": "Singular Talent",
+          "unlockTimestamp": 1795495686,
+          "time": "2026年11月24日 12:48",
+          "api_name": "achievement_singulartalent"
+        }
+      ]
+    },
+    {
+      "appid": 730,
+      "name": "反恐精英 2",
+      "hours_display": "34.2 小时",
+      "xml_status": "html"
+    },
+    {
+      "appid": 1174180,
+      "name": "荒野大镖客 2",
+      "hours_display": "24 小时",
+      "xml_status": "xml",
+      "unlocked": 4,
+      "total": 51,
+      "unlocks": [
+        {
+          "name": "Just a Scratch",
+          "unlockTimestamp": 1783776299,
+          "time": "2026年7月11日 21:24"
+        },
+        {
+          "name": "Back in the Mud",
+          "unlockTimestamp": 1783951241,
+          "time": "2026年7月13日 22:00"
+        },
+        {
+          "name": "Give to the Poor",
+          "unlockTimestamp": 1795615739,
+          "time": "2026年11月25日 22:08",
+          "api_name": "achievement19"
+        },
+        {
+          "name": "Trusty Steed",
+          "unlockTimestamp": 1795766467,
+          "time": "2026年11月27日 16:01",
+          "api_name": "achievement34"
+        }
+      ]
+    },
+    {
+      "appid": 814380,
+      "name": "只狼：影逝二度",
+      "hours_display": "41 小时",
+      "xml_status": "xml",
+      "unlocked": 10,
+      "total": 34,
+      "unlocks": [
+        {
+          "name": "Revered Blade",
+          "unlockTimestamp": 1791086860,
+          "time": "2026年10月4日 12:07",
+          "api_name": "ACH16"
+        },
+        {
+          "name": "Shinobi Prosthetic",
+          "unlockTimestamp": 1791088800,
+          "time": "2026年10月4日 12:40",
+          "api_name": "ACH17"
+        },
+        {
+          "name": "Resurrection",
+          "unlockTimestamp": 1791095249,
+          "time": "2026年10月4日 14:27",
+          "api_name": "ACH19"
+        },
+        {
+          "name": "Memorial Mob",
+          "unlockTimestamp": 1794389121,
+          "time": "2026年11月11日 17:25",
+          "api_name": "ACH18"
+        },
+        {
+          "name": "Gyoubu Masataka Oniwa",
+          "unlockTimestamp": 1794455974,
+          "time": "2026年11月12日 11:59",
+          "api_name": "ACH20"
+        },
+        {
+          "name": "The Phantom Lady Butterfly",
+          "unlockTimestamp": 1794750650,
+          "time": "2026年11月15日 21:50",
+          "api_name": "ACH21"
+        },
+        {
+          "name": "Genichiro Ashina",
+          "unlockTimestamp": 1794903974,
+          "time": "2026年11月17日 16:26",
+          "api_name": "ACH22"
+        },
+        {
+          "name": "Folding Screen Monkeys",
+          "unlockTimestamp": 1794909515,
+          "time": "2026年11月17日 17:58",
+          "api_name": "ACH25"
+        },
+        {
+          "name": "Guardian Ape",
+          "unlockTimestamp": 1794996659,
+          "time": "2026年11月18日 18:10",
+          "api_name": "ACH23"
+        },
+        {
+          "name": "All Prosthetic Tools",
+          "unlockTimestamp": 1794996789,
+          "time": "2026年11月18日 18:13",
+          "api_name": "ACH05"
+        }
+      ]
+    },
+    {
+      "appid": 3595230,
+      "name": "使命召唤：现代战争 II 2022",
+      "hours_display": "2.5 小时",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 24,
+      "unlocks": []
+    },
+    {
+      "appid": 883710,
+      "name": "生化危机 2",
+      "hours_display": "2.2 小时",
+      "xml_status": "xml",
+      "unlocked": 7,
+      "total": 44,
+      "unlocks": [
+        {
+          "name": "Welcome to the City of the Dead",
+          "unlockTimestamp": 1789715625,
+          "time": "2026年9月18日 15:13"
+        },
+        {
+          "name": "The Basics of Survival",
+          "unlockTimestamp": 1789716826,
+          "time": "2026年9月18日 15:33"
+        },
+        {
+          "name": "That'll Hold 'Em",
+          "unlockTimestamp": 1789716890,
+          "time": "2026年9月18日 15:34"
+        },
+        {
+          "name": "First Break-In",
+          "unlockTimestamp": 1789717464,
+          "time": "2026年9月18日 15:44"
+        },
+        {
+          "name": "Customizer",
+          "unlockTimestamp": 1789717473,
+          "time": "2026年9月18日 15:44"
+        },
+        {
+          "name": "Eat This!",
+          "unlockTimestamp": 1789717667,
+          "time": "2026年9月18日 15:47"
+        },
+        {
+          "name": "Hip to Add Squares",
+          "unlockTimestamp": 1789718099,
+          "time": "2026年9月18日 15:54"
+        }
+      ]
+    },
+    {
+      "appid": 2073850,
+      "name": "THE FINALS",
+      "hours_display": "65 分钟",
+      "xml_status": "xml",
+      "unlocked": 1,
+      "total": 50,
+      "unlocks": [
+        {
+          "name": "Lesson Learner",
+          "unlockTimestamp": 1706437034,
+          "time": "2024年1月28日 18:17"
+        }
+      ]
+    },
+    {
+      "appid": 2507950,
+      "name": "三角洲行动",
+      "hours_display": "45 分钟",
+      "xml_status": "xml",
+      "unlocked": 1,
+      "total": 53,
+      "unlocks": [
+        {
+          "name": "My Turf",
+          "unlockTimestamp": 1791014749,
+          "time": "2026年10月3日 16:05"
+        }
+      ]
+    },
+    {
+      "appid": 292030,
+      "name": "巫师 3：狂猎",
+      "hours_display": "43 分钟",
+      "xml_status": "xml",
+      "unlocked": 1,
+      "total": 78,
+      "unlocks": [
+        {
+          "name": "Fist of the South Star",
+          "unlockTimestamp": 1783246728,
+          "time": "2026年7月5日 18:18"
+        }
+      ]
+    },
+    {
+      "appid": 304390,
+      "name": "荣耀战魂",
+      "hours_display": "41 分钟",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 60,
+      "unlocks": []
+    },
+    {
+      "appid": 958260,
+      "name": "死或生 沙滩排球：维纳斯假期",
+      "hours_display": "31 分钟",
+      "xml_status": "html"
+    },
+    {
+      "appid": 3472040,
+      "name": "NBA 2K26",
+      "hours_display": "27 分钟",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 48,
+      "unlocks": []
+    },
+    {
+      "appid": 631510,
+      "name": "鬼泣 HD 合集",
+      "hours_display": "22 分钟",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 99,
+      "unlocks": []
+    },
+    {
+      "appid": 359550,
+      "name": "彩虹六号：围攻",
+      "hours_display": "16 分钟",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 48,
+      "unlocks": []
+    },
+    {
+      "appid": 1938090,
+      "name": "使命召唤",
+      "hours_display": "15 分钟",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 175,
+      "unlocks": []
+    },
+    {
+      "appid": 952060,
+      "name": "生化危机 3",
+      "hours_display": "13 分钟",
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 32,
+      "unlocks": []
+    },
+    {
+      "appid": 438100,
+      "name": "VRChat",
+      "hours_display": "8 分钟",
+      "xml_status": "html"
+    },
+    {
+      "appid": 1222140,
+      "name": "底特律：化身为人",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 48,
+      "unlocks": []
+    },
+    {
+      "appid": 4108000,
+      "name": "机械狂欢",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 15,
+      "unlocks": []
+    },
+    {
+      "appid": 1172470,
+      "name": "Apex 英雄",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 12,
+      "unlocks": []
+    },
+    {
+      "appid": 1224230,
+      "name": "底特律：化身为人 Demo",
+      "hours_display": null,
+      "xml_status": "html"
+    },
+    {
+      "appid": 205100,
+      "name": "耻辱",
+      "hours_display": null,
+      "xml_status": "html"
+    },
+    {
+      "appid": 3405690,
+      "name": "EA SPORTS FC 26",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 43,
+      "unlocks": []
+    },
+    {
+      "appid": 654310,
+      "name": "荣耀战魂 测试服",
+      "hours_display": null,
+      "xml_status": "html"
+    },
+    {
+      "appid": 774171,
+      "name": "Muse Dash",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 39,
+      "unlocks": []
+    },
+    {
+      "appid": 952070,
+      "name": "生化危机 抵抗",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 51,
+      "unlocks": []
+    },
+    {
+      "appid": 623990,
+      "name": "彩虹六号：围攻 测试服",
+      "hours_display": null,
+      "xml_status": "html"
+    },
+    {
+      "appid": 447040,
+      "name": "看门狗 2",
+      "hours_display": null,
+      "xml_status": "xml",
+      "unlocked": 0,
+      "total": 55,
+      "unlocks": []
+    }
+  ],
+  "source_hours_note": "On 2026-11-27 (Beijing), public profile hoursOnRecord: Sekiro 41, Red Dead Redemption 2 24, Stardew Valley 39, Cyberpunk 2077 91 (reconfirmed). The public games list (?tab=all&xml=1) returned a sign-in page, so other totals stay as previously recorded official numbers: Phantom Blade Zero 50 hours as of 2026-11-18; Black Myth Wukong 120.9 hours as of 2026-11-17; remaining hours from the 2026-11-10 public games list. Two-week hoursPlayed values were not used as cumulative totals."
+}

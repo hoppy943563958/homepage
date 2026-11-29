@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "appid": 1172470,
+    "language": "schinese",
+    "count": 12,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "THE_PLAYER_0",
+      "name": "大玩家",
+      "description": "玩家等级达到 50",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DECKED_OUT_1",
+      "name": "盛装打扮",
+      "description": "同时穿戴任意两件传说级装备",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TEAM_PLAYER_2",
+      "name": "团队合作者",
+      "description": "使一名队友重生",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FULLY_KITTED_3",
+      "name": "装备完毕",
+      "description": "装备一件配件完整的武器",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "JUMPMASTER_4",
+      "name": "跳伞指挥官",
+      "description": "成为跳伞指挥官5 次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WELL_ROUNDED_5",
+      "name": "面面俱到",
+      "description": "使用 8 名不同的传奇造成 5,000 伤害",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KILL_LEADER_6",
+      "name": "击杀王",
+      "description": "成为击杀王",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_OFFENSE_7",
+      "name": "Apex 突击",
+      "description": "作为突击型角色赢得一场游戏的胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_DEFENSE_8",
+      "name": "Apex 控制",
+      "description": "作为控制型角色赢得一场游戏的胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_SUPPORT_9",
+      "name": "Apex 支援",
+      "description": "作为辅助角色赢得一场游戏的胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_RECON_10",
+      "name": "Apex 侦察",
+      "description": "作为侦察角色赢得一场游戏的胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_LEGEND_11",
+      "name": "Apex 传奇",
+      "description": "使用 8 名不同的传奇赢得一场游戏的胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

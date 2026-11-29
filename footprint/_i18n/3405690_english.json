@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "appid": 3405690,
+    "language": "english",
+    "count": 43,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "Achievement_GOSCC_1",
+      "name": "Masterplan",
+      "description": "Get hired for a job you've added to the Watchlist",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_2",
+      "name": "Treble Glory",
+      "description": "Win a Treble",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_3",
+      "name": "Challenge Accepted",
+      "description": "Successfully complete your first Challenge",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_4",
+      "name": "Expect the Unexpected",
+      "description": "Navigate the unknown",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_5",
+      "name": "Legend on the Pitch",
+      "description": "Field 3 ICONs or Heroes in the same match",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_6",
+      "name": "European Glory",
+      "description": "Win the UEFA Champions League or the UEFA Women's Champions League in Player or Manager Career",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_7",
+      "name": "Tactical Sync",
+      "description": "Field a starting XI with all the players having a Player Role ++",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_8",
+      "name": "Campeones",
+      "description": "Finish as the Champion of your Clubs Playoff table",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_9",
+      "name": "We're Going Up",
+      "description": "Earn a Clubs League Promotion with your Club",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_10",
+      "name": "Top of the Pyramid",
+      "description": "Reach Elite Division with your Club in a Clubs League Season",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_11",
+      "name": "First of Many",
+      "description": "Win your first Clubs League Match",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_12",
+      "name": "Collect Them All",
+      "description": "Unlock 3 Archetypes",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_13",
+      "name": "Very Particular Set of Skills",
+      "description": "Unlock and equip a Specialization with an Archetype",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_14",
+      "name": "Shop 'Til You Drop",
+      "description": "Purchase any Archetype content gated item from the store",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_15",
+      "name": "Gold Standard",
+      "description": "Reach Gold level with an Archetype",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_16",
+      "name": "In a Rush",
+      "description": "Improve your Rush Rank in Clubs",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_17",
+      "name": "Football Friend",
+      "description": "Participate in a Clubs Rush Live Event with one or more friends",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_18",
+      "name": "KO Kings",
+      "description": "Win a Clubs Rush Live Event",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_19",
+      "name": "Dead-ball Specialist",
+      "description": "Score a goal from a Free Kick",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_20",
+      "name": "Intuition and Execution",
+      "description": "Win a penalty shoot-out without missing",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_21",
+      "name": "Power Shot",
+      "description": "Score a goal using the Power Shot mechanic",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_22",
+      "name": "Bring It On",
+      "description": "Play and win a match on Legendary difficulty with Competitor mode turned on during any offline mode",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_23",
+      "name": "Surgical Aim",
+      "description": "Complete 25 Precision Passes",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_24",
+      "name": "Bullseye",
+      "description": "Score a goal using Precision Shooting",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_25",
+      "name": "PlayStyles+",
+      "description": "Score a goal with an active PlayStyle+",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_26",
+      "name": "Tactical Mastermind",
+      "description": "Create, customize and name your own Tactic",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_27",
+      "name": "Clean Sheet",
+      "description": "Get a clean sheet while playing Be-A-Goalkeeper in Career Mode or in Clubs",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_28",
+      "name": "Authenticity",
+      "description": "Play a match with the Authentic Gameplay Type selected in Kick Off, Tournaments or in Career Mode",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_29",
+      "name": "Squad Builder Extraordinaire",
+      "description": "Complete 10 Squad Building Challenges in Football Ultimate Team",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_30",
+      "name": "Bounty Buster",
+      "description": "Successfully complete a Bounty in UT Division Rivals",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_31",
+      "name": "Full Chemistry Charge",
+      "description": "Build a squad with 33 Chemistry Points in Football Ultimate Team. Excludes Concept Players and SBCs",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_32",
+      "name": "Tactical Designer",
+      "description": "Create your own custom Tactic in Football Ultimate Team",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_33",
+      "name": "Defensive Dynamo",
+      "description": "Keep 10 clean sheets in UT Squad Battles",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_34",
+      "name": "Final Evolutionary Stage",
+      "description": "Complete an Evolution and claim the upgrades in UT",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_35",
+      "name": "Champion’s Debut",
+      "description": "Play in a Champions Event in Football Ultimate Team",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_36",
+      "name": "Mythic Milestone",
+      "description": "Reach 200 Club appearances with a player in Football Ultimate Team",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_37",
+      "name": "Makeover Maestro",
+      "description": "Successfully complete a Cosmetic Evolution in Football Ultimate Team",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_38",
+      "name": "Event Explorer",
+      "description": "Play in an Event in Football Ultimate Team",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_39",
+      "name": "European Legend",
+      "description": "Win the UEFA Champions League Final",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_40",
+      "name": "Best of Five",
+      "description": "Play 5 H2H matches with a friend in Kick Off",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_41",
+      "name": "Football is Everything",
+      "description": "Play a Women's International football match",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_42",
+      "name": "One Season, wonderful!",
+      "description": "Fully complete and unlock all levels in a Season Pass",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_43",
+      "name": "All Aboard the Premium Track!",
+      "description": "Fully complete and unlock all levels in the Premium Pass",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "appid": 952070,
+    "language": "schinese",
+    "count": 51,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "1",
+      "name": "团队精神",
+      "description": "使用每个幸存者完成一场比赛，均在无人身亡的情况下全队成功逃脱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "2",
+      "name": "难逃一死",
+      "description": "使用每个操纵者角色完成一场比赛，均未让任何幸存者逃脱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "3",
+      "name": "后会无期",
+      "description": "使用任一幸存者在超时期间成功通关任一出口。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "4",
+      "name": "重伤逃出",
+      "description": "使用幸存者，在感染至第3阶段的状态下逃脱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "5",
+      "name": "这才称得上是枪",
+      "description": "用安装在同一个摄像头上的枪支攻击 2 名幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "6",
+      "name": "你需要润喉糖吗？",
+      "description": "让幸存者们在一场比赛中咳嗽 30 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "7",
+      "name": "加紧脚步",
+      "description": "在 10 分钟内逃脱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "8",
+      "name": "过早歼灭",
+      "description": "使用一次操纵者，在幸存者通关区域 2 前赢得比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "9",
+      "name": "小白鼠",
+      "description": "完成幸存者教程。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "10",
+      "name": "屏蔽视线",
+      "description": "让 2 个摄像头同时处于失效状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "11",
+      "name": "狂轰滥炸",
+      "description": "使用爆炸型武器，一次炸死 3 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "12",
+      "name": "分享的美德",
+      "description": "一场比赛中全队幸存者同时都至少拥有 1 件特殊武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "13",
+      "name": "武器得来不易",
+      "description": "在一场比赛中损坏 3 个近战武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "14",
+      "name": "调皮的小鬼",
+      "description": "在一场比赛中 3 次让生物武器无法行动。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "15",
+      "name": "回到岗位",
+      "description": "在一场比赛中救援所有队友。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "16",
+      "name": "吃我一记",
+      "description": "装备瓦莱莉的爆破知识中的反击，在一场比赛中反击 3 个敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "17",
+      "name": "重建团队",
+      "description": "使用瓦莱莉，在一场比赛中 3 次使用改良急救喷雾救援濒死的队友。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "18",
+      "name": "看到你了",
+      "description": "使用瓦莱莉的求生本能，在一场比赛中标记 40 个物品或威胁。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "19",
+      "name": "珍纽瑞先开枪",
+      "description": "使用珍纽瑞，在操纵者开枪前使一个安装了枪支的摄像头失效。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "20",
+      "name": "严密监控",
+      "description": "使用珍纽瑞，在一场比赛中 15 次使摄像头失效。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "21",
+      "name": "花钱求胜",
+      "description": "装备珍纽瑞的网购狂欢节中的军火库，从装备箱购买 1 件特殊武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "22",
+      "name": "拜倒在女王裙下",
+      "description": "使用贝卡的岗哨姿态，在一场比赛中杀死 5 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "23",
+      "name": "枪与弹药",
+      "description": "使用贝卡，在一场比赛中消耗 300 发弹药。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "24",
+      "name": "100次歼灭",
+      "description": "使用一次贝卡的枪林弹雨，射出 100 发子弹。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "25",
+      "name": "出乎意料",
+      "description": "使用马丁的闪光棒，阻挠抓捕到队友的生物武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "26",
+      "name": "有没有让你来电？",
+      "description": "装备马丁的自制地雷中的电击，一次电击 3 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "27",
+      "name": "还有更多陷阱吗？",
+      "description": "使用马丁，在一场比赛中摧毁或利用除雷工兵拆除10 个陷阱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "28",
+      "name": "你充满了坚毅决心",
+      "description": "装备泰隆的坚毅决心中的自我急救，自救后再救援另一名幸存者。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "29",
+      "name": "一石二鸟",
+      "description": "使用泰隆的强力踢击，一次踢飞 2 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30",
+      "name": "碰不到我",
+      "description": "使用泰隆，逃脱成功且未被敌人抓捕到。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "31",
+      "name": "我是金刚不坏之身",
+      "description": "在 90 秒内发动2次山姆的铁拳。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "32",
+      "name": "你已经死了",
+      "description": "使用山姆，在 30 秒内近距离攻击并消灭 5 只怪物。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "33",
+      "name": "我需要治疗",
+      "description": "使用山姆，在不使用恢复生命值的物品的情况下逃脱成功。(可以接受队友的治疗)",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "34",
+      "name": "快看我，现在是操纵者了！",
+      "description": "完成操纵者教程。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "35",
+      "name": "超级强化",
+      "description": "使用亚妮，让带有 3 种强化效果的怪物存活 1 分钟。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "36",
+      "name": "努力强化",
+      "description": "使用亚妮，在一场比赛中同时赋予8 只怪物至少 1 种强化效果。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "37",
+      "name": "G 的意志",
+      "description": "在一场比赛中成功使用 2 次 G-柏金的虐杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "38",
+      "name": "踩地雷",
+      "description": "使用亚历克斯，在一场比赛中用爆炸型陷阱 4 次使幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "39",
+      "name": "认真染病",
+      "description": "装备亚历克斯的生化危机中的疫病流行，在一场比赛中赋予4 只怪物感染能力。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "40",
+      "name": "恰好爆炸",
+      "description": "使用亚历克斯，在一场比赛中使用食人树的自爆攻击 1 名幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "41",
+      "name": "时间到，来吧！",
+      "description": "使用史班瑟，在一场比赛中在物质消灭墙发动时耗尽时间获胜。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "42",
+      "name": "压倒性的能量",
+      "description": "使用史班瑟，将生化能量维持在 8 个单位以上至少 2 分钟。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "43",
+      "name": "发牌能手",
+      "description": "使用史班瑟，在一分钟内发动 10 张技能卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "44",
+      "name": "真是一发不可收拾",
+      "description": "使用丹尼尔，在一场比赛中控制怪物至少2次攻击幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "45",
+      "name": "就是要搞怪",
+      "description": "使用丹尼尔，连续4 次使用消耗至少 4个单位生化能量的怪物型技能卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "46",
+      "name": "认真一拳",
+      "description": "在一场比赛中2次使用暴君的蛮牛冲撞攻击幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "47",
+      "name": "复仇时刻",
+      "description": "使用操纵者，在最后的逃生出口打开期间获胜。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "48",
+      "name": "尘归尘土归土",
+      "description": "在区域 1 中攻击一名持有门锁碎片的幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "49",
+      "name": "别想通过",
+      "description": "在一场比赛中锁10次门。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "50",
+      "name": "迎接黑暗",
+      "description": "在一场比赛中关闭10 次灯光。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "51",
+      "name": "进攻是最好的防御",
+      "description": "在区域 2 控制保安丧尸攻击一名幸存者至濒死状态。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

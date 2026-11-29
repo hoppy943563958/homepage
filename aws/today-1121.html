@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/21）</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/21）</h1>
+  <p>今晚两场：先把 11/20 未完成的弱项加练补完，成绩 6/8；再按考试形态做 65 题模拟，其中第 65 题是计分规则元题、已排除，不计分题是 64 题、56 对 8 错。这是等权练习分，不能换算成官方 100–1000 的量表分。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">模拟计分</div><div class="v">56/64</div></div>
+  <div class="metric"><div class="k">模拟错误</div><div class="v">8 题</div></div>
+  <div class="metric"><div class="k">加练补完</div><div class="v">6/8</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 3 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">先看结论</div>
+  大块服务辨识比昨天更稳，CloudFormation、WAF、IAM 角色这些一遍就过。但加练里能选对的 EBS/EFS、根用户 MFA，一换到模拟长题又错了；RDS 终端节点和可用区/区域是加练、模拟连错。新错是资本支出变运营支出、把 CloudFront 当成多可用区、把 CloudWatch 和 CloudTrail 认反。方向对，这几个点还没收口。56/64 不能证明已经到了官方 700 分。
+</div>
+<p><a href="today-1120-mock.html" style="color:var(--accent)">11/20 模拟 56/65</a> · <a href="today-1120.html" style="color:var(--accent)">11/20 加练（当晚 4/8）</a> · <a href="mistakes.html" style="color:var(--accent)">错题归档</a> · <a href="today.html" style="color:var(--accent)">11/19 滚动 30 题</a></p>
+
+<h2>和真实考试差在哪</h2>
+<p>官方说明来自 <a href="https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html" style="color:var(--accent)">CLF-C02 考试指南</a> 和 <a href="https://aws.amazon.com/certification/policies/after-testing/" style="color:var(--accent)">考后政策</a>：65 题、90 分钟；其中 50 题计分、15 题不计分且不作标记；题型包括单选和多选，多选会标明要选几个；成绩是 100–1000 的量表分，及格 700，换算公式不公开；四个域按计分题加权，不必每个域都单独及格。未答的计分题按错计，猜错没有额外扣分。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>项目</th><th>真实考试</th><th>今晚这套</th><th>差距</th></tr></thead>
+<tbody>
+<tr><td>题量</td><td>65 题（50 计分 + 15 不计分）</td><td>64 题计分，另有 1 道计分规则元题已排除</td><td>无法知道真考哪 15 题不计分，56/64 不能换算成 700 分</td></tr>
+<tr><td>题型</td><td>单选 + 多选，并标明要选几个</td><td>含多选，且标明数量</td><td>比 11/20 那套更接近；仍不能复刻官方原题和量表难度</td></tr>
+<tr><td>计分</td><td>量表分 100–1000，及格 700</td><td>等权练习分</td><td>只能用来查漏洞，不能报一个官方分</td></tr>
+<tr><td>可回看</td><td>提交前可以返回、标记和改答案</td><td>练习中途也可以回头看题</td><td>这一条对齐</td></tr>
+</tbody>
+</table></div>
+
+<h2>11/21 补完的弱项加练（6/8）</h2>
+<p>这是 11/20 未做完的 8 题，今晚补完后统一判卷。对了 6 题：EBS 系统盘、EFS 共享目录、根用户开 MFA、SCP、Direct Connect 与 Route 53、Artifact 与 Config。错了 2 题：</p>
+<div class="card"><div><span class="qnum">加练 Q5</span> 你选 A，正解 B</div><p>RDS 多可用区故障切换后，应用程序应如何连接新的主库？</p><p>终端节点名称不变，必要时重新连接，不用改成新地址。</p></div>
+<div class="card"><div><span class="qnum">加练 Q8</span> 你选 D E，正解 A B D</div><p>多选题，涉及可用区与区域等对照，组合没有选对。</p><p>多可用区挡的是机房级/可用区故障，挡不住整个区域同时故障；区域级故障要部署在多个区域。</p></div>
+
+<h2>模拟错的 8 题</h2>
+<div class="card"><div><span class="qnum">Q1</span> 你选 B，正解 C</div><p>上云的一个价值，是把一次性买设备的资本支出转成按用付费的运营支出。</p><p>不是把运营费用变回一次性买断。</p></div>
+<div class="card"><div><span class="qnum">Q7</span> 你选 C，正解 A</div><p>新账户第一步，通常是给根用户开启 MFA。</p><p>你选成了 SCP。SCP 是从组织层限制账户能用哪些服务，不是登录验证，也不是新账户的第一步。</p></div>
+<div class="card"><div><span class="qnum">Q11</span> 你选 A，正解 C</div><p>单台实例的操作系统盘，应使用 EBS。</p><p>EBS 是单机块盘；多机共享目录才是 EFS。</p></div>
+<div class="card"><div><span class="qnum">Q12</span> 你选 A，正解 C</div><p>多台 EC2 同时读写同一目录，应使用 EFS。</p><p>和上一题是同一对认反。加练里这两题选对了，模拟又错了。</p></div>
+<div class="card"><div><span class="qnum">Q13</span> 你选 A，正解 B</div><p>RDS 多可用区故障切换后，终端节点名称不变。</p><p>已有连接可能断开，需要重连，但不用改连接地址。加练 Q5 刚错过同一点。</p></div>
+<div class="card"><div><span class="qnum">Q16</span> 你选 C，正解 B</div><p>多可用区不等于区域级容灾。</p><p>一个可用区出问题，另一个可用区还能跑；整个区域出问题，要部署在多个区域。加练 Q8 也错在这组对照。</p></div>
+<div class="card"><div><span class="qnum">Q40</span> 你选 B，正解 A</div><p>看日志和指标、设告警用 CloudWatch；查谁调用了哪些 API 用 CloudTrail。</p><p>今晚把这一对认反了。这是旧点回潮。</p></div>
+<div class="card"><div><span class="qnum">Q41</span> 你选 C，正解 A</div><p>全球用户就近访问 S3 里的静态内容，用 CloudFront。</p><p>你选成了给数据库开多可用区。RDS 多可用区保的是数据库容灾，不会让全球顾客更快拿到海报。</p></div>
+
+<h2>反复出错的点，以及对应情境图</h2>
+<div class="scenario"><div class="cap">资本支出 → 运营支出 · 模拟 Q1，今晚新错。上云是把一次性买设备转成按用付费，不是把运营费用变回买断。</div><img src="img/scenarios/36-capex-opex.jpg" alt="上云把资本支出转成运营支出"/></div>
+<div class="scenario"><div class="cap">根用户第一步开 MFA，不是先上 SCP · 模拟 Q7 新错。加练里根用户开 MFA 选对了，模拟把第一步选成了 SCP。安全组管流量，MFA 管登录，SCP 从组织层限制服务。</div><img src="img/scenarios/35-sg-mfa-scp.jpg" alt="安全组、MFA、SCP 是三件不同的事"/></div>
+<div class="scenario"><div class="cap">EBS ↔ EFS · 模拟 Q11、Q12 再次认反。加练刚选对，换到模拟又错。单机系统盘是 EBS，多机共享目录是 EFS。</div><img src="img/scenarios/07-ebs-efs-fsx.jpg" alt="三种盘三种用法：EBS、EFS、FSx"/></div>
+<div class="scenario"><div class="cap">RDS 多可用区终端节点 · 加练 Q5 和模拟 Q13 连错。故障切换后名称不变，必要时重连，不用改地址。</div><img src="img/scenarios/09-rds-multiaz.jpg" alt="RDS 多可用区故障切换后端点名称不变"/></div>
+<div class="scenario"><div class="cap">可用区故障 ≠ 区域故障 · 加练 Q8 和模拟 Q16 连错。多可用区挡不住整个区域同时故障，区域级容灾要多个区域。</div><img src="img/scenarios/34-az-vs-region.jpg" alt="可用区故障和区域故障扛法不一样"/></div>
+<div class="scenario"><div class="cap">CloudWatch ↔ CloudTrail · 模拟 Q40 再次认反。看指标和告警用 CloudWatch，查谁调用了 API 用 CloudTrail。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="CloudWatch 看指标，CloudTrail 查谁做了什么"/></div>
+<div class="scenario"><div class="cap">CloudFront ≠ RDS 多可用区 · 模拟 Q41 新错。全球就近分发 S3 内容用 CloudFront；给数据库开多可用区不会让海报更快送到。</div><img src="img/scenarios/37-cloudfront-vs-multiaz.jpg" alt="全球就近分发不是数据库容灾"/></div>
+
+<h2>接下来优先盯这 7 组</h2>
+<div class="row"><div class="t">EBS ↔ EFS</div><div class="d">加练能对，模拟又认反。单机系统盘是 EBS，多机共享目录才是 EFS。</div></div>
+<div class="row"><div class="t">RDS 多可用区终端节点</div><div class="d">加练和模拟连错。切换后名称不变，重连即可，不要改地址。</div></div>
+<div class="row"><div class="t">可用区 ↔ 区域</div><div class="d">加练和模拟连错。多可用区不是区域级容灾。</div></div>
+<div class="row"><div class="t">CloudWatch ↔ CloudTrail</div><div class="d">旧点回潮。看指标告警用 CloudWatch，查 API 用 CloudTrail。</div></div>
+<div class="row"><div class="t">根用户 MFA ↔ SCP</div><div class="d">加练能对，模拟把新账户第一步选成了 SCP。第一步是给根用户开 MFA。</div></div>
+<div class="row"><div class="t">CapEx → OpEx</div><div class="d">今晚新错。上云是把一次性买设备变成按用付费。</div></div>
+<div class="row"><div class="t">CloudFront ↔ 多可用区</div><div class="d">今晚新错。全球就近分发用 CloudFront，不是给数据库开多可用区。</div></div>
+
+<h2>今晚稳住的点</h2>
+<p>模拟里一遍就过、值得保留的包括：Auto Scaling、S3 + CloudFront 的另一道、责任共担里的 IAM 密钥、SCP 禁 EC2、Artifact 取 SOC 报告、CloudTrail 记 API、CloudWatch 指标告警、Direct Connect、Route 53 延迟路由、Developer 支持计划、Budgets 与 Cost Explorer、CloudFormation、安全组是虚拟防火墙、Snowball、Lambda、Config 自定义规则、IAM 最小权限、Organizations 统一账单、WAF、托管 RDS、S3 Glacier Deep Archive、运营卓越、KMS、弹性、ELB、DynamoDB、IaaS、Storage Gateway、VPC、Trusted Advisor、Secrets Manager、Free Tier、ElastiCache、SQS、SNS、给 EC2 附加 IAM 角色、预留实例/节省计划、Inspector、区域包含多个可用区、Site-to-Site VPN、S3 生命周期、MFA 加轮换密钥、ACM、资源标签、IAM 组、第二个区域做容灾、存储桶/VPC 端点策略、AWS Batch、边缘站点与 CloudFront 多选。</p>
+<p>加练里讲清且模拟也站住的，还有 Direct Connect 与 Route 53 的分工、Artifact 与 Config 的分工。这些先不必重复砸，隔几天再抽查，防回潮。</p>
+
+<p>第 65 题问的是官方如何算分，不是考试内容，已排除在 56/64 之外。官方不计分题在考场上无法分辨；多选会标明要选几个；提交前可以返回检查。</p>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

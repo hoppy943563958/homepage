@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>首页</title>
+  <style>
+    :root {
+      --ink: #1c1917;
+      --muted: #57534e;
+      --line: #e7e5e4;
+      --bg: #f4f1ea;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(15, 76, 92, 0.08), transparent 55%);
+    }
+    .wrap { width: min(760px, 100%); }
+    h1 { font-size: 22px; letter-spacing: 0.04em; margin-bottom: 6px; }
+    .lead { color: var(--muted); margin-bottom: 28px; font-size: 15px; }
+    .branches {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    a.branch {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      border-radius: 18px;
+      padding: 28px 24px 24px;
+      min-height: 200px;
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    a.branch:hover { transform: translateY(-2px); }
+    a.branch .kicker { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 10px; opacity: .8; }
+    a.branch h2 { font-size: 26px; margin-bottom: 10px; letter-spacing: 0.02em; }
+    a.branch p { font-size: 14.5px; line-height: 1.6; opacity: .88; }
+    a.branch .go { margin-top: 22px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; }
+    a.games {
+      background: #0a090c;
+      color: #efe7da;
+      box-shadow: 0 10px 30px rgba(10, 9, 12, 0.18);
+    }
+    a.games:hover { box-shadow: 0 14px 36px rgba(10, 9, 12, 0.28); }
+    a.games .kicker, a.games .go { color: #d7b280; }
+    a.aws {
+      background: #0f4c5c;
+      color: #f4fbfc;
+      box-shadow: 0 10px 30px rgba(15, 76, 92, 0.2);
+    }
+    a.aws:hover { box-shadow: 0 14px 36px rgba(15, 76, 92, 0.3); }
+    a.aws .kicker, a.aws .go { color: #c5e6ee; }
+    @media (max-width: 640px) {
+      .branches { grid-template-columns: 1fr; }
+      a.branch { min-height: auto; padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>首页</h1>
+    <p class="lead">选一个入口进去。两个站点互相独立，随时可以再回到这里。</p>
+    <div class="branches">
+      <a class="branch games" href="/footprint/">
+        <div class="kicker">Steam</div>
+        <h2>游戏足迹</h2>
+        <p>公开 Steam 记录里的游戏、时长和成就。</p>
+        <div class="go">进入 →</div>
+      </a>
+      <a class="branch aws" href="/aws/">
+        <div class="kicker">CLF-C02</div>
+        <h2>AWS 备考</h2>
+        <p>今日复习、错题归档、知识地图和考点对照，也可以下载 PDF。</p>
+        <div class="go">进入 →</div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

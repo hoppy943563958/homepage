@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "appid": 952060,
+    "language": "schinese",
+    "count": 32,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_1",
+      "name": "首次逃脱",
+      "description": "逃离吉儿的公寓。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_2",
+      "name": "值得依赖的人",
+      "description": "逃离浣熊市郊区。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_3",
+      "name": "逃离市区",
+      "description": "成功逃离浣熊市市区。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_4",
+      "name": "感觉不太好",
+      "description": "离开钟楼广场。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_5",
+      "name": "统治者",
+      "description": "以“地狱”模式完成游戏。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_6",
+      "name": "基础化学",
+      "description": "制作一样物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_7",
+      "name": "枪匠",
+      "description": "改装一把武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_8",
+      "name": "井然有序",
+      "description": "扩充物品栏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_9",
+      "name": "击败了 Nemesis",
+      "description": "迫使 Nemesis 掉下物品。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_10",
+      "name": "击败了 Nemesis？",
+      "description": "在屋顶上击败 Nemesis。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_11",
+      "name": "能量宝石",
+      "description": "将所有宝石放入钟楼纪念碑。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_12",
+      "name": "卡洛斯快车",
+      "description": "离开浣熊市警察局。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_13",
+      "name": "不幸的结局",
+      "description": "击败丧尸布拉德。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_14",
+      "name": "吉儿·瓦伦丁",
+      "description": "在“地狱”模式中，以 S 级完成游戏。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_15",
+      "name": "我需要英雄",
+      "description": "抵挡丧尸的围攻。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_16",
+      "name": "紧追在后",
+      "description": "继续追踪尼可拉。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_17",
+      "name": "电力流通",
+      "description": "在 5 分钟内收集仓库中的保险丝。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_18",
+      "name": "击败了 Nemesis！？",
+      "description": "击败 Nemesis 第 2 形态。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_19",
+      "name": "击败了 Nemesis！！！",
+      "description": "击败 Nemesis 第 3 形态。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_20",
+      "name": "你好啊，查理！",
+      "description": "摧毁一个查理玩偶。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_21",
+      "name": "一石二鸟",
+      "description": "一枪击败两名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_22",
+      "name": "书呆子",
+      "description": "阅读所有剧情文件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_23",
+      "name": "再见，查理！",
+      "description": "摧毁所有查理玩偶。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_24",
+      "name": "肯多的枪械店",
+      "description": "收集剧情模式中所有武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_25",
+      "name": "RE：解锁大师",
+      "description": "打开所有保险箱、储物柜、保险柜和可开的锁。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_26",
+      "name": "幸存者",
+      "description": "以“标准”或以上难度模式通关游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_27",
+      "name": "高手",
+      "description": "以“专家”或以上难度模式通关游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_28",
+      "name": "征服者",
+      "description": "以“恶梦”或以上难度模式通关游戏。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_29",
+      "name": "非常出色！",
+      "description": "以 S 级通关游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_30",
+      "name": "极简主义者",
+      "description": "在不开启物品箱的情况下完成游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_31",
+      "name": "以后可能用得上！",
+      "description": "使用不超过 1 个治疗物品通关游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_32",
+      "name": "短跑选手",
+      "description": "在 2 小时游戏时间内通关游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

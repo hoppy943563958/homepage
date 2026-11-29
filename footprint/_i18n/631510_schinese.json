@@ -1,0 +1,802 @@
+{
+  "meta": {
+    "appid": 631510,
+    "language": "schinese",
+    "count": 99,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "DMC2_TROPHY_EVERY_KNEE_WILL_BEND",
+      "name": "众人屈膝",
+      "description": "DMC2: 使用任何一个角色在 Normal 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_EVERY_HEAD_WILL_BOW",
+      "name": "众人鞠躬",
+      "description": "DMC2: 使用任何一个角色在 Hard 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_EVERY_TONGUE_WILL_CONFESS",
+      "name": "众人忏悔",
+      "description": "DMC2: 使用任何一个角色在 Must Die 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_BAREHAND_BEAUTY",
+      "name": "巾帼不让须眉",
+      "description": "DMC2: 使用翠丝完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_A_SECRET_REVEALED",
+      "name": "被揭穿的秘密",
+      "description": "DMC2: 完成一个秘密关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_FIRST_BLOOD",
+      "name": "第一滴血",
+      "description": "DMC2: 到达 Bloody Palace 第 1000 级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_BLOOD_LETTING",
+      "name": "放血",
+      "description": "DMC2: 到达 Bloody Palace 第 5000 级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_OVER_9000",
+      "name": "超过 9000！",
+      "description": "DMC2: 到达 Bloody Palace 第 9000 级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_HIGHEST_HONOR",
+      "name": "最高荣誉",
+      "description": "DMC2: 使用但丁在任意关卡达成 S Rank",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_THE_SKYS_THE_LIMIT",
+      "name": "无限",
+      "description": "DMC2: 使用路西亚在任意关卡达成 S Rank",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_VITA_MAXIMA",
+      "name": "最高生命力",
+      "description": "DMC2: 让任何一个角色的生命值增加到最大",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_MAGICA_MAXIMA",
+      "name": "最高魔力",
+      "description": "DMC2: 让任何一个角色的魔力值增加到最大",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_CAERULEUS_DIABOLUS",
+      "name": "青色恶魔",
+      "description": "DMC2: 仅使用但丁或路西亚收集到 12 个蓝魔石碎片",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_TWO_HEADS_ARE_BETTER_THAN_ONE",
+      "name": "两人成伴",
+      "description": "DMC2: 打倒塔塔席安",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_MONKEYING_AROUND",
+      "name": "恶作剧",
+      "description": "DMC2: 打倒奥兰圭拉",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_NO_JOKE",
+      "name": "不是开玩笑的",
+      "description": "DMC2: 打倒乔卡特格鲁姆",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_SIN_CITY",
+      "name": "罪恶之城",
+      "description": "DMC2: 打倒涅法斯彻里斯",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_DEEP_ONE",
+      "name": "深潜者",
+      "description": "DMC2: 打倒塔特欧贝斯",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_THATS_A_BIG_MOTHER",
+      "name": "伟大的母亲…",
+      "description": "DMC2: 打倒诺库特普特兰",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_HUNGRY_LIKE_THE_WOLVES",
+      "name": "饥饿如狼",
+      "description": "DMC2: 打倒博尔贝尔克",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_BALL_N_CHAIN",
+      "name": "脚镣",
+      "description": "DMC2: 打倒普尔托尼安",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_NOT_JUST_ANY_ORDINARY_HUMAN",
+      "name": "不普通",
+      "description": "DMC2: 打倒幻影",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_NEVER_FORGET_A_FACE",
+      "name": "难忘的脸",
+      "description": "DMC2: 打倒托利斯玛及亚",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_EXTINGUISHED",
+      "name": "消失",
+      "description": "DMC2: 以但丁或路西亚打倒最终头目",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_STYLISH",
+      "name": "潇洒！",
+      "description": "DMC2: 使用但丁达成 S Rank Combo",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_EN_VOGUE",
+      "name": "时髦！",
+      "description": "DMC2: 使用路西亚达成 S Rank Combo",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_ARMED_AND_DANGEROUS",
+      "name": "持有凶器的危险",
+      "description": "DMC2: 将路西亚的任何一把剑升到等级 3",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_ARMS_RACE",
+      "name": "军备竞赛",
+      "description": "DMC2: 将但丁的任何一把枪械升到等级 3",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_LIKE_A_HOT_KNIFE_THROUGH_BUTTER",
+      "name": "小事一件",
+      "description": "DMC2: 将但丁所有的剑升到等级 3",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_TO_THE_MAX",
+      "name": "登峰造极",
+      "description": "DMC2: 将路西亚所有的武器升到等级 3",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_FULL_ARMORY",
+      "name": "全副武装",
+      "description": "DMC2: 收集但丁所有的剑",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_CHECK_OUT_MY_COLLECTION",
+      "name": "骄傲的收藏",
+      "description": "DMC2: 收集路西亚所有的武器",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC2_TROPHY_TAKE_HEART_LUCIA",
+      "name": "把心留住，路西亚",
+      "description": "DMC2: 使用路西亚收集所有的恶魔之心",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Seeing_Red",
+      "name": "愤怒",
+      "description": "DMC: 收集 10000 个红魔石",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_LOCKED_N_LOADED",
+      "name": "荷枪实弹",
+      "description": "DMC3: 将但丁的任何一把枪械升到最高等级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_GIVE_EM_HELL",
+      "name": "送入地狱",
+      "description": "DMC3: 将但丁的魔力值增加到最大",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_MAXIMIZE_YOUR_HEALTH",
+      "name": "生命最大",
+      "description": "DMC3: 将但丁的生命值增加到最大",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_TREND_SETTER",
+      "name": "引领风潮",
+      "description": "DMC3: 将但丁的所有风格升到最高等级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_THE_PATH_LESS_TRAVELLED",
+      "name": "杳无人迹之路",
+      "description": "DMC3: 完成所有 International 模式的关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_WHOS_LAUGHING_NOW",
+      "name": "是谁在笑？",
+      "description": "DMC3: 将杰斯特的三种型态全部打倒",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_BIG_SPENDER",
+      "name": "败家子",
+      "description": "DMC3: 购买但丁的所有魔具技能",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_ASYLUM",
+      "name": "避难所",
+      "description": "DMC3: 打倒阿卡姆",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_STEP_INTO_THE_LIGHT",
+      "name": "步入光明",
+      "description": "DMC3: 打倒分身",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_THATS_NOT_LADY_LIKE",
+      "name": "不够淑女",
+      "description": "DMC3: 打倒蕾蒂",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_BROTHERLY_LOVE",
+      "name": "兄弟情",
+      "description": "DMC3: 与维吉尔的第二战中获胜",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_ROUGH_RIDER",
+      "name": "狂野骑兵",
+      "description": "DMC3: 打倒革律翁",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_LIGHTS_OUT",
+      "name": "猝死",
+      "description": "DMC3: 打倒贝奥武夫",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_LIGHTNING_IN_A_BOTTLE",
+      "name": "奇迹",
+      "description": "DMC3: 打倒妮凡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_INSIDE_OUT",
+      "name": "大混乱",
+      "description": "DMC3: 打倒巨魔鲸的心脏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_SIBLING_RIVALRY",
+      "name": "兄弟之战",
+      "description": "DMC3: 遭遇维吉尔之后活下来",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_DOUBLE_TROUBLE",
+      "name": "祸不单行",
+      "description": "DMC3: 打倒阿耆尼＆楼陀罗",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_PEST_CONTROL",
+      "name": "驱除害虫",
+      "description": "DMC3: 打倒奇格比特",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_MANS_BEST_FRIEND",
+      "name": "人类最好的朋友",
+      "description": "DMC3: 打倒可鲁贝洛斯",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_HELLISH_HONOR",
+      "name": "地狱般的荣誉",
+      "description": "DMC3: 所有关卡达到 S Rank（可自由选择难度及角色）",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_DEVILISH_DEED",
+      "name": "如恶魔般残忍",
+      "description": "DMC3: 使用任何一个角色达到 S Rank",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_BLOODY_HELL",
+      "name": "混帐！ ！",
+      "description": "DMC3: 全破 Bloody Palace",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_BLOOD_DONOR",
+      "name": "捐血者",
+      "description": "DMC3: 到达 Bloody Palace 第 5000 级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_BLOOD_SWEAT_TEARS",
+      "name": "血与汗与泪",
+      "description": "DMC3: 到达 Bloody Palace 第 666 级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_TO_HELL_WITH_THAT",
+      "name": "与我无关",
+      "description": "DMC3: 在跑工作人员名单时打倒 100 只敌人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_LEFT_NO_STONE_UNTURNED",
+      "name": "巨细糜遗",
+      "description": "DMC3: 使用任何一个角色完成所有秘密关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_WORST_KEPT_SECRET",
+      "name": "最糟的秘密",
+      "description": "DMC3: 使用任何一个角色完成一个秘密关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_AM_I_MY_BROTHERS_KEEPER",
+      "name": "我是弟弟的褓姆？",
+      "description": "DMC3: 使用维吉尔完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_HEAVEN_CAN_WAIT",
+      "name": "天堂正等着你",
+      "description": "DMC3: 使用任何一个角色在 Heaven or Hell 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_HELL_HATH_NO_FURY",
+      "name": "比地狱更恐怖…",
+      "description": "DMC3: 使用任何一个角色在 Dante Must Die 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_TO_HELL_AND_BACK",
+      "name": "在地狱看着",
+      "description": "DMC3: 使用任何一个角色在 Very Hard 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_GONE_TO_HELL",
+      "name": "坠入地狱",
+      "description": "DMC3: 使用任何一个角色在 Hard 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC3_TROPHY_HELL_OF_A_START",
+      "name": "最棒的开始",
+      "description": "DMC3: 使用任何一个角色在 Normal 模式下完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Blood_Flows_Red",
+      "name": "红血流淌",
+      "description": "DMC: 收集 25000 个红魔石",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Redemption",
+      "name": "补偿",
+      "description": "DMC: 收集 50000 个红魔石",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Blue_Demon",
+      "name": "蓝色恶灵",
+      "description": "DMC: 获得一个蓝魔石",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Blue_Devil",
+      "name": "蓝色恶魔",
+      "description": "DMC: 生命值增加到最大",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Gun_Collector",
+      "name": "枪械收藏家",
+      "description": "DMC: 收集全部枪械",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_The_Devil_Made_Me_Do_It",
+      "name": "着魔",
+      "description": "DMC: 不使用黄魔石完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Untouchable",
+      "name": "毫发无伤",
+      "description": "DMC: 不受到任何伤害完成任意关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_I_Read_You_Like_A_Book",
+      "name": "就像看透你一样了解你",
+      "description": "DMC: 将敌人图鉴里的敌人资料全部解锁",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Bookworm",
+      "name": "书虫",
+      "description": "DMC: 将敌人图鉴里的敌人资料解锁 50%",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Table_Of_Contents",
+      "name": "目录",
+      "description": "DMC: 将敌人图鉴里的敌人全部解锁",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Hot_As_Hell",
+      "name": "灼热地狱",
+      "description": "DMC: 以伊弗利特打出 S Rank Combo",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Thunderstruck",
+      "name": "大吃一惊",
+      "description": "DMC: 以阿拉斯托尔打出 S Rank Combo",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_The_Devil_Went_Down_To",
+      "name": "恶魔来了要…",
+      "description": "DMC: 打倒穆图斯",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_The_Nightmare_is_Over",
+      "name": "恶梦结束",
+      "description": "DMC: 打倒梦魇",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Good_Night",
+      "name": "晚安",
+      "description": "DMC: 与梦魇第二次战斗时获胜",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Fallen_Angel",
+      "name": "堕天使",
+      "description": "DMC: 打倒黑天使",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Night_Terrors",
+      "name": "黑夜的恐惧",
+      "description": "DMC: 遭遇梦魇之后活下来",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Plucked",
+      "name": "勇敢",
+      "description": "DMC: 打倒格里芬",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Cold_Turkey",
+      "name": "冷掉的火鸡",
+      "description": "DMC: 与格里芬第二次战斗时获胜",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Broken_Halo",
+      "name": "断翼",
+      "description": "DMC: 与黑天使第二次战斗时获胜",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Bird_of_Prey",
+      "name": "鸟饲料",
+      "description": "DMC: 遭遇格里芬之后活下来",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Squashed_Like_A_Bug",
+      "name": "就像踩死一只虫子一样",
+      "description": "DMC: 打倒幻影",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Youre_No_Angel",
+      "name": "明明不是天使",
+      "description": "DMC: 遭遇黑天使之后活下来",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Arachnophobia",
+      "name": "蜘蛛恐惧症",
+      "description": "DMC: 遭遇幻影之后活下来",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Smashing_Sensation",
+      "name": "粉碎一切",
+      "description": "DMC: 在任意关卡中达成 S Rank",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_The_Secrets_Out",
+      "name": "被揭穿的秘密",
+      "description": "DMC: 完成所有秘密任务",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_The_Secret_Six",
+      "name": "六个秘密",
+      "description": "DMC: 完成六个秘密任务",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Can_You_Keep_A_Secret",
+      "name": "你能保密吗？",
+      "description": "DMC: 完成一个秘密任务",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_The_Devils_In_The_Details",
+      "name": "恶魔藏在细节里",
+      "description": "DMC: 购买但丁所有技能",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Combustible",
+      "name": "易燃！",
+      "description": "DMC: 以 Dante Must Die 模式完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Boiling",
+      "name": "沸腾！",
+      "description": "DMC: 以 Hard 模式完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DMC1_TROPHY_Warming_Up",
+      "name": "热身！",
+      "description": "DMC: 以 Normal 模式完成游戏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

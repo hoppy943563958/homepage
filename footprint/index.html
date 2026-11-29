@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-zh="游戏足迹 · 914533385" data-en="Game Footprint · 914533385">游戏足迹 · 914533385</title>
+<style>
+    :root {
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --bg: #0a090c;
+      --bg-soft: #121016;
+      --ink: #efe7da;
+      --muted: #9a9286;
+      --line: rgba(239, 231, 218, 0.12);
+      --gold: #d7b280;
+      --gold-dim: rgba(215, 178, 128, 0.16);
+      --red: #c45c4a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    a.home-link { font-size: 13px; color: var(--muted); letter-spacing: 0.04em; }
+    a.home-link:hover { color: var(--gold); }
+    a, a:link, a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    html, body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      min-height: 100vh;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(196, 92, 74, 0.16), transparent 55%),
+        radial-gradient(ellipse 40% 30% at 100% 20%, rgba(215, 178, 128, 0.06), transparent 50%),
+        linear-gradient(180deg, #0a090c 0%, #0e0c11 100%);
+    }
+    .wrap {
+      width: min(1120px, calc(100% - 64px));
+      margin: 0 auto;
+      padding: 64px 0 80px;
+    }
+    header.hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px 40px;
+      align-items: end;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 36px;
+      margin-bottom: 42px;
+    }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: "Noto Serif CJK SC", "Noto Serif SC", serif;
+      font-weight: 600;
+      font-size: 72px;
+      line-height: 1;
+      letter-spacing: 0.12em;
+    }
+    .subtitle {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 15px;
+      letter-spacing: 0.06em;
+    }
+    .profile { text-align: right; padding-bottom: 8px; }
+    .profile a {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 18px;
+      border-bottom: 1px solid rgba(239, 231, 218, 0.28);
+    }
+    .profile a:hover { color: var(--gold); border-color: var(--gold); }
+    .profile p { margin-top: 8px; color: var(--muted); font-size: 13px; }
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 48px 0 20px;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.22em;
+    }
+    .section-label:first-of-type { margin-top: 0; }
+    .section-label::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+    .featured {
+      position: relative;
+      overflow: hidden;
+      color: inherit;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: #100e14;
+      min-height: 360px;
+      padding: 36px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 28px;
+    }
+    .featured .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+      filter: saturate(0.9) contrast(1.05);
+      transform: scale(1.01);
+      transition: transform 0.9s var(--ease);
+    }
+    .featured:hover .hero-bg { transform: scale(1.045); }
+    .featured .shade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(8, 6, 8, 0.88) 0%, rgba(8, 6, 8, 0.45) 52%, rgba(8, 6, 8, 0.2) 100%),
+        linear-gradient(180deg, transparent 40%, rgba(8, 6, 8, 0.7) 100%);
+    }
+    .featured .badge,
+    .featured .copy { position: relative; z-index: 1; }
+    .featured::before {
+      content: "01";
+      position: absolute;
+      right: 28px;
+      top: 8px;
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 140px;
+      color: rgba(239, 231, 218, 0.08);
+      line-height: 1;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+    }
+    .badge img {
+      height: 42px;
+      width: auto;
+      border: 1px solid var(--line);
+      background: #000;
+      transform-origin: left center;
+      transition: transform 0.8s var(--ease);
+    }
+    .featured:hover .badge img { transform: scale(1.08); }
+    .featured h2 {
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 48px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      margin: 18px 0 8px;
+    }
+    .featured .en, .card .en, .trail .en {
+      color: var(--muted);
+      letter-spacing: 0.16em;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+    .hours {
+      margin-top: 28px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .hours b {
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 64px;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--gold);
+    }
+    .hours span { color: var(--muted); letter-spacing: 0.12em; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
+      aspect-ratio: 2 / 3;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    .card img.cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.92) contrast(1.05);
+      transition: transform 0.85s var(--ease);
+    }
+    .card:hover img.cover { transform: scale(1.06); }
+    .card .shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(8, 6, 8, 0.92) 100%);
+    }
+    .card .meta {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+    }
+    .card h3, .trail h3 {
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 30px;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .card .en { color: rgba(239, 231, 218, 0.62); margin-bottom: 14px; }
+    .card .hrs, .trail .hrs {
+      color: var(--gold);
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 28px;
+    }
+    .card .hrs small, .trail .hrs small {
+      font-family: "Noto Sans CJK SC", sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      margin-left: 6px;
+      color: var(--muted);
+    }
+    .idx {
+      position: absolute;
+      top: 18px;
+      left: 20px;
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      color: rgba(239, 231, 218, 0.72);
+      z-index: 1;
+    }
+    .card-plain {
+      background:
+        linear-gradient(135deg, rgba(196, 92, 74, 0.16), transparent 42%),
+        linear-gradient(180deg, #18141c, #100e14);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 28px 24px;
+    }
+    .card-plain .capsule {
+      width: min(100%, 231px);
+      height: auto;
+      border: 1px solid var(--line);
+      margin-bottom: 22px;
+      transform-origin: left center;
+      transition: transform 0.85s var(--ease);
+    }
+    .card-plain:hover .capsule { transform: scale(1.06); }
+    .card-plain .en { margin-bottom: 14px; }
+    .more {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .trail {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
+      aspect-ratio: 2 / 3;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+    }
+    .trail img.cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.9) contrast(1.04);
+      transition: transform 0.85s var(--ease);
+    }
+    .trail:hover img.cover { transform: scale(1.06); }
+    .trail .shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 38%, rgba(8, 6, 8, 0.94) 100%);
+    }
+    .trail .meta {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+    }
+    .trail h3 { font-size: 22px; }
+    .trail .en { font-size: 11px; margin-bottom: 10px; color: rgba(239, 231, 218, 0.62); }
+    .trail .hrs { font-size: 20px; }
+    .timeline {
+      position: relative;
+      margin-top: 8px;
+    }
+    .year-block { margin-bottom: 12px; }
+    .year {
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 32px;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      margin: 8px 0 18px;
+    }
+    .event {
+      position: relative;
+      display: grid;
+      grid-template-columns: 168px 20px 1fr;
+      gap: 8px 12px;
+      align-items: start;
+      padding-bottom: 28px;
+    }
+    .event .when {
+      text-align: right;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      padding-top: 4px;
+      line-height: 1.5;
+    }
+    .event .rail {
+      position: relative;
+      height: 100%;
+    }
+    .event .rail::before {
+      content: "";
+      position: absolute;
+      left: 8px;
+      top: 0;
+      bottom: -28px;
+      width: 1px;
+      background: var(--line);
+    }
+    .year-block:last-child .event:last-child .rail::before { bottom: 8px; }
+    .event .rail::after {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 8px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 4px var(--gold-dim);
+    }
+    a.event-card,
+    a.event-card:link,
+    a.event-card:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+    .event .body {
+      border: 1px solid var(--line);
+      background: rgba(18, 16, 22, 0.65);
+      padding: 0;
+      text-decoration: none;
+      color: var(--ink);
+      display: block;
+      overflow: hidden;
+      transform-origin: left center;
+      transition: border-color 0.7s var(--ease), background 0.7s var(--ease), transform 0.7s var(--ease);
+    }
+    .event .media {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      object-position: center;
+      background: #100e14;
+      vertical-align: top;
+    }
+    .event .copy {
+      position: relative;
+      padding: 16px 20px 18px;
+    }
+    a.event-card .copy {
+      padding-right: 44px;
+    }
+    a.event-card .copy::after {
+      content: "→";
+      position: absolute;
+      right: 18px;
+      top: 16px;
+      color: var(--gold);
+      font-size: 16px;
+      letter-spacing: 0;
+      opacity: 0.4;
+      transition: opacity 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    a.event-card:hover .body {
+      border-color: rgba(215, 178, 128, 0.55);
+      background: rgba(28, 24, 32, 0.9);
+      transform: translateY(-2px) scale(1.015);
+    }
+    a.event-card:hover .copy::after {
+      opacity: 1;
+      transform: translateX(3px);
+    }
+    a.event-card:hover h3 { color: var(--gold); }
+    a.event-card:hover .rail::after {
+      box-shadow: 0 0 0 4px var(--gold-dim), 0 0 10px rgba(215, 178, 128, 0.45);
+    }
+    a.event-card:focus-visible {
+      outline: none;
+    }
+    a.event-card:focus-visible .body {
+      border-color: var(--gold);
+    }
+    .event h3 {
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 20px;
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+      color: var(--ink);
+      text-decoration: none;
+      transition: color 0.4s var(--ease);
+    }
+    .event .when,
+    a.event-card .when,
+    a.event-card:visited .when {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .event .en {
+      font-size: 11px;
+      margin-bottom: 8px;
+      color: rgba(239, 231, 218, 0.62);
+      text-decoration: none;
+    }
+    .event p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      border-top: 1px solid var(--line);
+      padding-top: 22px;
+      line-height: 1.6;
+    }
+    footer a, footer a:link, footer a:visited { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--gold); }
+    @media (max-width: 800px) {
+      .wrap { width: calc(100% - 32px); padding: 36px 0 56px; }
+      h1 { font-size: 44px; letter-spacing: 0.08em; }
+      header.hero { grid-template-columns: 1fr; }
+      .profile { text-align: left; }
+      .featured { padding: 28px 22px; min-height: 280px; }
+      .featured h2 { font-size: 34px; }
+      .hours b { font-size: 48px; }
+      .grid, .more { grid-template-columns: 1fr; }
+      .event { grid-template-columns: 20px 1fr; }
+      .event .when { grid-column: 2; text-align: left; padding-top: 0; }
+      .event .rail { grid-row: 1 / span 2; }
+      .event .body { grid-column: 2; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .featured .hero-bg, .card img.cover, .trail img.cover,
+      .badge img, .card-plain .capsule, .event .body { transition: none; }
+      .featured:hover .hero-bg, .card:hover img.cover, .trail:hover img.cover,
+      .featured:hover .badge img, .card-plain:hover .capsule, a.event-card:hover .body { transform: none; }
+    }
+  
+    .ach-line {
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      margin-top: 6px;
+    }
+    .featured .ach-line { position: relative; z-index: 1; }
+    .tag {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+    }
+    .trail-plain, .card-plain {
+      background:
+        linear-gradient(135deg, rgba(196, 92, 74, 0.16), transparent 42%),
+        linear-gradient(180deg, #18141c, #100e14);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 28px 24px;
+    }
+    .trail-plain { padding: 20px 18px; }
+    .trail-plain h3 { font-size: 22px; }
+    .library {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .libcard {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #000;
+      aspect-ratio: 2 / 3;
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      opacity: 0.92;
+    }
+    .libcard.secondary { opacity: 0.7; }
+    .libcard img.cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(0.8) contrast(1.02) brightness(0.92);
+      transition: transform 0.85s var(--ease);
+    }
+    .libcard:hover img.cover { transform: scale(1.06); }
+    .libcard .shade {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 36%, rgba(8, 6, 8, 0.94) 100%);
+    }
+    .libcard .meta {
+      position: absolute; left: 14px; right: 14px; bottom: 14px;
+    }
+    .libcard h3 {
+      font-family: "Noto Serif CJK SC", serif;
+      font-size: 18px;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+    .libcard .en { font-size: 10px; margin-bottom: 0; color: rgba(239, 231, 218, 0.55); }
+    .libcard.plain {
+      background:
+        linear-gradient(135deg, rgba(215, 178, 128, 0.08), transparent 50%),
+        linear-gradient(180deg, #16131a, #100e14);
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 16px 14px;
+      aspect-ratio: 2 / 3;
+    }
+    .libcard.plain .capsule {
+      width: min(100%, 180px);
+      height: auto;
+      border: 1px solid var(--line);
+      margin-bottom: 14px;
+    }
+    .libcard .idx { font-size: 11px; }
+    @media (max-width: 800px) {
+      .library { grid-template-columns: 1fr 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .libcard img.cover { transition: none; }
+      .libcard:hover img.cover { transform: none; }
+    }
+  
+    .grid, .more, .library { align-items: start; }
+    .card.wide, .trail.wide, .libcard.wide {
+      aspect-ratio: 460 / 215;
+    }
+    .card.wide, .trail.wide { grid-column: 1 / -1; }
+    .libcard.wide { grid-column: span 2; }
+    .card.wide img.cover,
+    .trail.wide img.cover,
+    .libcard.wide img.cover {
+      object-fit: cover;
+      object-position: center;
+    }
+    .card.wide .meta, .trail.wide .meta {
+      left: 28px; right: 28px; bottom: 22px;
+    }
+    .card.wide h3 { font-size: 32px; }
+    .trail.wide h3 { font-size: 26px; }
+    .libcard.wide h3 { font-size: 22px; }
+    .card.wide .shade, .trail.wide .shade, .libcard.wide .shade {
+      background: linear-gradient(180deg, transparent 28%, rgba(8, 6, 8, 0.9) 100%);
+    }
+
+    @media (max-width: 800px) {
+      .libcard.wide { grid-column: 1 / -1; }
+      .card.wide h3 { font-size: 26px; }
+    }
+  
+    .lang-toggle {
+      flex: 0 0 auto;
+      appearance: none;
+      -webkit-appearance: none;
+      background: transparent;
+      border: 1px solid rgba(215, 178, 128, 0.4);
+      color: var(--gold);
+      font-family: inherit;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      padding: 7px 12px;
+      cursor: pointer;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .lang-toggle:hover,
+    .lang-toggle:focus-visible {
+      background: rgba(215, 178, 128, 0.16);
+      border-color: var(--gold);
+      color: var(--ink);
+      outline: none;
+    }
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+    html[data-lang="en"] .lang-hide-en { display: none; }
+    @media (max-width: 800px) {
+      .profile { align-items: flex-start; }
+    }
+
+
+    .path-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      margin: -8px 0 32px;
+      padding: 12px 0 14px;
+      background: linear-gradient(180deg, rgba(10, 9, 12, 0.97) 64%, rgba(10, 9, 12, 0.86) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .path-tab {
+      flex: 1;
+      appearance: none;
+      -webkit-appearance: none;
+      background: rgba(18, 16, 22, 0.7);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      font-family: inherit;
+      font-size: 14px;
+      letter-spacing: 0.16em;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: color 0.25s var(--ease), background 0.25s var(--ease), border-color 0.25s var(--ease);
+    }
+    .path-tab + .path-tab { margin-left: -1px; }
+    .path-tab:first-child { border-radius: 2px 0 0 2px; }
+    .path-tab:last-child { border-radius: 0 2px 2px 0; }
+    .path-tab:hover { color: var(--ink); }
+    .path-tab[aria-selected="true"] {
+      color: var(--gold);
+      background: var(--gold-dim);
+      border-color: rgba(215, 178, 128, 0.45);
+    }
+    .path-tab:focus-visible,
+    .path-jump:focus-visible,
+    .featured:focus-visible,
+    .card:focus-visible,
+    .trail:focus-visible,
+    .libcard:focus-visible,
+    a.event-card:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+    .path-lead {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.75;
+      margin: 0 0 24px;
+      max-width: 38em;
+    }
+    .path-jump {
+      appearance: none;
+      -webkit-appearance: none;
+      display: inline-block;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid rgba(215, 178, 128, 0.4);
+      color: var(--gold);
+      font-family: inherit;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      margin-top: 28px;
+      padding: 2px 0;
+    }
+    .path-jump:hover { border-bottom-color: var(--gold); }
+    .featured.recent-lead::before { content: none; }
+    .featured.recent-lead { min-height: 320px; }
+    .grid.recent-support { margin-top: 28px; }
+    .path-panel[hidden] { display: none; }
+    #panel-all > .path-lead { margin-bottom: 28px; }
+    @media (max-width: 800px) {
+      .path-bar { margin-left: 0; }
+      .path-tab { letter-spacing: 0.08em; font-size: 13px; padding: 12px 10px; }
+      .featured.recent-lead { min-height: 260px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .path-tab { transition: none; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <div class="kicker lang-hide-en">Game Footprint</div>
+        <h1 data-zh="游戏足迹" data-en="Game Footprint">游戏足迹</h1>
+        <p class="subtitle" data-zh="公开 Steam 记录里的 31 款游戏，分最近走过的和所有走过的" data-en="31 games from the public Steam record, split into recently walked and all walked">公开 Steam 记录里的 31 款游戏，分最近走过的和所有走过的</p>
+      </div>
+      <div class="profile">
+        <a class="home-link" href="/" data-zh="返回首页" data-en="Home">返回首页</a>
+        <button type="button" class="lang-toggle" aria-label="Switch to English">EN</button>
+        <a href="https://steamcommunity.com/profiles/76561199356140649/" target="_blank" rel="noopener">914533385</a>
+        <p data-zh="自 2022 年 6 月" data-en="since June 2022">自 2022 年 6 月</p>
+      </div>
+    </header>
+
+    <div class="path-bar" role="tablist" aria-label="足迹分段">
+      <button type="button" class="path-tab" id="tab-recent" role="tab" aria-controls="panel-recent" aria-selected="true" tabindex="0" data-path="recent" data-zh="我最近走过的" data-en="Recently Walked">我最近走过的</button>
+      <button type="button" class="path-tab" id="tab-all" role="tab" aria-controls="panel-all" aria-selected="false" tabindex="-1" data-path="all" data-zh="我所有走过的" data-en="All Walked">我所有走过的</button>
+    </div>
+
+    <section id="panel-recent" class="path-panel" role="tabpanel" aria-labelledby="tab-recent">
+      <p class="path-lead" data-zh="最近主要走在只狼，接着是赛博朋克 2077，再是星露谷物语；影之刃零放在下面。" data-en="The recent path is mainly Sekiro, then Cyberpunk 2077, then Stardew Valley, with Phantom Blade Zero placed below.">最近主要走在只狼，接着是赛博朋克 2077，再是星露谷物语；影之刃零放在下面。</p>
+      <a class="featured recent-lead" href="/games/814380.html">
+        <img class="hero-bg" src="/img/814380_library_hero.jpg" alt="只狼：影逝二度" data-alt-zh="只狼：影逝二度" data-alt-en="Sekiro: Shadows Die Twice" />
+        <div class="shade"></div>
+        <div class="badge">
+          <img src="/img/814380_capsule_616x353.jpg" alt="只狼：影逝二度" data-alt-zh="只狼：影逝二度" data-alt-en="Sekiro: Shadows Die Twice" />
+          <span data-zh="最近主线" data-en="Recent path">最近主线</span>
+        </div>
+        <div class="copy">
+          <h2 data-zh="只狼：影逝二度" data-en="Sekiro: Shadows Die Twice">只狼：影逝二度</h2>
+          <div class="en lang-hide-en">Sekiro: Shadows Die Twice</div>
+          <div class="hours"><b>41</b><span data-zh="小时" data-en="hours">小时</span></div>
+          <div class="ach-line" data-zh="10 / 34 成就" data-en="10 / 34 achievements">10 / 34 成就</div>
+          <p class="path-lead" style="margin: 16px 0 0; max-width: 32em; color: rgba(239, 231, 218, 0.78);" data-zh="11 月 11 日至 18 日，陆续解锁祭奠帮、鬼庭形部雅孝、幻影之蝶、苇名弦一郎、观猴、闻猴、言猴，以及狮子猿和义手忍具一应俱全。" data-en="From Nov 11 to 18, Memorial Mob, Gyoubu Masataka Oniwa, The Phantom Lady Butterfly, Genichiro Ashina, the Folding Screen Monkeys, Guardian Ape, and All Prosthetic Tools were unlocked in turn.">11 月 11 日至 18 日，陆续解锁祭奠帮、鬼庭形部雅孝、幻影之蝶、苇名弦一郎、观猴、闻猴、言猴，以及狮子猿和义手忍具一应俱全。</p>
+        </div>
+      </a>
+      <div class="grid recent-support">
+        <a class="card" href="/games/1091500.html"><img class="cover" src="/img/1091500_library_600x900.jpg" alt="赛博朋克 2077" data-alt-zh="赛博朋克 2077" data-alt-en="Cyberpunk 2077" /><div class="shade"></div><div class="idx" data-zh="其次" data-en="Next">其次</div><div class="meta"><h3 data-zh="赛博朋克 2077" data-en="Cyberpunk 2077">赛博朋克 2077</h3><div class="en lang-hide-en">Cyberpunk 2077</div><div class="hrs">91<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="32 / 57 成就" data-en="32 / 57 achievements">32 / 57 成就</div></div></a>
+        <a class="card" href="/games/413150.html"><img class="cover" src="/img/413150_library_600x900.jpg" alt="星露谷物语" data-alt-zh="星露谷物语" data-alt-en="Stardew Valley" /><div class="shade"></div><div class="idx" data-zh="再是" data-en="Then">再是</div><div class="meta"><h3 data-zh="星露谷物语" data-en="Stardew Valley">星露谷物语</h3><div class="en lang-hide-en">Stardew Valley</div><div class="hrs">39<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="9 / 49 成就" data-en="9 / 49 achievements">9 / 49 成就</div></div></a>
+        <a class="card wide" href="/games/4115450.html"><img class="cover" src="/img/4115450_header.jpg" alt="影之刃零" data-alt-zh="影之刃零" data-alt-en="Phantom Blade Zero" /><div class="shade"></div><div class="idx" data-zh="也在走" data-en="Also">也在走</div><div class="meta"><h3 data-zh="影之刃零" data-en="Phantom Blade Zero">影之刃零</h3><div class="en lang-hide-en">Phantom Blade Zero</div><div class="hrs">50<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="52 / 66 成就" data-en="52 / 66 achievements">52 / 66 成就</div></div></a>
+      </div>
+      <button type="button" class="path-jump" data-to="all" data-zh="查看所有走过的" data-en="See everywhere walked">查看所有走过的</button>
+    </section>
+
+    <section id="panel-all" class="path-panel" hidden role="tabpanel" aria-labelledby="tab-all">
+      <p class="path-lead" data-zh="按公开累计时长排列，一共 31 款。" data-en="Arranged by public total playtime, 31 games in all.">按公开累计时长排列，一共 31 款。</p>
+    <a class="featured" href="/games/2358720.html">
+      <img class="hero-bg" src="/img/2358720_library_hero.jpg" alt="" />
+      <div class="shade"></div>
+      <div class="badge">
+        <img src="/img/2358720_capsule_231x87.jpg" alt="黑神话：悟空" data-alt-zh="黑神话：悟空" data-alt-en="Black Myth: Wukong" />
+        <span data-zh="累计最长" data-en="Longest time">累计最长</span>
+      </div>
+      <div class="copy">
+        <h2 data-zh="黑神话：悟空" data-en="Black Myth: Wukong">黑神话：悟空</h2>
+        <div class="en lang-hide-en">Black Myth: Wukong</div>
+        <div class="hours"><b>120.9</b><span data-zh="小时" data-en="hours">小时</span></div>
+        <div class="ach-line" data-zh="68 / 81 成就" data-en="68 / 81 achievements">68 / 81 成就</div>
+      </div>
+    </a>
+
+    <div class="grid">
+<a class="card wide" href="/games/1091500.html"><img class="cover" src="/img/1091500_header.jpg" alt="赛博朋克 2077" data-alt-zh="赛博朋克 2077" data-alt-en="Cyberpunk 2077" /><div class="shade"></div><div class="idx">02</div><div class="meta"><h3 data-zh="赛博朋克 2077" data-en="Cyberpunk 2077">赛博朋克 2077</h3><div class="en lang-hide-en">Cyberpunk 2077</div><div class="hrs">91<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="32 / 57 成就" data-en="32 / 57 achievements">32 / 57 成就</div></div></a>
+      <a class="card wide" href="/games/4115450.html"><img class="cover" src="/img/4115450_header.jpg" alt="影之刃零" data-alt-zh="影之刃零" data-alt-en="Phantom Blade Zero" /><div class="shade"></div><div class="idx">03</div><div class="meta"><h3 data-zh="影之刃零" data-en="Phantom Blade Zero">影之刃零</h3><div class="en lang-hide-en">Phantom Blade Zero</div><div class="hrs">50<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="52 / 66 成就" data-en="52 / 66 achievements">52 / 66 成就</div></div></a>
+      <a class="card" href="/games/814380.html"><img class="cover" src="/img/814380_library_600x900.jpg" alt="只狼：影逝二度" data-alt-zh="只狼：影逝二度" data-alt-en="Sekiro: Shadows Die Twice" /><div class="shade"></div><div class="idx">04</div><div class="meta"><h3 data-zh="只狼：影逝二度" data-en="Sekiro: Shadows Die Twice">只狼：影逝二度</h3><div class="en lang-hide-en">Sekiro: Shadows Die Twice</div><div class="hrs">41<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="10 / 34 成就" data-en="10 / 34 achievements">10 / 34 成就</div></div></a>
+      <a class="card" href="/games/413150.html"><img class="cover" src="/img/413150_library_600x900.jpg" alt="星露谷物语" data-alt-zh="星露谷物语" data-alt-en="Stardew Valley" /><div class="shade"></div><div class="idx">05</div><div class="meta"><h3 data-zh="星露谷物语" data-en="Stardew Valley">星露谷物语</h3><div class="en lang-hide-en">Stardew Valley</div><div class="hrs">39<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="9 / 49 成就" data-en="9 / 49 achievements">9 / 49 成就</div></div></a>
+      <a class="card" href="/games/730.html"><img class="cover" src="/img/730_library_600x900.jpg" alt="反恐精英 2" data-alt-zh="反恐精英 2" data-alt-en="Counter-Strike 2" /><div class="shade"></div><div class="idx">06</div><div class="meta"><h3 data-zh="反恐精英 2" data-en="Counter-Strike 2">反恐精英 2</h3><div class="en lang-hide-en">Counter-Strike 2</div><div class="hrs">34.2<small data-zh="小时" data-en="hours">小时</small></div></div></a>
+      <a class="card" href="/games/1174180.html"><img class="cover" src="/img/1174180_library_600x900.jpg" alt="荒野大镖客 2" data-alt-zh="荒野大镖客 2" data-alt-en="Red Dead Redemption 2" /><div class="shade"></div><div class="idx">07</div><div class="meta"><h3 data-zh="荒野大镖客 2" data-en="Red Dead Redemption 2">荒野大镖客 2</h3><div class="en lang-hide-en">Red Dead Redemption 2</div><div class="hrs">24<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="4 / 51 成就" data-en="4 / 51 achievements">4 / 51 成就</div></div></a>
+    </div>
+
+    <div class="section-label" data-zh="也留下过足迹" data-en="Also Played">也留下过足迹</div>
+    <div class="more">
+      <a class="trail wide" href="/games/3595230.html"><img class="cover" src="/img/3595230_header.jpg" alt="使命召唤：现代战争 II 2022" data-alt-zh="使命召唤：现代战争 II 2022" data-alt-en="Call of Duty: Modern Warfare II 2022" /><div class="shade"></div><div class="idx">08</div><div class="meta"><h3 data-zh="使命召唤：现代战争 II 2022" data-en="Call of Duty: Modern Warfare II 2022">使命召唤：现代战争 II 2022</h3><div class="en lang-hide-en">Call of Duty: Modern Warfare II 2022</div><div class="hrs">2.5<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="0 / 24 成就" data-en="0 / 24 achievements">0 / 24 成就</div></div></a>
+      <a class="trail" href="/games/883710.html"><img class="cover" src="/img/883710_library_600x900.jpg" alt="生化危机 2" data-alt-zh="生化危机 2" data-alt-en="Resident Evil 2" /><div class="shade"></div><div class="idx">09</div><div class="meta"><h3 data-zh="生化危机 2" data-en="Resident Evil 2">生化危机 2</h3><div class="en lang-hide-en">Resident Evil 2</div><div class="hrs">2.2<small data-zh="小时" data-en="hours">小时</small></div><div class="ach-line" data-zh="7 / 44 成就" data-en="7 / 44 achievements">7 / 44 成就</div></div></a>
+      <a class="trail" href="/games/2073850.html"><img class="cover" src="/img/2073850_library_600x900.jpg" alt="THE FINALS" data-alt-zh="THE FINALS" data-alt-en="THE FINALS" /><div class="shade"></div><div class="idx">10</div><div class="meta"><h3 data-zh="THE FINALS" data-en="THE FINALS">THE FINALS</h3><div class="en">THE FINALS</div><div class="hrs">65<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="1 / 50 成就" data-en="1 / 50 achievements">1 / 50 成就</div></div></a>
+      <a class="trail" href="/games/2507950.html"><img class="cover" src="/img/2507950_library_600x900.jpg" alt="三角洲行动" data-alt-zh="三角洲行动" data-alt-en="Delta Force" /><div class="shade"></div><div class="idx">11</div><div class="meta"><h3 data-zh="三角洲行动" data-en="Delta Force">三角洲行动</h3><div class="en lang-hide-en">Delta Force</div><div class="hrs">45<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="1 / 53 成就" data-en="1 / 53 achievements">1 / 53 成就</div></div></a>
+      <a class="trail" href="/games/292030.html"><img class="cover" src="/img/292030_library_600x900.jpg" alt="巫师 3：狂猎" data-alt-zh="巫师 3：狂猎" data-alt-en="The Witcher 3: Wild Hunt" /><div class="shade"></div><div class="idx">12</div><div class="meta"><h3 data-zh="巫师 3：狂猎" data-en="The Witcher 3: Wild Hunt">巫师 3：狂猎</h3><div class="en lang-hide-en">The Witcher 3: Wild Hunt</div><div class="hrs">43<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="1 / 78 成就" data-en="1 / 78 achievements">1 / 78 成就</div></div></a>
+      <a class="trail" href="/games/304390.html"><img class="cover" src="/img/304390_library_600x900.jpg" alt="荣耀战魂" data-alt-zh="荣耀战魂" data-alt-en="For Honor" /><div class="shade"></div><div class="idx">13</div><div class="meta"><h3 data-zh="荣耀战魂" data-en="For Honor">荣耀战魂</h3><div class="en lang-hide-en">For Honor</div><div class="hrs">41<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="0 / 60 成就" data-en="0 / 60 achievements">0 / 60 成就</div></div></a>
+      <a class="trail" href="/games/958260.html"><img class="cover" src="/img/958260_library_600x900.jpg" alt="死或生 沙滩排球：维纳斯假期" data-alt-zh="死或生 沙滩排球：维纳斯假期" data-alt-en="DEAD OR ALIVE Xtreme Venus Vacation" /><div class="shade"></div><div class="idx">14</div><div class="meta"><h3 data-zh="死或生 沙滩排球：维纳斯假期" data-en="DEAD OR ALIVE Xtreme Venus Vacation">死或生 沙滩排球：维纳斯假期</h3><div class="en lang-hide-en">DEAD OR ALIVE Xtreme Venus Vacation</div><div class="hrs">31<small data-zh="分钟" data-en="minutes">分钟</small></div></div></a>
+      <a class="trail wide" href="/games/3472040.html"><img class="cover" src="/img/3472040_header.jpg" alt="NBA 2K26" data-alt-zh="NBA 2K26" data-alt-en="NBA 2K26" /><div class="shade"></div><div class="idx">15</div><div class="meta"><h3 data-zh="NBA 2K26" data-en="NBA 2K26">NBA 2K26</h3><div class="en">NBA 2K26</div><div class="hrs">27<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="0 / 48 成就" data-en="0 / 48 achievements">0 / 48 成就</div></div></a>
+      <a class="trail" href="/games/631510.html"><img class="cover" src="/img/631510_library_600x900.jpg" alt="鬼泣 HD 合集" data-alt-zh="鬼泣 HD 合集" data-alt-en="Devil May Cry HD Collection" /><div class="shade"></div><div class="idx">16</div><div class="meta"><h3 data-zh="鬼泣 HD 合集" data-en="Devil May Cry HD Collection">鬼泣 HD 合集</h3><div class="en lang-hide-en">Devil May Cry HD Collection</div><div class="hrs">22<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="0 / 99 成就" data-en="0 / 99 achievements">0 / 99 成就</div></div></a>
+      <a class="trail" href="/games/359550.html"><img class="cover" src="/img/359550_library_600x900.jpg" alt="彩虹六号：围攻" data-alt-zh="彩虹六号：围攻" data-alt-en="Rainbow Six Siege" /><div class="shade"></div><div class="idx">17</div><div class="meta"><h3 data-zh="彩虹六号：围攻" data-en="Rainbow Six Siege">彩虹六号：围攻</h3><div class="en lang-hide-en">Rainbow Six Siege</div><div class="hrs">16<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="0 / 48 成就" data-en="0 / 48 achievements">0 / 48 成就</div></div></a>
+      <a class="trail" href="/games/1938090.html"><img class="cover" src="/img/1938090_library_600x900.jpg" alt="使命召唤" data-alt-zh="使命召唤" data-alt-en="Call of Duty" /><div class="shade"></div><div class="idx">18</div><div class="meta"><h3 data-zh="使命召唤" data-en="Call of Duty">使命召唤</h3><div class="en lang-hide-en">Call of Duty</div><div class="hrs">15<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="0 / 175 成就" data-en="0 / 175 achievements">0 / 175 成就</div></div></a>
+      <a class="trail" href="/games/952060.html"><img class="cover" src="/img/952060_library_600x900.jpg" alt="生化危机 3" data-alt-zh="生化危机 3" data-alt-en="Resident Evil 3" /><div class="shade"></div><div class="idx">19</div><div class="meta"><h3 data-zh="生化危机 3" data-en="Resident Evil 3">生化危机 3</h3><div class="en lang-hide-en">Resident Evil 3</div><div class="hrs">13<small data-zh="分钟" data-en="minutes">分钟</small></div><div class="ach-line" data-zh="0 / 32 成就" data-en="0 / 32 achievements">0 / 32 成就</div></div></a>
+      <a class="trail" href="/games/438100.html"><img class="cover" src="/img/438100_library_600x900.jpg" alt="VRChat" data-alt-zh="VRChat" data-alt-en="VRChat" /><div class="shade"></div><div class="idx">20</div><div class="meta"><h3 data-zh="VRChat" data-en="VRChat">VRChat</h3><div class="en">VRChat</div><div class="hrs">8<small data-zh="分钟" data-en="minutes">分钟</small></div></div></a>
+    </div>
+
+    <div class="section-label" data-zh="库里还有" data-en="Also in the Library">库里还有</div>
+    <div class="library">
+      <a class="libcard" href="/games/1222140.html"><img class="cover" src="/img/1222140_library_600x900.jpg" alt="底特律：化身为人" data-alt-zh="底特律：化身为人" data-alt-en="Detroit: Become Human" /><div class="shade"></div><div class="idx">21</div><div class="meta"><h3 data-zh="底特律：化身为人" data-en="Detroit: Become Human">底特律：化身为人</h3><div class="en lang-hide-en">Detroit: Become Human</div><div class="ach-line" data-zh="0 / 48 成就" data-en="0 / 48 achievements">0 / 48 成就</div></div></a>
+      <a class="libcard wide" href="/games/4108000.html"><img class="cover" src="/img/4108000_header.jpg" alt="机械狂欢" data-alt-zh="机械狂欢" data-alt-en="Machine Party" /><div class="shade"></div><div class="idx">22</div><div class="meta"><h3 data-zh="机械狂欢" data-en="Machine Party">机械狂欢</h3><div class="en lang-hide-en">Machine Party</div><div class="ach-line" data-zh="0 / 15 成就" data-en="0 / 15 achievements">0 / 15 成就</div></div></a>
+      <a class="libcard" href="/games/1172470.html"><img class="cover" src="/img/1172470_library_600x900.jpg?v=2" alt="Apex 英雄" data-alt-zh="Apex 英雄" data-alt-en="Apex Legends" /><div class="shade"></div><div class="idx">23</div><div class="meta"><h3 data-zh="Apex 英雄" data-en="Apex Legends">Apex 英雄</h3><div class="en lang-hide-en">Apex Legends</div><div class="ach-line" data-zh="0 / 12 成就" data-en="0 / 12 achievements">0 / 12 成就</div></div></a>
+      <a class="libcard" href="/games/205100.html"><img class="cover" src="/img/205100_library_600x900.jpg" alt="耻辱" data-alt-zh="耻辱" data-alt-en="Dishonored" /><div class="shade"></div><div class="idx">24</div><div class="meta"><h3 data-zh="耻辱" data-en="Dishonored">耻辱</h3><div class="en lang-hide-en">Dishonored</div></div></a>
+      <a class="libcard wide" href="/games/3405690.html"><img class="cover" src="/img/3405690_header.jpg" alt="EA SPORTS FC 26" data-alt-zh="EA SPORTS FC 26" data-alt-en="EA SPORTS FC 26" /><div class="shade"></div><div class="idx">25</div><div class="meta"><h3 data-zh="EA SPORTS FC 26" data-en="EA SPORTS FC 26">EA SPORTS FC 26</h3><div class="en">EA SPORTS FC 26</div><div class="ach-line" data-zh="0 / 43 成就" data-en="0 / 43 achievements">0 / 43 成就</div></div></a>
+      <a class="libcard" href="/games/774171.html"><img class="cover" src="/img/774171_library_600x900.jpg" alt="Muse Dash" data-alt-zh="Muse Dash" data-alt-en="Muse Dash" /><div class="shade"></div><div class="idx">26</div><div class="meta"><h3 data-zh="Muse Dash" data-en="Muse Dash">Muse Dash</h3><div class="en">Muse Dash</div><div class="ach-line" data-zh="0 / 39 成就" data-en="0 / 39 achievements">0 / 39 成就</div></div></a>
+      <a class="libcard" href="/games/952070.html"><img class="cover" src="/img/952070_library_600x900.jpg" alt="生化危机 抵抗" data-alt-zh="生化危机 抵抗" data-alt-en="Resident Evil Resistance" /><div class="shade"></div><div class="idx">27</div><div class="meta"><h3 data-zh="生化危机 抵抗" data-en="Resident Evil Resistance">生化危机 抵抗</h3><div class="en lang-hide-en">Resident Evil Resistance</div><div class="ach-line" data-zh="0 / 51 成就" data-en="0 / 51 achievements">0 / 51 成就</div></div></a>
+      <a class="libcard" href="/games/447040.html"><img class="cover" src="/img/447040_library_600x900.jpg" alt="看门狗 2" data-alt-zh="看门狗 2" data-alt-en="Watch Dogs 2" /><div class="shade"></div><div class="idx">28</div><div class="meta"><h3 data-zh="看门狗 2" data-en="Watch Dogs 2">看门狗 2</h3><div class="en lang-hide-en">Watch Dogs 2</div><div class="ach-line" data-zh="0 / 55 成就" data-en="0 / 55 achievements">0 / 55 成就</div></div></a>
+    </div>
+
+    <div class="section-label" data-zh="试玩与测试服" data-en="Demos and Test Servers">试玩与测试服</div>
+    <div class="library">
+      <a class="libcard secondary" href="/games/1224230.html"><img class="cover" src="/img/1224230_library_600x900.jpg" alt="底特律：化身为人 Demo" data-alt-zh="底特律：化身为人 Demo" data-alt-en="Detroit: Become Human Demo" /><div class="shade"></div><div class="idx">29</div><div class="meta"><h3 data-zh="底特律：化身为人 Demo" data-en="Detroit: Become Human Demo">底特律：化身为人 Demo</h3><div class="en lang-hide-en">Detroit: Become Human Demo</div><div class="tag">Demo</div></div></a>
+      <a class="libcard secondary" href="/games/654310.html"><img class="cover" src="/img/654310_library_600x900.jpg" alt="荣耀战魂 测试服" data-alt-zh="荣耀战魂 测试服" data-alt-en="For Honor - Public Test" /><div class="shade"></div><div class="idx">30</div><div class="meta"><h3 data-zh="荣耀战魂 测试服" data-en="For Honor - Public Test">荣耀战魂 测试服</h3><div class="en lang-hide-en">For Honor - Public Test</div><div class="tag" data-zh="测试服" data-en="Test Server">测试服</div></div></a>
+      <a class="libcard secondary" href="/games/623990.html"><img class="cover" src="/img/623990_library_600x900.jpg" alt="彩虹六号：围攻 测试服" data-alt-zh="彩虹六号：围攻 测试服" data-alt-en="Rainbow Six Siege - Test Server" /><div class="shade"></div><div class="idx">31</div><div class="meta"><h3 data-zh="彩虹六号：围攻 测试服" data-en="Rainbow Six Siege - Test Server">彩虹六号：围攻 测试服</h3><div class="en lang-hide-en">Rainbow Six Siege - Test Server</div><div class="tag" data-zh="测试服" data-en="Test Server">测试服</div></div></a>
+    </div>
+
+    <div class="section-label" id="timeline" data-zh="游玩时间轴" data-en="Play Timeline">游玩时间轴</div>
+    <div class="timeline">
+      <div class="year-block">
+        <div class="year">2022</div>
+        <div class="event">
+          <div class="when" data-zh-html="6 月 28 日" data-en-html="Jun 28">6 月 28 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <div class="copy">
+            <h3 data-zh="加入 Steam" data-en="Joined Steam">加入 Steam</h3>
+            <p data-zh="公开资料显示，账号从这一天开始。" data-en="The public profile shows the account started on this day.">公开资料显示，账号从这一天开始。</p>
+            </div>
+          </div>
+        </div>
+        <a class="event event-card" href="/games/730.html">
+          <div class="when" data-zh-html="7 月 10 日" data-en-html="Jul 10">7 月 10 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/730_library_hero.jpg" alt="反恐精英" data-alt-zh="反恐精英" data-alt-en="反恐精英" />
+            <div class="copy">
+            <h3>反恐精英</h3>
+            <div class="en" data-zh="推荐评测" data-en="Recommended review">推荐评测</div>
+            <p data-zh="写下推荐评测「牛」。当时记录 3.7 小时，现在累计 34.2 小时。" data-en="Wrote a recommended review, “牛”. It recorded 3.7 hours then; the current total is 34.2 hours.">写下推荐评测「牛」。当时记录 3.7 小时，现在累计 34.2 小时。</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="year-block">
+        <div class="year">2023</div>
+        <a class="event event-card" href="/games/730.html">
+          <div class="when" data-zh-html="10 月 3 日" data-en-html="Oct 3">10 月 3 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/730_library_hero.jpg" alt="反恐精英 2" data-alt-zh="反恐精英 2" data-alt-en="Counter-Strike 2" />
+            <div class="copy">
+            <h3 data-zh="反恐精英 2" data-en="Counter-Strike 2">反恐精英 2</h3>
+            <p data-zh="解锁该游戏在公开页上的第一个成就。完整成就列表目前无法以 XML 同步。" data-en="Unlocked this game’s first achievement on the public page. The full achievement list cannot currently be synced from XML.">解锁该游戏在公开页上的第一个成就。完整成就列表目前无法以 XML 同步。</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="year-block">
+        <div class="year">2024</div>
+        <a class="event event-card" href="/games/2073850.html">
+          <div class="when" data-zh-html="1 月 28 日" data-en-html="Jan 28">1 月 28 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/2073850_library_hero.jpg" alt="THE FINALS" data-alt-zh="THE FINALS" data-alt-en="THE FINALS" />
+            <div class="copy">
+            <h3 data-zh="THE FINALS" data-en="THE FINALS">THE FINALS</h3>
+            <div class="en" data-zh="65 分钟 · 1 / 50 成就" data-en="65 minutes · 1 / 50 achievements">65 分钟 · 1 / 50 成就</div>
+            <p data-zh="出现首个公开成就。公开列表累计时长 65 分钟。" data-en="The first public achievement appeared. Public list playtime totals 65 minutes.">出现首个公开成就。公开列表累计时长 65 分钟。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/2358720.html">
+          <div class="when" data-zh-html="9 月 21 日&lt;br /&gt;至 2026 年 9 月 5 日" data-en-html="Sep 21&lt;br /&gt;– Sep 5, 2026">9 月 21 日<br />至 2026 年 9 月 5 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/2358720_library_hero.jpg" alt="黑神话：悟空" data-alt-zh="黑神话：悟空" data-alt-en="Black Myth: Wukong" />
+            <div class="copy">
+            <h3 data-zh="黑神话：悟空" data-en="Black Myth: Wukong">黑神话：悟空</h3>
+            <div class="en" data-zh="120.9 小时 · 68 / 81 成就" data-en="120.9 hours · 68 / 81 achievements">120.9 小时 · 68 / 81 成就</div>
+            <p data-zh="从 2024 年 9 月开始有成就记录，一直持续到 2026 年 9 月。这是目前累计时长最长的游戏。" data-en="Achievement records begin in September 2024 and continue through September 2026. This is currently the game with the longest total playtime.">从 2024 年 9 月开始有成就记录，一直持续到 2026 年 9 月。这是目前累计时长最长的游戏。</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="year-block">
+        <div class="year">2025</div>
+        <a class="event event-card" href="/games/1091500.html">
+          <div class="when" data-zh-html="12 月 13 日&lt;br /&gt;至 2026 年 6 月 20 日" data-en-html="Dec 13&lt;br /&gt;– Jun 20, 2026">12 月 13 日<br />至 2026 年 6 月 20 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/1091500_library_hero.jpg" alt="赛博朋克 2077" data-alt-zh="赛博朋克 2077" data-alt-en="Cyberpunk 2077" />
+            <div class="copy">
+            <h3 data-zh="赛博朋克 2077" data-en="Cyberpunk 2077">赛博朋克 2077</h3>
+            <div class="en" data-zh="91 小时 · 32 / 57 成就" data-en="91 hours · 32 / 57 achievements">91 小时 · 32 / 57 成就</div>
+            <p data-zh="成就记录从 2025 年 12 月 13 日开始。2026 年 1 月 24 日写下推荐评测「hao」。累计时长仅次于黑神话：悟空。" data-en="Achievement records begin on December 13, 2025. A recommended review, “hao”, was written on January 24, 2026. Total playtime is second only to Black Myth: Wukong.">成就记录从 2025 年 12 月 13 日开始。2026 年 1 月 24 日写下推荐评测「hao」。累计时长仅次于黑神话：悟空。</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <div class="year-block">
+        <div class="year">2026</div>
+        <a class="event event-card" href="/games/292030.html">
+          <div class="when" data-zh-html="7 月 5 日" data-en-html="Jul 5">7 月 5 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/292030_library_hero.jpg" alt="巫师 3：狂猎" data-alt-zh="巫师 3：狂猎" data-alt-en="The Witcher 3: Wild Hunt" />
+            <div class="copy">
+            <h3 data-zh="巫师 3：狂猎" data-en="The Witcher 3: Wild Hunt">巫师 3：狂猎</h3>
+            <div class="en" data-zh="43 分钟 · 1 / 78 成就" data-en="43 minutes · 1 / 78 achievements">43 分钟 · 1 / 78 成就</div>
+            <p data-zh="解锁 1 个公开成就。公开列表累计时长 43 分钟。" data-en="Unlocked 1 public achievement. Public list playtime totals 43 minutes.">解锁 1 个公开成就。公开列表累计时长 43 分钟。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/1174180.html">
+          <div class="when" data-zh-html="7 月 11 日&lt;br /&gt;至 13 日" data-en-html="Jul 11&lt;br /&gt;– 13">7 月 11 日<br />至 13 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/1174180_library_hero.jpg" alt="荒野大镖客 2" data-alt-zh="荒野大镖客 2" data-alt-en="Red Dead Redemption 2" />
+            <div class="copy">
+            <h3 data-zh="荒野大镖客 2" data-en="Red Dead Redemption 2">荒野大镖客 2</h3>
+            <div class="en" data-zh="14.1 小时 · 2 / 51 成就" data-en="14.1 hours · 2 / 51 achievements">14.1 小时 · 2 / 51 成就</div>
+            <p data-zh="两天里各解锁 1 个成就。公开列表累计时长 14.1 小时。" data-en="Unlocked 1 achievement on each of two days. Public list playtime totals 14.1 hours.">两天里各解锁 1 个成就。公开列表累计时长 14.1 小时。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/883710.html">
+          <div class="when" data-zh-html="9 月 18 日" data-en-html="Sep 18">9 月 18 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/883710_library_hero.jpg" alt="生化危机 2" data-alt-zh="生化危机 2" data-alt-en="Resident Evil 2" />
+            <div class="copy">
+            <h3 data-zh="生化危机 2" data-en="Resident Evil 2">生化危机 2</h3>
+            <div class="en" data-zh="2.2 小时 · 7 / 44 成就" data-en="2.2 hours · 7 / 44 achievements">2.2 小时 · 7 / 44 成就</div>
+            <p data-zh="同一天里解锁 7 个成就。公开列表累计时长 2.2 小时。" data-en="Unlocked 7 achievements on the same day. Public list playtime totals 2.2 hours.">同一天里解锁 7 个成就。公开列表累计时长 2.2 小时。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/2507950.html">
+          <div class="when" data-zh-html="10 月 3 日" data-en-html="Oct 3">10 月 3 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/2507950_library_hero.jpg" alt="三角洲行动" data-alt-zh="三角洲行动" data-alt-en="Delta Force" />
+            <div class="copy">
+            <h3 data-zh="三角洲行动" data-en="Delta Force">三角洲行动</h3>
+            <div class="en" data-zh="45 分钟 · 1 / 53 成就" data-en="45 minutes · 1 / 53 achievements">45 分钟 · 1 / 53 成就</div>
+            <p data-zh="解锁 1 个公开成就。公开列表累计时长 45 分钟。" data-en="Unlocked 1 public achievement. Public list playtime totals 45 minutes.">解锁 1 个公开成就。公开列表累计时长 45 分钟。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/814380.html">
+          <div class="when" data-zh-html="10 月 4 日" data-en-html="Oct 4">10 月 4 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/814380_library_hero.jpg" alt="只狼：影逝二度" data-alt-zh="只狼：影逝二度" data-alt-en="Sekiro: Shadows Die Twice" />
+            <div class="copy">
+            <h3 data-zh="只狼：影逝二度" data-en="Sekiro: Shadows Die Twice">只狼：影逝二度</h3>
+            <div class="en" data-zh="9.8 小时 · 3 / 34 成就" data-en="9.8 hours · 3 / 34 achievements">9.8 小时 · 3 / 34 成就</div>
+            <p data-zh="这一天里解锁 3 个成就，累计时长 9.8 小时。" data-en="Unlocked 3 achievements on this day, with a total playtime of 9.8 hours.">这一天里解锁 3 个成就，累计时长 9.8 小时。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/413150.html">
+          <div class="when" data-zh-html="10 月 23 日&lt;br /&gt;至 11 月 7 日" data-en-html="Oct 23&lt;br /&gt;– Nov 7">10 月 23 日<br />至 11 月 7 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/413150_library_hero.jpg" alt="星露谷物语" data-alt-zh="星露谷物语" data-alt-en="Stardew Valley" />
+            <div class="copy">
+            <h3 data-zh="星露谷物语" data-en="Stardew Valley">星露谷物语</h3>
+            <div class="en" data-zh="35 小时 · 8 / 49 成就" data-en="35 hours · 8 / 49 achievements">35 小时 · 8 / 49 成就</div>
+            <p data-zh="公开成就记录从 10 月下旬持续到 11 月初。" data-en="Public achievement records run from late October through early November.">公开成就记录从 10 月下旬持续到 11 月初。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/4115450.html">
+          <div class="when" data-zh-html="10 月 29 日&lt;br /&gt;至 11 月 7 日" data-en-html="Oct 29&lt;br /&gt;– Nov 7">10 月 29 日<br />至 11 月 7 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/4115450_header.jpg" alt="影之刃零" data-alt-zh="影之刃零" data-alt-en="Phantom Blade Zero" />
+            <div class="copy">
+            <h3 data-zh="影之刃零" data-en="Phantom Blade Zero">影之刃零</h3>
+            <div class="en" data-zh="50 小时 · 52 / 66 成就" data-en="50 hours · 52 / 66 achievements">50 小时 · 52 / 66 成就</div>
+            <p data-zh="这几天里成就非常集中，累计时长排在黑神话：悟空和赛博朋克 2077 之后。" data-en="Achievements were tightly clustered over these few days. Total playtime ranks after Black Myth: Wukong and Cyberpunk 2077.">这几天里成就非常集中，累计时长排在黑神话：悟空和赛博朋克 2077 之后。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/814380.html">
+          <div class="when" data-zh-html="11 月 11 日&lt;br /&gt;至 18 日" data-en-html="Nov 11&lt;br /&gt;– 18">11 月 11 日<br />至 18 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/814380_library_hero.jpg" alt="只狼：影逝二度" data-alt-zh="只狼：影逝二度" data-alt-en="Sekiro: Shadows Die Twice" />
+            <div class="copy">
+            <h3 data-zh="只狼：影逝二度" data-en="Sekiro: Shadows Die Twice">只狼：影逝二度</h3>
+            <div class="en" data-zh="41 小时 · 10 / 34 成就" data-en="41 hours · 10 / 34 achievements">41 小时 · 10 / 34 成就</div>
+            <p data-zh="公开成就记录显示，11 月 11 日解锁祭奠帮，12 日解锁鬼庭形部雅孝，15 日解锁幻影之蝶，17 日解锁苇名弦一郎与观猴、闻猴、言猴，18 日解锁狮子猿与义手忍具一应俱全。公开资料累计时长 41 小时。" data-en="Public achievement records show Memorial Mob unlocked on Nov 11, Gyoubu Masataka Oniwa on Nov 12, The Phantom Lady Butterfly on Nov 15, Genichiro Ashina and the Folding Screen Monkeys on Nov 17, and Guardian Ape and All Prosthetic Tools on Nov 18. Public playtime totals 41 hours.">公开成就记录显示，11 月 11 日解锁祭奠帮，12 日解锁鬼庭形部雅孝，15 日解锁幻影之蝶，17 日解锁苇名弦一郎与观猴、闻猴、言猴，18 日解锁狮子猿与义手忍具一应俱全。公开资料累计时长 41 小时。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/413150.html">
+          <div class="when" data-zh-html="11 月 24 日" data-en-html="Nov 24">11 月 24 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/413150_library_hero.jpg" alt="星露谷物语" data-alt-zh="星露谷物语" data-alt-en="Stardew Valley" />
+            <div class="copy">
+            <h3 data-zh="星露谷物语" data-en="Stardew Valley">星露谷物语</h3>
+            <div class="en" data-zh="39 小时 · 9 / 49 成就" data-en="39 hours · 9 / 49 achievements">39 小时 · 9 / 49 成就</div>
+            <p data-zh="公开成就记录显示，11 月 24 日 12:48 解锁非凡天赋。公开资料累计时长 39 小时。" data-en="Public achievement records show Singular Talent unlocked at 12:48 on Nov 24. Public playtime totals 39 hours.">公开成就记录显示，11 月 24 日 12:48 解锁非凡天赋。公开资料累计时长 39 小时。</p>
+            </div>
+          </div>
+        </a>
+        <a class="event event-card" href="/games/1174180.html">
+          <div class="when" data-zh-html="11 月 25 日&lt;br /&gt;至 27 日" data-en-html="Nov 25&lt;br /&gt;– 27">11 月 25 日<br />至 27 日</div>
+          <div class="rail"></div>
+          <div class="body">
+            <img class="media" src="/img/1174180_library_hero.jpg" alt="荒野大镖客 2" data-alt-zh="荒野大镖客 2" data-alt-en="Red Dead Redemption 2" />
+            <div class="copy">
+            <h3 data-zh="荒野大镖客 2" data-en="Red Dead Redemption 2">荒野大镖客 2</h3>
+            <div class="en" data-zh="24 小时 · 4 / 51 成就" data-en="24 hours · 4 / 51 achievements">24 小时 · 4 / 51 成就</div>
+            <p data-zh="公开成就记录显示，11 月 25 日 22:08 解锁施舍穷人，11 月 27 日 16:01 解锁人马一心。公开资料累计时长 24 小时。" data-en="Public achievement records show Give to the Poor unlocked at 22:08 on Nov 25, and Trusty Steed at 16:01 on Nov 27. Public playtime totals 24 hours.">公开成就记录显示，11 月 25 日 22:08 解锁施舍穷人，11 月 27 日 16:01 解锁人马一心。公开资料累计时长 24 小时。</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+      <button type="button" class="path-jump" data-to="recent" data-zh="回到最近走过的" data-en="Back to recently walked">回到最近走过的</button>
+    </section>
+
+    <footer>
+      <span data-zh="只狼、赛博朋克 2077、星露谷物语、荒野大镖客 2 的时长来自 2026 年 11 月 27 日公开 Steam 资料中的总游戏时间（hoursOnRecord）：只狼 41 小时、赛博朋克 2077 91 小时、星露谷物语 39 小时、荒野大镖客 2 24 小时。影之刃零（50 小时）今日没有出现在最近常玩游戏里，因此仍沿用 11 月 18 日公开资料中的官方数字。黑神话：悟空等其余时长今日没有新的官方总计（公开游戏列表需要登录，也未出现在最近常玩游戏里），因此仍沿用此前官方数字：悟空 120.9 小时截至 11 月 17 日，其余截至 11 月 10 日公开游戏列表。「我最近走过的」按本人说明排列：只狼、赛博朋克 2077、星露谷物语，影之刃零放在最后。时间轴依据公开评测和成就解锁日期（北京时间）。库里其余游戏没有可同步的时长，因此不填写小时数。" data-en="Playtime for Sekiro, Cyberpunk 2077, Stardew Valley, and Red Dead Redemption 2 comes from the official totals on the public Steam profile on November 27, 2026, Beijing time (hoursOnRecord): Sekiro 41 hours, Cyberpunk 2077 91 hours, Stardew Valley 39 hours, and Red Dead Redemption 2 24 hours. Phantom Blade Zero (50 hours) was not in mostPlayedGames today, so the official figure from the public profile on November 18 is kept. No new official totals were available today for Black Myth: Wukong and other games (the public games list required a sign-in, and they were not in mostPlayedGames), so previous official figures are kept: Wukong 120.9 hours as of November 17, and the rest from the public game list on November 10. “Recently Walked” follows the owner’s account: Sekiro, then Cyberpunk 2077, then Stardew Valley, with Phantom Blade Zero at the bottom. The timeline is based on public reviews and achievement unlock dates (Beijing time). Other games in the library have no playtime to sync, so no hours are listed for them.">只狼、赛博朋克 2077、星露谷物语、荒野大镖客 2 的时长来自 2026 年 11 月 27 日公开 Steam 资料中的总游戏时间（hoursOnRecord）：只狼 41 小时、赛博朋克 2077 91 小时、星露谷物语 39 小时、荒野大镖客 2 24 小时。影之刃零（50 小时）今日没有出现在最近常玩游戏里，因此仍沿用 11 月 18 日公开资料中的官方数字。黑神话：悟空等其余时长今日没有新的官方总计（公开游戏列表需要登录，也未出现在最近常玩游戏里），因此仍沿用此前官方数字：悟空 120.9 小时截至 11 月 17 日，其余截至 11 月 10 日公开游戏列表。「我最近走过的」按本人说明排列：只狼、赛博朋克 2077、星露谷物语，影之刃零放在最后。时间轴依据公开评测和成就解锁日期（北京时间）。库里其余游戏没有可同步的时长，因此不填写小时数。</span>
+      <a href="https://steamcommunity.com/profiles/76561199356140649/" target="_blank" rel="noopener" data-zh="查看 Steam 主页" data-en="View Steam Profile">查看 Steam 主页</a>
+    </footer>
+  </div>
+  <script src="/games/lang-toggle.js"></script>
+
+  <script>
+  (function () {
+    var KEY = "footprint-path";
+    function $(id) { return document.getElementById(id); }
+    function reduced() {
+      return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    }
+    function show(name, opts) {
+      name = name === "all" ? "all" : "recent";
+      var recentPanel = $("panel-recent");
+      var allPanel = $("panel-all");
+      var recentTab = $("tab-recent");
+      var allTab = $("tab-all");
+      if (!recentPanel || !allPanel || !recentTab || !allTab) return;
+      recentPanel.hidden = name !== "recent";
+      allPanel.hidden = name !== "all";
+      recentTab.setAttribute("aria-selected", name === "recent" ? "true" : "false");
+      allTab.setAttribute("aria-selected", name === "all" ? "true" : "false");
+      recentTab.tabIndex = name === "recent" ? 0 : -1;
+      allTab.tabIndex = name === "all" ? 0 : -1;
+      try { localStorage.setItem(KEY, name); } catch (e) {}
+      var hash = "#" + name;
+      if (opts && opts.hash === "timeline") hash = "#timeline";
+      if (location.hash !== hash) {
+        try { history.replaceState(null, "", hash); } catch (e) {}
+      }
+      if (opts && opts.focusTab) {
+        (name === "all" ? allTab : recentTab).focus();
+      }
+      if (opts && opts.scroll === "timeline") {
+        var el = $("timeline");
+        if (el) el.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" });
+      } else if (opts && opts.scroll === "top") {
+        var bar = document.querySelector(".path-bar");
+        if (bar) bar.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" });
+      }
+    }
+    function fromUrl() {
+      var hash = (location.hash || "").replace("#", "");
+      if (hash === "timeline") { show("all", { scroll: "timeline" }); return; }
+      if (hash === "all" || hash === "recent") { show(hash); return; }
+      try {
+        var saved = localStorage.getItem(KEY);
+        if (saved === "all" || saved === "recent") { show(saved); return; }
+      } catch (e) {}
+      show("recent");
+    }
+    function onTabKey(e) {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight" && e.key !== "Home" && e.key !== "End") return;
+      e.preventDefault();
+      var current = document.querySelector('.path-tab[aria-selected="true"]');
+      var name = current && current.getAttribute("data-path") === "all" ? "all" : "recent";
+      if (e.key === "ArrowLeft" || e.key === "Home") name = "recent";
+      if (e.key === "ArrowRight" || e.key === "End") name = "all";
+      show(name, { focusTab: true, scroll: "top" });
+    }
+    function init() {
+      var recentTab = $("tab-recent");
+      var allTab = $("tab-all");
+      if (recentTab) recentTab.addEventListener("click", function () { show("recent", { scroll: "top" }); });
+      if (allTab) allTab.addEventListener("click", function () { show("all", { scroll: "top" }); });
+      var bar = document.querySelector(".path-bar");
+      if (bar) bar.addEventListener("keydown", onTabKey);
+      var jumps = document.querySelectorAll(".path-jump[data-to]");
+      for (var i = 0; i < jumps.length; i++) {
+        jumps[i].addEventListener("click", function () {
+          var to = this.getAttribute("data-to");
+          show(to, { scroll: "top" });
+        });
+      }
+      fromUrl();
+      window.addEventListener("hashchange", fromUrl);
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+    else init();
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "appid": 4108000,
+    "language": "schinese",
+    "count": 15,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "ACH_01",
+      "name": "快手出击！",
+      "description": "在“枪械工厂”中，抢在对方组装好枪械之前将其射杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_02",
+      "name": "注意间隙",
+      "description": "在“立足之本”中，存活至最后10块地砖。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_03",
+      "name": "接招！",
+      "description": "在“残骸平台”中，通过投掷板条箱将他人击倒。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_04",
+      "name": "能搅碎吗？",
+      "description": "在“致命反弹”中，将15人推进钢锯。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_05",
+      "name": "最强大脑",
+      "description": "在“凿刻考验”中，存活至移除最大数量的立方体阶段。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_06",
+      "name": "快跑！",
+      "description": "在“雷区”中，不使用探测仪的情况下抵达终点。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_07",
+      "name": "扶梯大师",
+      "description": "在“逆向行进”中，连续踏出50步正确节奏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_08",
+      "name": "吞云吐雾",
+      "description": "在“吸烟小憩”中，累计吸食20根香烟。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_09",
+      "name": "某测试过程规范",
+      "description": "在“内部暗手”中，拿到注射器并在3秒内感染他人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_10",
+      "name": "我的洞，我做主",
+      "description": "在“隧道险境”中，通过占领最后一个角落获胜。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_11",
+      "name": "黄金爆头！",
+      "description": "在“猎鸭游戏”中，完成一次爆头。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_12",
+      "name": "暴食",
+      "description": "在“餐桌礼仪”中，于20秒内清盘。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_13",
+      "name": "躲躲看！",
+      "description": "在“碎骨者”中，于装置计时器剩余不足1秒时摆脱它。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_14",
+      "name": "我全都要！",
+      "description": "在“叉车认证”中，让自己的存放区有4个板条箱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_15",
+      "name": "打工日常",
+      "description": "在“人工筛选”中，以100%的准确率赢得一局。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

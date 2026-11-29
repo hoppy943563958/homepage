@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "appid": 3595230,
+    "language": "schinese",
+    "count": 24,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "acrappywaytodie",
+      "name": "一蹲升天",
+      "description": "杀死移动厕所中的敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "backpackguy",
+      "name": "手段多样",
+      "description": "在“逃出生天”中用燃烧瓶、粘性手雷和破片手雷杀死被熏晕或致盲的敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "crocodile",
+      "name": "食人鳄鱼",
+      "description": "在“干点湿活”中从水下射杀3个敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "daredevil",
+      "name": "夜魔侠",
+      "description": "在剧情战役或合作模式中在被一枚闪光弹致盲时杀死2个敌人。\t",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "gentlemanthief",
+      "name": "江洋大盗",
+      "description": "在剧情战役中打开3个保险箱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ghostintraining",
+      "name": "犹如幽灵",
+      "description": "在“热闹派对”中在不杀人或触发警报的情况下进入楼顶房间。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "mustbewind",
+      "name": "来去如风",
+      "description": "在“一发千钧”中在敌人没机会开枪的情况下救出人质。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "nessy",
+      "name": "尼斯湖水怪",
+      "description": "在“干点湿活”中在不被发现的情况下进入驳船。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "nobodywasthere",
+      "name": "无人来过",
+      "description": "在“火力侦察”中不触发警报。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "noshootwounded",
+      "name": "无需用枪",
+      "description": "在“独自求生”中不开一枪完成任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "notimetolose",
+      "name": "争分夺秒",
+      "description": "在4分钟内完成监控器指示章节。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "onehijack",
+      "name": "新抢的车",
+      "description": "开着夺取的第一辆车和普莱斯会合。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "practicemakesperfect",
+      "name": "熟能生巧",
+      "description": "在“幽灵小队”中在靶场击中所有枪靶。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "spfinish",
+      "name": "举杯庆祝",
+      "description": "以任意难度完成剧情战役。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "testdrive",
+      "name": "免费试驾",
+      "description": "在“暴力手段”中操作5个种类的载具。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "thefloorislava",
+      "name": "脚不沾地",
+      "description": "在“黑暗水域”中在不触碰甲板的情况下向货船前方移动90米。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "vetfinish",
+      "name": "斩掉蛇头",
+      "description": "在老兵或真实难度下完成所有剧情战役任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "wallofduty",
+      "name": "使命之盾",
+      "description": "在剧情战役或合作模式中用防暴盾击杀3个敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "fullsse",
+      "name": "全部收下",
+      "description": "在合作模式中找到20份情报碎片。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "noalarmbadsit",
+      "name": "隐秘行动",
+      "description": "在“低调处理”中不触发警报。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "onestarcp",
+      "name": "只是开始",
+      "description": "在合作模式中获得至少一颗星。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "threestarbadsit",
+      "name": "夜战精英",
+      "description": "在“低调处理”中获得三颗星。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "threestarobservatory",
+      "name": "山巅之王",
+      "description": "在“查亚山防御战”中获得三颗星。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "threestarvehesc",
+      "name": "地狱之旅",
+      "description": "在“限制区域”获得三颗星。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

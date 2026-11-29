@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 错题归档</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html" class="active">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 错题归档</h1>
+  <p>更新到 2026-11-24。11/24 模拟 63/65（本套 65 题全部计分）。这是诊断练习分，不能换算成官方 700 分；预测官方分数的参考价值是 0%，诊断价值大约九成七。先看今天回潮的存储对调和六项优势多选，再用自己的话说一遍。</p>
+</header>
+<div class="meta"><div class="metric"><div class="k">11/24 模拟</div><div class="v">63/65</div></div><div class="metric"><div class="k">11/23 模拟</div><div class="v">60/65</div></div><div class="metric"><div class="k">11/22 模拟</div><div class="v">52/65</div></div><div class="metric"><div class="k">优先收口</div><div class="v">存储与多选</div></div></div>
+
+<div class="callout">
+  <div class="lead">怎么用</div>
+  会选但说不清的，也算要回炉。已经选对的不删，隔几天再换问法出一次，防回潮。下面「循环优先」已按 11/24 模拟更新，并标出考前重点题型。
+</div>
+
+<div class="callout">
+  <div class="lead">总错题库</div>
+  40 条概念已同步到「<a href="bank.html">总错题库</a>」，可按分类或关键词检索机制、易混点、重点题型和官方文档。本页仍保留按日期的循环优先和情境归档。当日复盘见「<a href="today-1124.html">11/24 今日复习</a>」。
+</div>
+
+<h2>循环优先（11/24 更新）</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>考点</th><th>正解</th><th>你易选/易说成</th><th>现状</th><th>一句话</th></tr></thead>
+<tbody>
+<tr><td>EBS ↔ EFS ↔ S3 ↔ RDS</td><td>单机块存储用 EBS，快照与卷生命周期分开；多机 NFS 共享用 EFS；对象与生命周期用 S3；托管关系库用 RDS</td><td>11/24 模拟 Q7 又把 EBS 选成 EFS；11/23 模拟 Q15、Q37、Q47 连错过</td><td><span class="tag danger">11/24 回潮</span> <span class="tag focus">重点题型</span></td><td>先问块还是文件、一台还是多台，再问快照是否分开</td></tr>
+<tr><td>六项优势多选</td><td>先划掉「必须预付三年」「AWS 代写代码」，再对官方清单；CapEx→OpEx 和几分钟内走向全球都在清单上</td><td>11/24 模拟 Q35 你选 B、D，应为 A、D；Q1 单选已对，多选漏掉同一条</td><td><span class="tag danger">11/24 多选回潮</span> <span class="tag focus">重点题型</span></td><td>多选全对才得分，一眼假的先划掉</td></tr>
+<tr><td>可用区 ↔ 边缘位置</td><td>同一区域内互不共享单点故障的隔离位置是可用区</td><td>11/23 模拟 Q49 选成边缘位置；11/24 模拟 Q51 已过</td><td><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></td><td>边缘位置做就近缓存，不能代替多 AZ</td></tr>
+<tr><td>安全组 ↔ 网络 ACL</td><td>安全组有状态、作用在弹性网卡、只允许，没有拒绝规则；网络 ACL 无状态、作用在子网、允许和拒绝，回程和临时端口要另写</td><td>11/22 模拟 Q6；11/23 加练 Q7 机制未闭环；模拟 Q10 选了安全组却配上网络 ACL；11/24 模拟 Q18、Q33 已过</td><td><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></td><td>回程自动允许的是安全组；子网拒绝用网络 ACL</td></tr>
+<tr><td>根用户 MFA ↔ SCP ↔ 根密钥</td><td>第一步给根用户开 MFA；日常运维用 IAM；不要把根访问密钥嵌进应用</td><td>11/21 模拟 Q7 选成 SCP；11/22 加练 Q5 又选成 SCP；模拟 Q14 把根密钥嵌进应用</td><td><span class="tag danger">11/22 回潮</span></td><td>SCP 需要 Organizations，不是第一步，也不授予访问权限</td></tr>
+<tr><td>CloudFront 不是万能解</td><td>全球静态内容用 S3 + CloudFront；它不做 API 审计，也不是削峰队列，更不是 EBS 或数据库 Multi-AZ</td><td>11/21 模拟 Q41 选成 Multi-AZ；11/22 Q7 多选配了 Multi-AZ，Q31 换成 EBS，Q19、Q28 也选了 CloudFront</td><td><span class="tag danger">11/22 回潮</span></td><td>内容缓存解决不了审计、排队或数据库容灾</td></tr>
+<tr><td>GuardDuty ↔ Inspector ↔ Macie</td><td>威胁检测用 GuardDuty；漏洞评估用 Inspector；在 S3 里发现敏感数据用 Macie</td><td>11/22 模拟 Q9、Q56 都选成了 Inspector</td><td><span class="tag danger">11/22 新错</span></td><td>Shield 是抗 DDoS，也不是这三件</td></tr>
+<tr><td>安全组 ↔ 网络 ACL</td><td>安全组有状态、作用在弹性网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝</td><td>11/22 模拟 Q6 以为安全组也支持和拒绝</td><td><span class="tag danger">11/22 新错</span></td><td>「能拒绝」的是网络 ACL，不是安全组</td></tr>
+<tr><td>Glacier Deep Archive</td><td>七年几乎不读、可接受数小时取回、要单价尽量低，用 S3 Glacier Deep Archive</td><td>11/22 模拟 Q42 选成 S3 Standard；11/24 模拟 Q64 已过</td><td><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></td><td>S3 Standard 是频繁访问的热数据</td></tr>
+<tr><td>Trusted Advisor ≠ Rekognition</td><td>成本、安全、性能、容错、服务配额一站式检查是 Trusted Advisor</td><td>11/22 模拟 Q47 选成 Rekognition</td><td><span class="tag danger">11/22 新错</span></td><td>Rekognition 是识图，不管账户检查</td></tr>
+<tr><td>Elastic Beanstalk ≠ SageMaker</td><td>上传代码后由 AWS 处理容量、负载均衡、扩展和健康检查，是 Elastic Beanstalk</td><td>11/22 模拟 Q51 选成 SageMaker</td><td><span class="tag danger">11/22 新错</span></td><td>SageMaker 是机器学习平台</td></tr>
+<tr><td>Global Accelerator ≠ CloudFront ≠ Multi-AZ</td><td>全球 TCP/UDP、静态任播 IP、走 AWS 全球网络就近进入，用 Global Accelerator</td><td>11/22 模拟 Q57 选成 RDS Multi-AZ</td><td><span class="tag danger">11/22 新错</span></td><td>内容缓存和数据库容灾都替代不了它</td></tr>
+<tr><td>CloudWatch ↔ CloudTrail</td><td>看指标和告警用 CloudWatch；查谁调用了哪些 API 用 CloudTrail。CloudFront 访问日志不是控制面 API 审计</td><td>11/15、11/19、11/20 加练、11/21 模拟 Q40 反复认反；11/22 模拟 Q19 选成 CloudFront 访问日志</td><td><span class="tag danger">11/22 回潮</span></td><td>不是没覆盖，今晚又换了诱饵</td></tr>
+<tr><td>RDS 多可用区终端节点</td><td>故障切换后终端节点名称不变，必要时重连</td><td>11/20 模拟错过；11/21 加练 Q5 和模拟 Q13 连错</td><td><span class="tag danger">连错回潮</span></td><td>不用改成新地址，更不必改用 DynamoDB</td></tr>
+<tr><td>可用区 ↔ 区域</td><td>多可用区挡机房/可用区故障；区域级故障要多个区域</td><td>11/21 加练 Q8 和模拟 Q16 连错</td><td><span class="tag danger">连错回潮</span></td><td>多可用区不等于区域级容灾</td></tr>
+<tr><td>CapEx → OpEx</td><td>上云是把一次性买设备转成按用付费，也是官方六项优势之一</td><td>11/21 模拟 Q1 选错；11/24 模拟 Q1 已过，但 Q35 多选漏掉同一条</td><td><span class="tag danger">11/24 多选回潮</span> <span class="tag focus">重点题型</span></td><td>单选会对，多选还要先划掉假干扰项</td></tr>
+<tr><td>EBS ↔ EFS ↔ S3 ↔ 实例存储</td><td>EBS 单机块存储，可做系统盘；EFS 多机共享文件；S3 是对象存储；实例存储是宿主机临时盘</td><td>11/21 补完加练 Q1、Q2 选对；同一晚模拟 Q11、Q12 又认反</td><td><span class="tag danger">模拟回潮</span></td><td>短题能对，换到模拟仍会认反</td></tr>
+<tr><td>RDS ↔ DynamoDB ↔ Redshift</td><td>关系型用 RDS 或 Aurora；毫秒级键值、按请求扩展用 DynamoDB；数据仓库用 Redshift</td><td>11/19、11/20 加练机制说不清；11/24 模拟 Q19、Q50 已过</td><td><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></td><td>记住毫秒级标签不够，还要能对上托管 RDS 和自管 EC2</td></tr>
+<tr><td>IAM ≠ 临时访问</td><td>IAM 策略是权限文档；临时凭证来自角色 + STS</td><td>11/18 把读 S3 说成临时访问；今天把 IAM 策略说成临时访问，把 IAM 说成临时协议</td><td><span class="tag danger">今日仍错</span></td><td>角色 + STS 才是临时凭证</td></tr>
+<tr><td>Organizations / 合并账单 / SCP</td><td>统一账单 + SCP 限制账户能用哪些服务，是 Organizations</td><td>11/19、11/20 加练都是统一账单说对了，仍没说清 SCP</td><td><span class="tag danger">机制没讲清</span></td><td>缺口稳定在 SCP，不是整题不会</td></tr>
+<tr><td>S3 责任共担 vs EC2 补丁</td><td>S3 服务软件补丁由 AWS 打；EC2 操作系统补丁由客户打</td><td>11/19 把客户补丁责任套到 S3；11/20 加练已能说出数据和访问权限归客户</td><td><span class="tag ok">加练已对</span></td><td>机制今晚讲清了，隔几天再抽查</td></tr>
+<tr><td>Snowball 离线搬运</td><td>寄物理设备离线搬数据</td><td>11/19 说成 snapshot / 要走专线；11/20 加练已能说出寄硬盘到 AWS 再上云</td><td><span class="tag ok">加练已对</span></td><td>今晚机制过了，仍要防回潮</td></tr>
+<tr><td>支持计划 15 分钟</td><td>业务关键 15 分钟响应是 Enterprise</td><td>选成 Business；以为 15 分钟落在 Business</td><td><span class="tag danger">今日仍错</span></td><td>Business 是 7×24，生产宕机约 1 小时</td></tr>
+<tr><td>MFA ≠ 安全组 ≠ SCP</td><td>新账户第一步是给根用户开 MFA；安全组管流量；SCP 从组织层限制服务</td><td>11/21 加练曾选对，模拟 Q7 选成 SCP；11/22 加练 Q5 再次选成 SCP</td><td><span class="tag danger">11/22 回潮</span></td><td>会分清三个工具，还要记得顺序：先开 MFA</td></tr>
+<tr><td>挡 SQL 注入 / XSS 与流量型 DDoS</td><td>WAF / Shield</td><td>11/18 把注入和 XSS 选成 Shield</td><td><span class="tag ok">今日已对</span></td><td>Q11、Q12 都过了，仍要防回潮</td></tr>
+<tr><td>先排队再处理 / 广播通知</td><td>SQS / SNS</td><td>以前把 SQS 当成缓存；11/22 模拟 Q28 把削峰解耦选成 CloudFront</td><td><span class="tag danger">11/22 回潮</span></td><td>排队用 SQS，广播通知用 SNS，都不是 CloudFront</td></tr>
+<tr><td>全球就近分发</td><td>CloudFront</td><td>11/14 选成 VPC；11/21 模拟 Q41 选成 RDS 多可用区；11/22 Q7、Q31 再错</td><td><span class="tag danger">11/22 回潮</span></td><td>就近分发用 CloudFront，不是 Multi-AZ，也不是 EBS</td></tr>
+<tr><td>Route 53</td><td>DNS 解析，可按健康检查做故障转移</td><td>11/14、11/15 和存对象、连公网或租服务器搞混</td><td><span class="tag ok">今日已对</span></td><td>Direct Connect、CloudFront、ELB 都不是检测工具</td></tr>
+<tr><td>用模板重复建资源</td><td>CloudFormation</td><td>11/15 选成 Rekognition</td><td><span class="tag ok">今日已对</span></td><td>记录或检测类服务不负责按模板部署</td></tr>
+<tr><td>密钥权限与审计</td><td>KMS</td><td>11/17 字母对但解释不了</td><td><span class="tag ok">今日已对</span></td><td>WAF 不是检测设备，也不管密钥</td></tr>
+<tr><td>Lambda vs EC2</td><td>按调用、按运行时长计费，不必预留服务器</td><td>11/14 选成一直开着的 EC2 按需</td><td><span class="tag ok">今日已对</span></td><td>只跑几秒用 Lambda</td></tr>
+<tr><td>可中断、压成本</td><td>Spot</td><td>11/16 选成按需</td><td><span class="tag ok">今日已对</span></td><td>用空闲容量、可被中断</td></tr>
+<tr><td>EC2 调 S3 的凭证</td><td>给实例附加 IAM 角色，拿临时凭证</td><td>把长期密钥写进实例</td><td><span class="tag ok">今日已对</span></td><td>这才是临时凭证，不要和 IAM 策略混在一起</td></tr>
+<tr><td>SOC / ISO 报告</td><td>AWS Artifact</td><td>Inspector</td><td><span class="tag ok">今日已对</span></td><td>合规报告去 Artifact</td></tr>
+<tr><td>超过设定金额就通知</td><td>Budgets</td><td>容易和 Cost Explorer 的预测搞混</td><td><span class="tag ok">今日已对</span></td><td>Cost Explorer 能看趋势和预测，通知是 Budgets</td></tr>
+<tr><td>Aurora</td><td>兼容 MySQL 和 PostgreSQL 的托管关系库，属于 RDS</td><td>说不知道 / 只说托管；11/24 模拟 Q50 已过</td><td><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></td><td>不是 NoSQL，也不是在 EC2 上自管库</td></tr>
+<tr><td>一次通知多人</td><td>SNS</td><td>CloudWatch</td><td><span class="tag warn">未再测</span></td><td>今天分清了 SQS/SNS，和 CloudWatch 的区分还要抽查</td></tr>
+<tr><td>S3 公共访问</td><td>Block Public Access 会盖过公开授权</td><td>当成关掉 CloudTrail / 靠安全组</td><td><span class="tag warn">未再测</span></td><td>不关 CloudTrail；安全组不管 S3 对象权限</td></tr>
+<tr><td>谁可以删 / 读 S3</td><td>IAM 策略或存储桶策略</td><td>说成临时访问 / 安全组</td><td><span class="tag warn">未再测</span></td><td>今天 IAM「临时访问」又错了，这一点仍要连着看</td></tr>
+<tr><td>RDS Multi-AZ 端点</td><td>原端点不变，DNS 指向新主库</td><td>改成新地址 / 把重连当成改地址</td><td><span class="tag warn">未再测</span></td><td>要重连，连接地址不用改</td></tr>
+<tr><td>私有出网</td><td>NAT Gateway</td><td>11/15、11/18 错过；11/22 模拟 Q5 又只挂了 IGW</td><td><span class="tag danger">11/22 回潮</span></td><td>私有子网要出站、不接受主动连入，用 NAT Gateway</td></tr>
+<tr><td>Instance Store 停机</td><td>重启后数据还在；停止、休眠或终止后不会保留</td><td>当成会像 EBS 一样保留 / 说成对象存储；11/24 模拟 Q34 已过</td><td><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></td><td>重启和停止效果不同；要持久保留用 EBS</td></tr>
+</tbody>
+</table></div>
+
+<h2>重点突破：反复出现的错点</h2>
+<p>同一机制换了场景又错，或字母对但机制没过关，都算重复。先看这些图，再用自己的话把机制说一遍。11/24 的错题复盘在 <a href="today-1124.html" style="color:var(--accent)">11/24 今日复习</a>；11/23 在 <a href="today-1123.html" style="color:var(--accent)">11/23 今日复习</a>；11/22 在 <a href="today-1122.html" style="color:var(--accent)">11/22 今日复习</a>；11/20 加练的缺口也在 <a href="today-1120.html" style="color:var(--accent)">11/20 弱项加练</a>。</p>
+
+<h3>11/24 回潮与重点题型</h3>
+<div class="scenario"><div class="cap">EBS ≠ EFS · 11/24 回潮，重点题型。模拟 Q7 再次把单机块存储、独立快照选成了 EFS。先问是块还是文件、一台还是多台。</div><img src="img/scenarios/45-ebs-vs-efs.jpg" alt="单块磁盘挂到一台 EC2 选 EBS，不是 EFS"/></div>
+<div class="scenario"><div class="cap">六项优势多选 · 11/24 新错点，重点题型。模拟 Q35 抓住了「几分钟内走向全球」，却配上了「AWS 代写代码」，漏掉了第 1 题刚选对的 CapEx→OpEx。多选先划掉假干扰项，再对官方清单。</div><img src="img/scenarios/48-six-advantages.jpg" alt="官方六项优势里包含 CapEx 转 OpEx 和几分钟内走向全球，AWS 代写代码和必须预付三年都不是官方优势"/><img src="img/scenarios/36-capex-opex.jpg" alt="上云把资本支出转成运营支出" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">今日已过、仍为重点：安全组与网络 ACL（Q18、Q33），可用区与边缘位置（Q51），托管 RDS / Aurora 与 DynamoDB（Q19、Q50、Q62），S3 Deep Archive 与 RDS 自动备份 35 天上限（Q64、Q41），Instance Store 重启保留、停止丢失（Q34）。</div><img src="img/scenarios/38-sg-vs-nacl.jpg" alt="安全组有状态、作用在网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝"/><img src="img/scenarios/47-az-vs-edge.jpg" alt="同一区域内互不共享单点故障的隔离位置是可用区，不是边缘位置" style="margin-top:0.8rem"/></div>
+
+<h3>11/23 回潮与新错</h3>
+<div class="scenario"><div class="cap">EBS ↔ EFS ↔ S3 ↔ RDS · 11/23 当时新错，11/24 EBS/EFS 再次回潮。模拟 Q15、Q37、Q47 连续把存储和数据库选混。</div><img src="img/scenarios/44-rds-vs-ec2-mysql.jpg" alt="要 AWS 负责底层补丁和多 AZ 故障转移，选 RDS，不是 EC2 自管库"/><img src="img/scenarios/45-ebs-vs-efs.jpg" alt="单块磁盘挂到一台 EC2 选 EBS，不是 EFS" style="margin-top:0.8rem"/><img src="img/scenarios/46-s3-lifecycle-vs-rds.jpg" alt="对象按生命周期转入更低成本存储类，选 S3，不是 RDS" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">可用区 ≠ 边缘位置 · 11/23 新错。模拟 Q49 把区域内隔离位置选成了边缘位置。</div><img src="img/scenarios/47-az-vs-edge.jpg" alt="同一区域内互不共享单点故障的隔离位置是可用区，不是边缘位置"/></div>
+<div class="scenario"><div class="cap">根用户先开 MFA，日常用 IAM · 回潮。11/22 加练 Q5 又选成 SCP（接 11/21 模拟 Q7）；模拟 Q14 把根访问密钥嵌进了应用。SCP 不是第一步。不要嵌入根密钥，也不要关 CloudTrail。</div><img src="img/scenarios/35-sg-mfa-scp.jpg" alt="安全组管流量，MFA 管登录，SCP 从组织层限制服务"/><img src="img/scenarios/27-iam-policy-sts-root.jpg" alt="根用户要开 MFA，日常运维用 IAM，不要把根用户当日常账号" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">CloudFront ≠ Multi-AZ ≠ EBS · 回潮。11/22 模拟 Q7 多选配了 RDS Multi-AZ，Q31 把 S3 换成 EBS；11/21 模拟 Q41 选的是 Multi-AZ。全球静态内容用 S3 + CloudFront。</div><img src="img/scenarios/37-cloudfront-vs-multiaz.jpg" alt="全球就近分发不是数据库容灾"/></div>
+<div class="scenario"><div class="cap">CloudTrail ≠ CloudFront 访问日志 · 回潮。11/22 模拟 Q19 查谁调用了删除存储桶、终止实例，选成了 CloudFront 访问日志。看指标用 CloudWatch；查控制面 API 用 CloudTrail。CloudFront 访问日志不是控制面 API 审计。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail"/></div>
+<div class="scenario"><div class="cap">削峰解耦用 SQS，不是 CloudFront · 回潮。11/22 模拟 Q28 把排队削峰选成了 CloudFront。先入队再处理用 SQS。</div><img src="img/scenarios/14-sqs-sns.jpg" alt="先存再取用 SQS，一次发布扇出给多人用 SNS"/></div>
+<div class="scenario"><div class="cap">私有出站用 NAT Gateway · 回潮。11/22 模拟 Q5 只给私有子网挂了互联网网关。要出站下载补丁、又不接受互联网主动连入，用 NAT Gateway。</div><img src="img/scenarios/10-nat-igw.jpg" alt="私有子网只出不进用 NAT 网关，公有子网双向进出用 Internet Gateway"/></div>
+<div class="scenario"><div class="cap">安全组 ↔ 网络 ACL · 新错。11/22 模拟 Q6 以为安全组也支持和拒绝。安全组有状态、在网卡上、只允许；网络 ACL 无状态、在子网、允许和拒绝都可以写。</div><img src="img/scenarios/38-sg-vs-nacl.jpg" alt="安全组有状态、作用在网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝"/></div>
+<div class="scenario"><div class="cap">GuardDuty ↔ Inspector ↔ Macie · 新错。11/22 模拟 Q9、Q56 都选成了 Inspector。威胁检测是 GuardDuty；S3 里找敏感数据是 Macie；Inspector 是漏洞评估。</div><img src="img/scenarios/39-guardduty-inspector-macie.jpg" alt="威胁检测用 GuardDuty，漏洞评估用 Inspector，S3 敏感数据用 Macie"/></div>
+<div class="scenario"><div class="cap">S3 Glacier Deep Archive · 新错。11/22 模拟 Q42 七年几乎不读、可接受数小时取回，选成了 S3 Standard。这一档是 Glacier Deep Archive。</div><img src="img/scenarios/40-s3-storage-classes.jpg" alt="七年几乎不读、可接受数小时取回，选 S3 Glacier Deep Archive"/></div>
+<div class="scenario"><div class="cap">Trusted Advisor ≠ Rekognition · 新错。11/22 模拟 Q47 把五类账户检查选成了 Rekognition。一站式检查是 Trusted Advisor；Rekognition 是识图。</div><img src="img/scenarios/41-trusted-advisor-rekognition.jpg" alt="五类账户检查是 Trusted Advisor，不是识图的 Rekognition"/></div>
+<div class="scenario"><div class="cap">Elastic Beanstalk ≠ SageMaker · 新错。11/22 模拟 Q51 选成了 SageMaker。上传代码后由 AWS 处理容量、负载均衡、扩展和健康检查，是 Elastic Beanstalk。</div><img src="img/scenarios/42-beanstalk-sagemaker.jpg" alt="上传代码代管运行环境是 Elastic Beanstalk，不是 SageMaker"/></div>
+<div class="scenario"><div class="cap">Global Accelerator ≠ CloudFront ≠ RDS Multi-AZ · 新错。11/22 模拟 Q57 选成了 RDS Multi-AZ。全球 TCP/UDP、静态任播 IP，用 Global Accelerator。Multi-AZ 今晚再次成为错选项（Q7、Q57）。</div><img src="img/scenarios/43-global-accelerator.jpg" alt="全球 TCP/UDP 和静态任播 IP 用 Global Accelerator，不是内容缓存，也不是数据库容灾"/></div>
+
+<h3>此前反复出现的错点</h3>
+<div class="scenario"><div class="cap">CloudWatch 和 CloudTrail · 11/15 把看 CPU 告警选成了 CloudTrail；11/19、11/20 加练都把「谁调用了哪些 API」选成了 CloudWatch。这是认反，不是没覆盖。看指标和告警用 CloudWatch；查谁在何时调了哪个 API，用 CloudTrail。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail"/></div>
+<div class="scenario"><div class="cap">IAM 不是临时访问 · 11/18 读 S3 财务报表字母对了却说成临时访问；11/19 又把 IAM 策略说成临时访问，把 IAM 说成临时协议。IAM 策略是权限文档；临时凭证来自角色 + STS。根用户只做少数账户级任务，并要开 MFA。</div><img src="img/scenarios/27-iam-policy-sts-root.jpg" alt="IAM 策略不是临时访问，临时凭证来自角色和 STS"/></div>
+<div class="scenario"><div class="cap">Organizations、合并账单和 SCP · 11/14 把合并账单当成再签承诺，后来对过；11/19、11/20 加练都是统一账单说对了，仍没说清 SCP。统一账单和限制账户能用哪些服务，都是 Organizations；IAM 只管一个账户内部。</div><img src="img/scenarios/28-organizations-scp-iam.jpg" alt="统一账单和 SCP 用 Organizations，IAM 只管一个账户内部"/></div>
+<div class="scenario"><div class="cap">S3 责任共担和 EC2 补丁 · 11/9、11/14 错过 EC2 系统补丁由客户打，11/18 已对；11/19 把「软件打补丁属于客户」套到了 S3；11/20 加练已能说出数据和访问权限归客户。S3 服务软件补丁由 AWS 负责，客户管加密和访问权限。</div><img src="img/scenarios/26-s3-shared-responsibility.jpg" alt="S3 服务软件补丁由 AWS 负责，不要把 EC2 系统补丁责任套到 S3"/></div>
+<div class="scenario"><div class="cap">DynamoDB、RDS 和 Redshift · 11/17、11/18 把事务和关系型题选成 DynamoDB；11/19、11/20 加练毫秒级键值字母都对了，但 11/20 只说「记得是这个」，仍对不上对照。关系型用 RDS；毫秒级键值用 DynamoDB；数据仓库用 Redshift；ElastiCache 是缓存不是主库。</div><img src="img/scenarios/29-dynamodb-rds-redshift.jpg" alt="毫秒级键值选 DynamoDB，RDS 是关系型，Redshift 是数据仓库"/></div>
+<div class="scenario"><div class="cap">Snowball 离线搬运 · 11/15 选成 ElastiCache；11/19 字母对了，却说成 snapshot，还以为要走专线；11/20 加练已能说出寄硬盘到 AWS 再上云。带宽不够、要离线设备，用 Snowball。它不是快照，也不是 Direct Connect。</div><img src="img/scenarios/30-snowball-dx-transfer.jpg" alt="带宽不够要离线设备用 Snowball，不是专线，也不是快照"/></div>
+<div class="scenario"><div class="cap">支持计划 · 以前曾把 Developer 选成 Basic，11/18 已能分清工作时间工单；11/19 把 15 分钟业务关键响应选成了 Business。15 分钟是 Enterprise；Business 是 7×24，生产宕机约 1 小时。</div><img src="img/scenarios/31-support-plans.jpg" alt="15 分钟业务关键响应是 Enterprise，不是 Business"/></div>
+<div class="scenario"><div class="cap">MFA 和安全组 · 11/17、11/18 多次把 S3 对象权限说成靠安全组；11/19 登录还要一次性验证码，选成了安全组，并且解释不了。密码 + 一次性验证码是 MFA；安全组管端口和流量。</div><img src="img/scenarios/32-mfa-vs-sg.jpg" alt="一次性验证码是 MFA，不是安全组"/></div>
+
+<div class="scenario"><div class="cap">阻止公共访问 · 出现 4 次（11/14、11/16 理由不稳、11/17 解释不了、11/18 选错）。会盖过允许公开读的策略和 ACL，外网仍读不到。它不关 CloudTrail，安全组也不管 S3 对象权限。</div><img src="img/scenarios/03-block-public-access.jpg" alt="打开阻止公共访问后，即使策略写了公开读，外网通常仍读不到"/></div>
+<div class="scenario"><div class="cap">RDS 多可用区终端节点 · 出现 3 次（11/14、11/15、11/18；11/16 对过后又回潮）。故障切换后，原来的终端节点名称不变，DNS 会指向新的主库。已有连接可能断开，需要重连，但不用改地址。</div><img src="img/scenarios/09-rds-multiaz.jpg" alt="RDS 多可用区切换后终端节点名称不变，DNS 解析到新主库"/></div>
+<div class="scenario"><div class="cap">谁能读 / 删 S3 · 出现 3 次（11/16 先说错后改、11/17 字母对但仍说靠安全组、11/18 字母对但说成临时访问）。靠 IAM 策略或存储桶策略。安全组只管门口的端口。</div><img src="img/scenarios/04-iam-vs-sg.jpg" alt="规定谁能读 S3 对象用 IAM 或存储桶策略，不是安全组"/></div>
+<div class="scenario"><div class="cap">RDS 和 DynamoDB · 11/17 连续两道，11/18 又错；11/19 毫秒级键值字母对了，但还要对得上 Redshift 是数据仓库。进货要同时改两张表、还要多表关联，走 RDS；按主键毫秒读写，走 DynamoDB。</div><img src="img/scenarios/01-rds-dynamodb.jpg" alt="RDS 负责事务和多表关联，DynamoDB 按主键毫秒读写"/></div>
+<div class="scenario"><div class="cap">EBS、EFS、FSx 和实例存储 · 11/15 把共享文件选成 EBS，11/17 把单机盘选成 S3，11/18 连续多道互认错；11/19 字母对了但解释乱；11/20 加练 EFS 多机共享已讲清，EBS 当系统盘仍只会复述「低延迟磁盘」。EBS 是单机块盘，可做系统盘；EFS 是多机共享文件；实例存储是临时盘，不是对象存储。S3 不能当普通磁盘挂上去。</div><img src="img/scenarios/02-ebs-s3.jpg" alt="单台数据库机的低延迟磁盘用 EBS，不能把 S3 当磁盘挂载"/><img src="img/scenarios/07-ebs-efs-fsx.jpg" alt="三种盘三种用法：EBS、EFS、FSx for Windows File Server" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">NAT 和 IGW · 11/15 选成只加 IGW，11/16 对过，11/18 又忘了。私有子网要出网、又不能让外网主动进来，用 NAT 网关（只出不进）。IGW 是有公网 IP 的子网双向进出公网的门。</div><img src="img/scenarios/10-nat-igw.jpg" alt="私有子网只出不进用 NAT 网关，公有子网双向进出用 Internet Gateway"/></div>
+<div class="scenario"><div class="cap">合并账单 · 11/14 当成再签承诺，11/16 先说错后改，11/17 字母对但说不知道；11/18 已对；11/19 统一账单说对了，但没说清 SCP。几个账户用量加在一起，管理账户统一付一张账单。限制账户能用哪些服务，靠的是 SCP，不是 IAM。</div><img src="img/scenarios/13-consolidated-billing.jpg" alt="Organizations 合并账单是用量加在一起统一付一张账单，不是合成账户或再签承诺"/></div>
+<div class="scenario"><div class="cap">Route 53 · 11/14、11/15 都把它和存对象或连公网搞混，后来对过，11/18、11/19 已对，仍要防回潮。域名解析和按健康检查做故障转移，用 Route 53。</div><img src="img/scenarios/12-route53.jpg" alt="Route 53 负责域名解析，不是对象存储，也不是租服务器"/></div>
+<div class="scenario"><div class="cap">SQS 和 SNS · 11/15 排队选错，11/16 把 SQS 当成缓存，11/17 一次通知多人没分清 SNS 和 SQS；11/19 已对。先存再按自己节奏取用 SQS；一次发布扇出给多人用 SNS。</div><img src="img/scenarios/14-sqs-sns.jpg" alt="先存再取用 SQS，一次发布扇出给多人用 SNS"/></div>
+<div class="scenario"><div class="cap">SNS 和 CloudWatch · 11/18 把一次通知多人当成了监控。CloudWatch 负责监控和告警；扇出通知仍走 SNS。</div><img src="img/scenarios/05-sns-cloudwatch.jpg" alt="CloudWatch 负责监控，SNS 把消息扇出给多人"/></div>
+<div class="scenario"><div class="cap">WAF 和 Shield · 11/16 先说不出后复述，11/18 机制说对却选成 Shield；11/19 已对。过滤 SQL 注入和跨站脚本用 WAF；默认的网络层/传输层 DDoS 保护是 Shield Standard。</div><img src="img/scenarios/11-waf-shield.jpg" alt="WAF 过滤 SQL 注入和 XSS，Shield 抵御大规模 DDoS"/></div>
+
+<h2>这几天还出现过的错点</h2>
+<p>下面这些不是同一机制连错多天，但也错过或当时说不清。有的后来已经选对，仍建议看一眼防回潮。</p>
+<div class="scenario"><div class="cap">CloudFront 和 VPC · 11/14 选成 VPC，后来对过，11/18、11/19 已对。全球就近分发用 CloudFront；VPC 是店里的私有网络。</div><img src="img/scenarios/15-cloudfront-vpc.jpg" alt="全球就近分发用 CloudFront，不是 VPC"/></div>
+<div class="scenario"><div class="cap">谁给 EC2 打系统补丁 · 11/14 错过，11/18 已对；11/19 不要把这套责任套到 S3。EC2 的操作系统由客户打补丁；S3 服务软件补丁由 AWS 负责。</div><img src="img/scenarios/16-ec2-patches.jpg" alt="EC2 操作系统补丁由客户打，RDS 和 Lambda 底层由 AWS 负责"/></div>
+<div class="scenario"><div class="cap">Lambda 和 EC2 按需 · 11/14 选成按需，11/18、11/19 已对。不想管服务器、按调用计费，用 Lambda；EC2 按需实例是店开着就在计费。</div><img src="img/scenarios/17-lambda-ec2.jpg" alt="按调用跑短代码用 Lambda，不是一直开着的 EC2 按需实例"/></div>
+<div class="scenario"><div class="cap">Artifact 和 Inspector · 11/15。要 AWS 的 SOC、PCI 合规报告，去 Artifact；扫描 EC2 软件漏洞和意外网络暴露，用 Inspector。</div><img src="img/scenarios/18-artifact-inspector.jpg" alt="合规报告去 Artifact，扫描实例漏洞用 Inspector"/></div>
+<div class="scenario"><div class="cap">CloudWatch 和 CloudTrail · 11/15 把看 CPU 告警选成了 CloudTrail；11/19 方向反了，把查 API 选成了 CloudWatch。看指标和告警用 CloudWatch；查谁调用了哪些 API，用 CloudTrail。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail"/></div>
+<div class="scenario"><div class="cap">Snow 系列和 ElastiCache · 11/15 选成 ElastiCache；11/19 字母对了却说成快照和专线。带宽不够搬几十 TB，用 Snow 系列，不是 ElastiCache，也不是 Direct Connect。</div><img src="img/scenarios/20-snow-elasticache.jpg" alt="带宽不够搬几十 TB 用 Snow 系列，不是 ElastiCache"/></div>
+<div class="scenario"><div class="cap">CloudFormation · 11/15 选成 Rekognition；11/19 已对。要用模板重复创建同样的 VPC、安全组和 EC2，用 CloudFormation。</div><img src="img/scenarios/21-cloudformation.jpg" alt="用模板重复搭建同一套环境，用 CloudFormation"/></div>
+<div class="scenario"><div class="cap">Site-to-Site VPN 和 Direct Connect · 11/17 机制说到了但字母选错，11/18 已对。这周就要先连上，用 Site-to-Site VPN（加密走公共互联网）；更稳定的专线以后再上 Direct Connect。</div><img src="img/scenarios/22-vpn-directconnect.jpg" alt="尽快先开通用 Site-to-Site VPN，更稳定专线用 Direct Connect"/></div>
+<div class="scenario"><div class="cap">KMS · 11/17 字母对但解释不了，11/18、11/19 已对。要自己控制密钥权限，并能审计谁用过，用 KMS。WAF 不是检测设备。</div><img src="img/scenarios/23-kms.jpg" alt="自己控制密钥权限并审计谁用过，用 AWS KMS"/></div>
+<div class="scenario"><div class="cap">多可用区是可靠性 · 11/16 当成性能效率，11/18 已对。把实例放到同一区域的多个可用区，主要是为了更可靠，不是为了性能效率。</div><img src="img/scenarios/24-reliability-multiaz.jpg" alt="多可用区主要是可靠性，不是性能效率"/></div>
+<div class="scenario"><div class="cap">Spot 和按需 · 11/16 选成按需，11/18 已对。可中断、可重跑、要压费用，选 Spot，不是按需实例。</div><img src="img/scenarios/25-spot-ondemand.jpg" alt="可中断可重跑要压费用选 Spot，不是按需实例"/></div>
+<div class="scenario"><div class="cap">Aurora · 11/18。现有 MySQL 应用要少改代码，迁到兼容 MySQL 和 PostgreSQL 的托管关系库，就是 Aurora。它是 RDS 提供的一种，引擎补丁主要由 AWS 负责。</div><img src="img/scenarios/06-aurora.jpg" alt="现有 MySQL 应用少改代码迁到 Amazon Aurora"/></div>
+<div class="scenario"><div class="cap">实例存储 · 11/18 当成会像 EBS 一样保留；11/19 又说成对象存储。实例存储是宿主机上的临时磁盘，停止或终止后数据通常丢失，不是对象存储。</div><img src="img/scenarios/08-instance-store.jpg" alt="实例存储在关机或终止后数据会丢失，持久数据应放在 EBS"/></div>
+
+<h2>11/11–19 分域与今日记录</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>场次</th><th>成绩</th><th>硬错</th><th>理由不稳</th></tr></thead>
+<tbody>
+<tr><td>11/18 滚动 30 题</td><td>16/30</td><td>多表关联+事务选成 DynamoDB；EBS/EFS/FSx 互认错；阻止公共访问选成关 CloudTrail；SNS 选成 CloudWatch；Instance Store 当成会保留；Multi-AZ 端点回潮；WAF 选成 Shield（回潮）；S3 权限、Aurora、NAT 字母对但机制没讲清</td><td>—</td></tr>
+<tr><td>11/17 滚动 30 题</td><td>21/30</td><td>VPN 选成 IGW（机制对、字母错）；RDS/DynamoDB 对不上；EBS 选成 S3；SNS 选成 CloudWatch；合并账单、阻止公共访问、S3 权限、KMS 说不出机制</td><td>—</td></tr>
+<tr><td>11/16 滚动 30 题</td><td>27/30</td><td>SQS 当成 Macie；跨 AZ 当成性能效率（回潮）；Spot 当成按需（回潮）</td><td>Block Public Access、安全组/NACL、VPN、WAF、Config、S3 读权限、合并账单</td></tr>
+<tr><td>11/15 滚动 30 题</td><td>21/30</td><td>RDS 端点、Route 53、NAT、EFS、SQS、Artifact、CloudWatch、Snow、CloudFormation</td><td>S3 公共访问、合并计费、Lambda、安全组、IAM 角色、Secrets Manager、SCP 等只写「记忆」</td></tr>
+<tr><td>Domain 1 概念</td><td>7/8</td><td>跨 AZ 当成运维卓越</td><td>—</td></tr>
+<tr><td>可靠性加练</td><td>3/5</td><td>同一处：Reliability ≠ Operational Excellence</td><td>—</td></tr>
+<tr><td>Domain 2 安全</td><td>7/8</td><td>S3 公共访问（默认应挡住）</td><td>—</td></tr>
+<tr><td>三道错题复盘</td><td>2/3</td><td>RDS Multi-AZ 端点以为要改</td><td>跨 AZ、S3 公共访问已选对</td></tr>
+<tr><td>Domain 3 技术</td><td>7/8</td><td>CloudFront 选成 VPC</td><td>EC2 补丁说反；Route 53 当成租服务器</td></tr>
+<tr><td>Domain 4 计费</td><td>6/8</td><td>Spot 选成按需；Developer 选成 Basic</td><td>合并计费当成再去多签承诺</td></tr>
+<tr><td>11/14 混合 20 题</td><td>13/20</td><td>RDS 端点、CloudFront、EC2 补丁、S3 公共访问、Route 53、合并计费、Lambda</td><td>Developer、根用户、安全组、账单只读、ElastiCache</td></tr>
+<tr><td>11/19 滚动 30 题</td><td>20/30</td><td>CloudTrail 选成 CloudWatch；S3 补丁套成客户责任；15 分钟支持选成 Business；MFA 选成安全组</td><td>IAM 策略说成临时访问；Organizations 没说清 SCP；存储解释错；DynamoDB 对不上 Redshift；Snowball 说成快照和专线</td></tr>
+</tbody>
+</table></div>
+<p>四域短测合计 27/32。11/14 混合卷 13/20。11/15 滚动 21/30。11/16 滚动 27/30。11/17 滚动 21/30。11/18 滚动 16/30。11/19 滚动 20/30。11/20 模拟 56/65，加练当晚 4/8。11/21 模拟计分 56/64，加练补完 6/8。11/22 模拟 52/65（65 题全部计分），加练 7/8。</p>
+
+
+<h2>11/9 晚间抽测仍错（优先抽查）</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>考点</th><th>正解</th><th>你易选成</th><th>一句话</th></tr></thead>
+<tbody>
+<tr><td>私有出网</td><td>NAT Gateway</td><td>IGW</td><td>私有只出不进</td></tr>
+<tr><td>多机共享文件</td><td>EFS</td><td>EBS</td><td>共享盘不是单机盘</td></tr>
+<tr><td>持久块盘</td><td>EBS</td><td>S3</td><td>挂机用块盘，不是对象柜</td></tr>
+<tr><td>S3 对象</td><td>带 key 的文件</td><td>单机块盘</td><td>对象≠盘</td></tr>
+<tr><td>可疑活动</td><td>GuardDuty</td><td>CloudFront</td><td>保安≠CDN</td></tr>
+<tr><td>关闲置资源</td><td>Cost Optimization</td><td>Reliability</td><td>省钱≠抗震</td></tr>
+<tr><td>静态站加速</td><td>CloudFront</td><td>EBS</td><td>CDN≠块盘</td></tr>
+<tr><td>Config</td><td>配置与合规变化</td><td>分流/ELB</td><td>台账≠分流</td></tr>
+</tbody>
+</table></div>
+
+<h2>11/9 白天摸底错题（约 22 道）</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>题</th><th>考点</th><th>正解</th><th>别和什么混</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>共担：EC2 OS 补丁</td><td>客户</td><td>别当成 AWS 管；后来又说反过，11/14 再错</td></tr>
+<tr><td>2</td><td>托管对象存储</td><td>S3</td><td>不是 EBS/EFS</td></tr>
+<tr><td>5</td><td>控制台登录</td><td>用户名+密码</td><td>Access Key 给程序</td></tr>
+<tr><td>6</td><td>静态站全球加速</td><td>CloudFront</td><td>不是 Direct Connect / Peering</td></tr>
+<tr><td>11</td><td>长期冷存最便宜</td><td>Glacier Deep Archive</td><td>不是 ElastiCache</td></tr>
+<tr><td>13</td><td>可收回闲置容量</td><td>Spot</td><td>不是 Reserved；11/12、11/16 又选成按需（回潮）</td></tr>
+<tr><td>15</td><td>限制谁能读 S3 桶</td><td>IAM Policy</td><td>不是 Security Group</td></tr>
+<tr><td>16</td><td>CPU 告警</td><td>CloudWatch</td><td>不是 GuardDuty</td></tr>
+<tr><td>17</td><td>按调用跑代码</td><td>Lambda</td><td>不是 EC2；11/14 又选成按需</td></tr>
+<tr><td>19</td><td>RDS 自动备份最长</td><td>约 35 天</td><td>不是只能手动快照</td></tr>
+<tr><td>20</td><td>故障可恢复支柱</td><td>Reliability</td><td>不是 Sustainability</td></tr>
+<tr><td>23</td><td>公有子网出公网</td><td>Internet Gateway</td><td>NAT 给私有出网</td></tr>
+<tr><td>26</td><td>加密 S3 对象</td><td>SSE-S3 / SSE-KMS</td><td>不是安全组</td></tr>
+<tr><td>31</td><td>SQS 是什么</td><td>消息队列</td><td>不是 DNS</td></tr>
+<tr><td>32</td><td>域名解析</td><td>Route 53</td><td>不是 S3；后来又说成租服务器，11/14 再错</td></tr>
+<tr><td>36</td><td>可疑活动检测</td><td>GuardDuty</td><td>不是 CloudFront</td></tr>
+<tr><td>39</td><td>多机共享文件</td><td>EFS</td><td>不是 Glacier / EBS</td></tr>
+<tr><td>44</td><td>Config 做什么</td><td>配置与合规变化</td><td>分流是 ELB</td></tr>
+<tr><td>46</td><td>异步消息处理</td><td>SNS / SQS</td><td>不是 Glacier</td></tr>
+<tr><td>47</td><td>Instance Store 停机</td><td>数据丢失</td><td>持久用 EBS</td></tr>
+<tr><td>48</td><td>静态站全球加速</td><td>CloudFront</td><td>不是 VPC Peering</td></tr>
+<tr><td>55</td><td>S3 对象像什么</td><td>带 key 的文件</td><td>不是单机块盘</td></tr>
+</tbody>
+</table></div>
+
+<h2>五块口诀</h2>
+<div class="row"><div class="t">存储</div><div class="d">对象柜 S3 · 单机盘 EBS · 共享盘 EFS · 冷仓 Glacier · 临时盘 Instance Store</div></div>
+<div class="row"><div class="t">网络</div><div class="d">公有大门 IGW · 私有单向 NAT · 边缘小卖部 CloudFront · 门牌 Route 53</div></div>
+<div class="row"><div class="t">安全</div><div class="d">钥匙 IAM · 门洞 安全组 · 加密 SSE</div></div>
+<div class="row"><div class="t">运维</div><div class="d">仪表盘 CloudWatch · 录像 CloudTrail · 台账 Config · 保安 GuardDuty</div></div>
+<div class="row"><div class="t">计算价钱</div><div class="d">跑腿 Lambda · 养车 EC2 · 拼车 Spot · 承诺折扣 RI/SP · 工作时间邮件工单从 Developer 起 · 关闲置=Cost · 故障恢复=Reliability</div></div>
+<p>下次优先：根用户先开 MFA、日常用 IAM、不要嵌入根密钥；CloudFront 只做内容缓存，不是 Multi-AZ、EBS、API 审计或队列；GuardDuty / Inspector / Macie 要认名；安全组只允许、网络 ACL 才能拒绝；私有出站用 NAT Gateway；长期冷档用 Glacier Deep Archive；五类检查是 Trusted Advisor；上传代码代管环境是 Elastic Beanstalk；全球 TCP/UDP 和静态任播 IP 用 Global Accelerator。11/22 第 58–65 题全对，隔几天再抽查，防回潮。</p>
+
+
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

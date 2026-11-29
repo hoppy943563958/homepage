@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "appid": 3405690,
+    "language": "schinese",
+    "count": 43,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "Achievement_GOSCC_1",
+      "name": "大展宏图",
+      "description": "被您添加到关注列表的职位录用",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_2",
+      "name": "三冠荣耀",
+      "description": "加冕三冠王",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_3",
+      "name": "接受挑战",
+      "description": "成功完成您的首项挑战",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_4",
+      "name": "处事不惊",
+      "description": "迈向未知",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_5",
+      "name": "球场传奇",
+      "description": "在单场比赛中派出 3 名超级巨星或英雄上场",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_6",
+      "name": "欧洲荣耀",
+      "description": "在球员或经理职业生涯模式中赢下 UEFA Champions League 或 UEFA Women's Champions League",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_7",
+      "name": "战术同步",
+      "description": "派出所有球员均拥有球员角色++的首发 11 人阵容",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_8",
+      "name": "冠军",
+      "description": "在俱乐部模式中以季后赛积分榜冠军完赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_9",
+      "name": "更上一层楼",
+      "description": "在俱乐部模式中赢得一次联赛升级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_10",
+      "name": "金字塔尖",
+      "description": "在俱乐部模式的联赛赛季中达到精英级别",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_11",
+      "name": "旗开得胜",
+      "description": "在俱乐部模式中首次赢下一场联赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_12",
+      "name": "兼收并蓄",
+      "description": "解锁 3 种原型",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_13",
+      "name": "特别技巧",
+      "description": "为原型解锁并配备一项专长",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_14",
+      "name": "买到手软",
+      "description": "从商店中购买任意可解锁的原型物品",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_15",
+      "name": "黄金标准",
+      "description": "原型达到黄金等级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_16",
+      "name": "Rush 时刻",
+      "description": "在俱乐部模式中提升 Rush 排名",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_17",
+      "name": "足球挚友",
+      "description": "与一或多名好友一同参加俱乐部 Rush 实时赛事",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_18",
+      "name": "KO 之王",
+      "description": "赢下一场俱乐部 Rush 实时赛事",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_19",
+      "name": "死球专家",
+      "description": "以任意球进球得分",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_20",
+      "name": "直觉和执行",
+      "description": "在点球大战中全部罚进并赢得胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_21",
+      "name": "大力射门",
+      "description": "使用大力射门机制进球得分",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_22",
+      "name": "放马过来",
+      "description": "在任意离线模式中，开启竞争者模式，参加并赢得一场传奇级难度的比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_23",
+      "name": "精准传球",
+      "description": "完成 25 次精准传球",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_24",
+      "name": "正中目标",
+      "description": "用精准射门进球得分",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_25",
+      "name": "比赛风格+",
+      "description": "在激活比赛风格+时进球得分",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_26",
+      "name": "战术专家",
+      "description": "创建、自定义并命名您自己的战术",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_27",
+      "name": "零封",
+      "description": "在职业生涯模式或俱乐部模式中担任门将时零封对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_28",
+      "name": "真实体验",
+      "description": "在开赛、锦标赛或职业生涯模式中选择“真实”游戏玩法参加一场比赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_29",
+      "name": "阵容创建大师",
+      "description": "在 Football Ultimate Team 中完成 10 项阵容创建挑战",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_30",
+      "name": "悬赏终结者",
+      "description": "在 UT Division Rivals 中成功完成一项悬赏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_31",
+      "name": "默契无间",
+      "description": "在 Football Ultimate Team 中创建一个默契点数为 33 的阵容。不包括假想球员和 SBC",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_32",
+      "name": "战术设计师",
+      "description": "在 Football Ultimate Team 中创建您自己的自定义战术",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_33",
+      "name": "防守发动机",
+      "description": "在 UT Squad Battles 中保持 10 场零封",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_34",
+      "name": "最终进化阶段",
+      "description": "在 UT 中完成一个进化并领取升级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_35",
+      "name": "冠军首秀",
+      "description": "在 Football Ultimate Team 中参加冠军赛事",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_36",
+      "name": "神秘里程碑",
+      "description": "在 Football Ultimate Team 中用一名球员代表俱乐部出战 200 场比赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_37",
+      "name": "造型大师",
+      "description": "在 Football Ultimate Team 中成功完成外观进化",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_38",
+      "name": "赛事探索者",
+      "description": "参加一场 Football Ultimate Team 赛事",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_39",
+      "name": "欧洲传奇",
+      "description": "赢得 UEFA Champions League 决赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_40",
+      "name": "五局三胜",
+      "description": "在开赛中和好友进行 5 场对抗赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_41",
+      "name": "足球就是一切",
+      "description": "进行一场女子国际足球比赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_42",
+      "name": "一整个赛季，太棒了！",
+      "description": "完成并解锁赛季通行证中的全部等级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_GOSCC_43",
+      "name": "通关高级路线！",
+      "description": "完全完成并解锁高级通行证中的所有等级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

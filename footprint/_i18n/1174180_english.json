@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "appid": 1174180,
+    "language": "english",
+    "count": 51,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "Achievement1",
+      "name": "Back in the Mud",
+      "description": "Complete Chapter 1.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement2",
+      "name": "Just a Scratch",
+      "description": "Complete 'Enter, Pursued by a Memory'.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement3",
+      "name": "To Greener Pastures",
+      "description": "Complete Chapter 2.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement4",
+      "name": "Settling Feuds",
+      "description": "Complete Chapter 3.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement5",
+      "name": "Washed Ashore",
+      "description": "Complete Chapter 4.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement6",
+      "name": "No Traitors",
+      "description": "Complete Chapter 5.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement7",
+      "name": "Third Time Lucky",
+      "description": "Complete 'Goodbye, Dear Friend'.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement8",
+      "name": "Redemption",
+      "description": "Complete 'Red Dead Redemption'.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement9",
+      "name": "Cowboy Builder",
+      "description": "Complete 'A New Jerusalem'.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement10",
+      "name": "Endless Summer",
+      "description": "Complete the Epilogue.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement11",
+      "name": "Lending a Hand",
+      "description": "Complete all optional Honor story missions.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement12",
+      "name": "Best in the West",
+      "description": "Attain 100% completion.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement13",
+      "name": "Gold Rush",
+      "description": "Earn 70 Gold Medals in Story missions.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement14",
+      "name": "Friends With Benefits",
+      "description": "Complete a Companion Activity in each camp.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement15",
+      "name": "Hobby Horse",
+      "description": "Play all mini games.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement16",
+      "name": "Breaking and Entering",
+      "description": "Recover the stash from 4 homesteads.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement17",
+      "name": "Artificial Intelligence",
+      "description": "Discover the fate of Marko Dragic.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement18",
+      "name": "Take From the Rich",
+      "description": "Rob or loot $250.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement19",
+      "name": "Give to the Poor",
+      "description": "Donate $250 to the gang tithing box.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement20",
+      "name": "Pony Up",
+      "description": "Spend $5000 across all shops.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement21",
+      "name": "Extreme Personality",
+      "description": "Reach maximum or minimum Honor level.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement22",
+      "name": "Western Stranger",
+      "description": "Complete 10 Stranger mission strands.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement23",
+      "name": "Bountiful",
+      "description": "Survive 3 days holding a bounty of $250 in all states.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement24",
+      "name": "Collector's Item",
+      "description": "Complete one of the Collectable strands.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement25",
+      "name": "Paying Respects",
+      "description": "Find the graves of each of your fallen companions.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement26",
+      "name": "Errand Boy",
+      "description": "Deliver 5 camp companion item requests.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement27",
+      "name": "It's Art",
+      "description": "Find a permanent home for the squirrel statue.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement28",
+      "name": "Self Sufficient",
+      "description": "Craft 30 unique items in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement29",
+      "name": "Skin Deep",
+      "description": "Skin every species of animal in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement30",
+      "name": "Zoologist",
+      "description": "Study every animal across all states in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement31",
+      "name": "It was THIS Big!",
+      "description": "Catch a fish weighing at least 16 lbs (7.3 kg).",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement32",
+      "name": "Locked and Loaded",
+      "description": "Upgrade each available component for a single sidearm or longarm weapon.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement33",
+      "name": "Grin and Bear it",
+      "description": "Survive 18 bear attacks and kill the bear each time in Story Mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement34",
+      "name": "Trusty Steed",
+      "description": "Reach max bonding level with a horse.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement35",
+      "name": "Breakout",
+      "description": "Red Dead Online: Complete the Intro.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement36",
+      "name": "Series Major",
+      "description": "Red Dead Online: Take part in a Series.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement37",
+      "name": "Gun For Hire",
+      "description": "Red Dead Online: Accept 10 Free Roam missions from characters around the world.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement38",
+      "name": "Eventful",
+      "description": "Red Dead Online: Play 5 Free Roam Events.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement39",
+      "name": "Buckle Up",
+      "description": "Red Dead Online: Achieve 5 gold belt buckles from awards.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement40",
+      "name": "The Real Deal",
+      "description": "Red Dead Online: Achieve MVP 3 times (in a round with at least 4 players).",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement41",
+      "name": "Horses for Courses",
+      "description": "Red Dead Online: Concurrently own 5 horses.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement42",
+      "name": "Getting Started",
+      "description": "Red Dead Online: Reach Rank 10.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement43",
+      "name": "Notorious",
+      "description": "Red Dead Online: Reach Rank 50.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement44",
+      "name": "All's Fair",
+      "description": "Red Dead Online: Successfully counter a rival Posse's Free Roam mission.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement45",
+      "name": "Home Comforts",
+      "description": "Red Dead Online: Purchase 5 camp improvements.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement46",
+      "name": "Non-Regulation",
+      "description": "Red Dead Online: Craft 25 pieces of ammunition.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement47",
+      "name": "Posse Up",
+      "description": "Red Dead Online: Form a Persistent Posse.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement48",
+      "name": "Master Craftsman",
+      "description": "Red Dead Online: Craft 20 items (excluding ammo).",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement49",
+      "name": "Butchered",
+      "description": "Red Dead Online: Sell 20 items to the Butcher.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement50",
+      "name": "Picked to Perfection",
+      "description": "Red Dead Online: Pick 25 Herbs.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement51",
+      "name": "Strength in Numbers",
+      "description": "Red Dead Online: Complete a Free Roam mission as part of a Posse with at least 2 members.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

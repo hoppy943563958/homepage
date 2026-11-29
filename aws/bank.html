@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CLF-C02 总错题库</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body id="top">
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html" class="active">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CLF-C02 总错题库</h1>
+  <p>截至 2026 年 11 月 24 日，按概念归并你做过的错题和未讲清的机制。每条有对照解释和 AWS 官方文档链接，可用分类或关键词检索。考前重点题型已标出。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">概念条数</div><div class="v">40</div></div>
+  <div class="metric"><div class="k">分类</div><div class="v">6 类</div></div>
+  <div class="metric"><div class="k">收录截至</div><div class="v">11/24</div></div>
+  <div class="metric"><div class="k">性质</div><div class="v">个人概念库</div></div>
+</div>
+
+<div class="callout">
+  <div class="lead">怎么用</div>
+  这是你的个人概念库，不是官方题库，也不能把练习分数换算成官方 700 分。用分类或关键词检索标题和机制。链接均为 AWS 官方文档。收录截至 2026 年 11 月 24 日。11/24 模拟 63/65 是诊断练习分，不能换算成官方 700 分。日期循环和情境图仍在「<a href="mistakes.html">错题归档</a>」，当日复盘在「<a href="today-1124.html">11/24 今日复习</a>」。
+</div>
+
+<h2>考前重点题型（11/24）</h2>
+<p>不是新课，只标出考前仍要盯的题型。11/24 模拟 63/65 是诊断练习分，不能换算成官方 700 分。错的两条放最前；今天已经选对的，标成「今日已过」，但还是重点。</p>
+<div class="row">
+  <div class="badges"><span class="tag danger">今日仍错</span> <span class="tag focus">重点题型</span></div>
+  <div class="t"><a href="#focus-storage" style="color:var(--accent)">存储三元组：块、文件、对象</a></div>
+  <div class="d">先问块还是文件还是对象，再问一台还是多台，以及快照是否与卷分开。今天 Q7 又把 EBS 选成 EFS。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag danger">今日仍错</span> <span class="tag focus">重点题型</span></div>
+  <div class="t"><a href="#focus-six" style="color:var(--accent)">多选对官方清单：先划掉假干扰项</a></div>
+  <div class="d">先划掉「必须预付三年」「AWS 代写代码」，再对官方六项优势。今天 Q35 抓住了对的项，却配上了假项，漏掉了刚做过的 CapEx→OpEx。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t"><a href="#focus-sg" style="color:var(--accent)">安全组 ↔ 网络 ACL</a></div>
+  <div class="d">有状态、网卡、只允许，对上无状态、子网、允许和拒绝。回程和临时端口要另写的是网络 ACL。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t"><a href="#focus-az" style="color:var(--accent)">可用区 ↔ 边缘位置</a></div>
+  <div class="d">区域内隔离位置是可用区；边缘位置做就近缓存，不能代替多 AZ。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t"><a href="#focus-rds" style="color:var(--accent)">托管 RDS ↔ 自管 EC2 ↔ DynamoDB</a></div>
+  <div class="d">兼容 MySQL / PostgreSQL 的托管关系库用 RDS 或 Aurora；毫秒级键值用 DynamoDB。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t"><a href="#focus-archive" style="color:var(--accent)">S3 生命周期 / Deep Archive ↔ RDS 备份 35 天上限</a></div>
+  <div class="d">对象降成本和长期冷档是 S3；RDS 自动备份最长 35 天，更长要另留手动快照。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t"><a href="#focus-instance" style="color:var(--accent)">Instance Store：重启保留，停止丢失</a></div>
+  <div class="d">重启后数据还在；停止、休眠或终止后不会保留。要持久保留用 EBS。</div>
+</div>
+
+<h2>检索</h2>
+<div class="bank-tools">
+  <label for="bank-q" class="kicker">关键词</label>
+  <input id="bank-q" class="bank-search" type="search" placeholder="例如：安全组、生命周期、可用区" autocomplete="off"/>
+  <div id="bank-filters" class="bank-filters" role="tablist" aria-label="分类">
+    <button type="button" class="active" data-cat="全部">全部 40</button>
+    <button type="button" data-cat="存储与数据库">存储与数据库 10</button>
+    <button type="button" data-cat="网络与位置">网络与位置 8</button>
+    <button type="button" data-cat="安全与身份">安全与身份 7</button>
+    <button type="button" data-cat="检测与审计">检测与审计 5</button>
+    <button type="button" data-cat="计算与消息">计算与消息 6</button>
+    <button type="button" data-cat="计费与支柱">计费与支柱 4</button>
+    <button type="button" data-cat="口诀">口诀</button>
+  </div>
+  <p id="bank-count" class="bank-count">当前显示 40 条，共 40 条。</p>
+</div>
+
+<section class="bank-cat" data-cat-section="存储与数据库">
+<h2>存储与数据库（10）</h2>
+<article class="card bank-item" id="focus-storage" data-cat="存储与数据库" data-search="EBS、EFS、S3 与 RDS 重点题型 块 文件 对象 快照 单块磁盘挂到一台 EC2，用 Amazon EBS（块存储）。EBS 快照与卷的生命周期分开，可独立保留。多台实例用 NFS 共享文件，用 Amazon EFS。EFS 不会生成 EBS 快照。对象存储、按 URL 访问、生命周期转存储类，用 Amazon S3。要 AWS 负责底层补丁和多可用区故障转移的关系库，用 Amazon RDS，不要在 EC2 上自管 MySQL。FSx 是面向 Windows 或高性能计算等场景的托管文件系统，不是默认的多机 Linux NFS 答案。 把 EBS 选成 EFS，把 S3 生命周期选成 RDS，把托管 RDS 选成自管 EC2，或把 EBS 当成 S3。 11/24 模拟 Q7 你选 B（EFS），应为 C（EBS）；11/23 模拟 Q15、Q37、Q47；11/21 模拟 Q11、Q12；11/18 把 EBS、EFS、FSx 认混；11/17 把 EBS 选成 S3；11/15、11/9 也错过 EFS 与 EBS。 11/24 回潮 重点题型 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>EBS、EFS、S3 与 RDS</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag danger">11/24 回潮</span> <span class="tag focus">重点题型</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>先问是块、文件还是对象，再问一台还是多台，以及快照是否与卷分开。单块磁盘挂到一台 EC2，用 Amazon EBS（块存储）；EBS 快照与卷的生命周期分开，可独立保留。多台实例用 NFS 共享文件，用 Amazon EFS；EFS 不是「只挂一台的本地盘」，也不会生成 EBS 快照。对象存储、按 URL 访问、生命周期转存储类，用 Amazon S3。要 AWS 负责底层补丁和多可用区故障转移的关系库，用 Amazon RDS，不要在 EC2 上自管 MySQL。FSx 是面向 Windows 或高性能计算等场景的托管文件系统，不是默认的多机 Linux NFS 答案。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 EBS 选成 EFS，把 S3 生命周期选成 RDS，把托管 RDS 选成自管 EC2，或把 EBS 当成 S3。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q7：你选 B（EFS），应为 C（EBS）；11/23 模拟 Q15、Q37、Q47；11/21 模拟 Q11、Q12；11/18 把 EBS、EFS、FSx 认混；11/17 把 EBS 选成 S3；11/15、11/9 也错过 EFS 与 EBS。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/07-ebs-efs-fsx.jpg" alt="三种盘三种用法：EBS、EFS、FSx for Windows File Server" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">EBS 是单机块盘，EFS 是多机共享文件，FSx 面向 Windows 或高性能计算，不是默认的 Linux NFS。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/45-ebs-vs-efs.jpg" alt="单块磁盘挂到一台 EC2 选 EBS，不是 EFS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">一块盘挂一台机器用 EBS；多机 NFS 共享文件用 EFS。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/02-ebs-s3.jpg" alt="单台机器的低延迟磁盘用 EBS，不能把 S3 当磁盘挂载" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">EBS 是块存储，可当系统盘；S3 是对象存储，不能当普通磁盘挂上去。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/44-rds-vs-ec2-mysql.jpg" alt="要 AWS 负责底层补丁和多 AZ 故障转移，选 RDS，不是 EC2 自管库" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">要 AWS 负责底层补丁和多可用区故障转移，选 RDS，不要在 EC2 上自管 MySQL。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html" target="_blank" rel="noopener">Amazon EBS</a>
+    <a href="https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html" target="_blank" rel="noopener">Amazon EFS</a>
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html" target="_blank" rel="noopener">Amazon S3</a>
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html" target="_blank" rel="noopener">Amazon RDS</a>
+  </div>
+</article>
+<article class="card bank-item" id="focus-lifecycle" data-cat="存储与数据库" data-search="S3 生命周期 按生命周期把对象自动转入更低成本存储类的是 Amazon S3，不是 RDS、EBS 或 EFS。先确认是对象存储，再看生命周期。 把 S3 生命周期选成 RDS。 11/23 模拟 Q47：你选 D，应为 B。 11/23 错过，今日未再测 仍为重点 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>S3 生命周期</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">11/23 错过，今日未再测</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>按生命周期把对象自动转入更低成本存储类的是 Amazon S3，不是 RDS、EBS 或 EFS。先确认是对象存储，再看生命周期。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 S3 生命周期选成 RDS。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/23 模拟 Q47：你选 D，应为 B。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/46-s3-lifecycle-vs-rds.jpg" alt="对象按生命周期转入更低成本存储类，选 S3，不是 RDS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">按生命周期把对象转入更低成本存储类，是 S3 的事，不是 RDS。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html" target="_blank" rel="noopener">S3 生命周期</a>
+  </div>
+</article>
+<article class="card bank-item" id="focus-archive" data-cat="存储与数据库" data-search="S3 Glacier Deep Archive 很少访问、要保存多年、可接受以小时计的取回时间、单价尽量低，用 S3 Glacier Deep Archive。S3 Standard 是频繁访问的热数据，ElastiCache 是内存缓存，都不是长期冷档。 选成 S3 Standard，或选成 ElastiCache。 11/24 模拟 Q64 已过；11/22 模拟 Q42 选成 S3 Standard；11/9 摸底选成 ElastiCache。 今日已过 仍为重点 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>S3 Glacier Deep Archive</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>很少访问、要保存多年、可接受以小时计的取回时间、单价尽量低，用 S3 Glacier Deep Archive。S3 Standard 是频繁访问的热数据，ElastiCache 是内存缓存，都不是长期冷档。标准取回通常在 12 小时内，批量取回通常在 48 小时内。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 S3 Standard，或选成 ElastiCache。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q64 已过；11/22 模拟 Q42 选成 S3 Standard；11/9 摸底选成 ElastiCache。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/40-s3-storage-classes.jpg" alt="七年几乎不读、可接受数小时取回，选 S3 Glacier Deep Archive，不是 S3 Standard" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">很少访问、可接受以小时计取回、要单价尽量低，用 S3 Glacier Deep Archive，不是 S3 Standard，也不是 ElastiCache。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html" target="_blank" rel="noopener">S3 存储类</a>
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html" target="_blank" rel="noopener">S3 Glacier 存储类</a>
+  </div>
+</article>
+<article class="card bank-item" id="focus-instance" data-cat="存储与数据库" data-search="Instance Store 停机丢失 重启 停止 实例存储（Instance Store）在操作系统重启后数据仍然保留，但在实例被停止、休眠或终止后不会保留。要持久保留用 EBS，不要把它说成对象存储，也不会在停止时自动备份到 S3。 当成会像 EBS 一样保留，或说成对象存储，或以为重启和停止效果相同。 11/24 模拟 Q34 已过；11/9 摸底；11/18 以为会保留，后来又说成对象存储。 今日已过 仍为重点 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>Instance Store 停机丢失</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>实例存储（Instance Store）在操作系统重启（reboot）后数据仍然保留，但在实例被停止、休眠或终止后不会保留。重启和停止的效果并不相同。它不会在停止时自动备份到 S3。要持久保留用 EBS，不要把它说成对象存储。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>当成会像 EBS 一样保留，或说成对象存储，或以为重启和停止效果相同。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q34 已过；11/9 摸底；11/18 以为会保留，后来又说成对象存储。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/08-instance-store.jpg" alt="实例存储在关机或终止后数据会丢失，持久数据应放在 EBS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">Instance Store 在实例停止或终止后通常丢失；要持久保留用 EBS，它也不是对象存储。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/InstanceStorage.html" target="_blank" rel="noopener">EC2 实例存储</a>
+    <a href="https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html" target="_blank" rel="noopener">Amazon EBS</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="存储与数据库" data-search="RDS Multi-AZ 终端节点 多可用区故障切换后，终端节点名称不变，DNS 会指到新主库。应用可能需要重连，但不必改成新地址，更不必改用 DynamoDB。 改成新的连接地址，或把重连当成要改地址。 11/14、11/15；11/20 模拟；11/21 加练 Q5 和模拟 Q13 连错。 连错回潮 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>RDS Multi-AZ 终端节点</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">连错回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>多可用区故障切换后，终端节点名称不变，DNS 会指到新主库。应用可能需要重连，但不必改成新地址，更不必改用 DynamoDB。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>改成新的连接地址，或把重连当成要改地址。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14、11/15；11/20 模拟；11/21 加练 Q5 和模拟 Q13 连错。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/09-rds-multiaz.jpg" alt="RDS 多可用区切换后终端节点名称不变，DNS 解析到新主库" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">故障切换后终端节点名称不变，DNS 会指到新主库；应用可能要重连，但不必改地址。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html" target="_blank" rel="noopener">RDS 多可用区</a>
+  </div>
+</article>
+<article class="card bank-item" id="focus-rds" data-cat="存储与数据库" data-search="RDS、DynamoDB 与 Redshift 关系型、表连接和事务用 RDS（或 Aurora）。毫秒级键值、按请求扩展的 NoSQL 用 DynamoDB。数据仓库和分析用 Redshift。只记住“毫秒级”标签不够，要能对上这三者的适用边界。 把多表关联加事务选成 DynamoDB，或字母对了但对不上与 Redshift、RDS 的对照。 11/24 模拟 Q19、Q50 已过；11/17、11/18；11/19、11/20 加练字母对、机制说不清。 今日已过 仍为重点 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>RDS、DynamoDB 与 Redshift</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>关系型、表连接和事务用 RDS（或 Aurora）。毫秒级键值、按请求扩展的 NoSQL 用 DynamoDB。数据仓库和分析用 Redshift。只记住“毫秒级”标签不够，要能对上这三者的适用边界。不要在 EC2 上自管库来代替托管 RDS。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把多表关联加事务选成 DynamoDB，或字母对了但对不上与 Redshift、RDS 的对照，或把托管 RDS 选成自管 EC2。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q19（DynamoDB）、Q50（Aurora）已过；11/17、11/18；11/19、11/20 加练字母对、机制说不清。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/29-dynamodb-rds-redshift.jpg" alt="毫秒级键值选 DynamoDB，RDS 是关系型，Redshift 是数据仓库" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">关系型和事务用 RDS，毫秒级键值用 DynamoDB，数据仓库用 Redshift。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/01-rds-dynamodb.jpg" alt="RDS 负责事务和多表关联，DynamoDB 按主键毫秒读写" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">要同时改多张表、做表连接和事务，走 RDS，不要选 DynamoDB。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html" target="_blank" rel="noopener">Amazon RDS</a>
+    <a href="https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html" target="_blank" rel="noopener">Amazon DynamoDB</a>
+    <a href="https://docs.aws.amazon.com/redshift/latest/mgmt/welcome.html" target="_blank" rel="noopener">Amazon Redshift</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="存储与数据库" data-search="Aurora Aurora 是兼容 MySQL 和 PostgreSQL 的托管关系库，属于 RDS 家族，不是 NoSQL。引擎补丁主要由 AWS 负责。不要在 EC2 上自管 MySQL，也不要选成键值型 DynamoDB。 说不知道，或只说“托管”但对不上引擎与责任边界，或选成 DynamoDB、自管 EC2。 11/24 模拟 Q50 已过；11/18 滚动 30 题。 今日已过 仍为重点 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>Aurora</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>Aurora 是兼容 MySQL 和 PostgreSQL 的托管关系库，属于 RDS 家族，不是 NoSQL。引擎补丁和更多底层高可用主要由 AWS 负责。不要在 EC2 上自管 MySQL，也不要选成键值型 DynamoDB。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>说不知道，或只说“托管”但对不上引擎与责任边界，或选成 DynamoDB、自管 EC2。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q50 已过；11/18 滚动 30 题。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/06-aurora.jpg" alt="现有 MySQL 应用少改代码迁到 Amazon Aurora" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">Aurora 是兼容 MySQL 和 PostgreSQL 的托管关系库，属于 RDS 家族，不是 NoSQL。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html" target="_blank" rel="noopener">Amazon Aurora</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="存储与数据库" data-search="S3 默认挡住公共访问 存储桶默认挡住公共访问。桶名公开不会自动放行。要放行需用桶策略或 IAM。阻止公共访问（Block Public Access）会盖过公开授权。不要关 CloudTrail 来“阻止公开”，安全组也不管 S3 对象权限。 当成桶名公开就自动允许，或选成关掉 CloudTrail、靠安全组。 11/14、11/17；11/18 选成关 CloudTrail。 出现过多次，需防回潮 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>S3 默认挡住公共访问</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">出现过多次，需防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>存储桶默认挡住公共访问。桶名公开不会自动放行。要放行需用桶策略或 IAM。阻止公共访问（Block Public Access）会盖过公开授权。不要关 CloudTrail 来“阻止公开”，安全组也不管 S3 对象权限。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>当成桶名公开就自动允许，或选成关掉 CloudTrail、靠安全组。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14、11/17；11/18 选成关 CloudTrail。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/03-block-public-access.jpg" alt="打开阻止公共访问后，即使策略写了公开读，外网通常仍读不到" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">存储桶默认挡住公共访问；阻止公共访问会盖过公开授权。不要关 CloudTrail，安全组也不管对象权限。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html" target="_blank" rel="noopener">S3 阻止公共访问</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="存储与数据库" data-search="谁可以读或删 S3 限制谁能读、删 S3 对象，用 IAM 策略或存储桶策略，不是安全组，也不是用“临时访问”四个字代替。 说成安全组，或说成临时访问。 11/9、11/17、11/18；后来与 IAM 临时凭证混在一起。 与临时凭证混用 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>谁可以读或删 S3</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">与临时凭证混用</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>限制谁能读、删 S3 对象，用 IAM 策略或存储桶策略，不是安全组，也不是用“临时访问”四个字代替。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>说成安全组，或说成临时访问。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/9、11/17、11/18；后来与 IAM 临时凭证混在一起。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/04-iam-vs-sg.jpg" alt="规定谁能读 S3 对象用 IAM 或存储桶策略，不是安全组" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">限制谁能读、删 S3 对象，用 IAM 策略或存储桶策略，不是安全组。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html" target="_blank" rel="noopener">IAM 策略</a>
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html" target="_blank" rel="noopener">S3 阻止公共访问</a>
+  </div>
+</article>
+<article class="card bank-item" id="focus-rds-backup" data-cat="存储与数据库" data-search="RDS 自动备份保留期 35 天 RDS 自动备份保留期最长为 35 天，不能设为 90 天；更长保留需要另外保存手动 DB snapshot 等方式。不是只能做手动快照，也不是对象生命周期规则。 当成只能靠手动快照，或以为自动备份能保留 90 天，或拿 S3 生命周期代替。 11/24 模拟 Q41 已过；11/9 白天摸底。 今日已过 仍为重点 存储与数据库">
+  <div class="kicker">存储与数据库</div>
+  <h3>RDS 自动备份保留期</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>RDS 自动备份保留期最长为 35 天，不能把它设为 90 天。更长保留需要另外保存手动 DB snapshot 等方式。不要把这件事和 Amazon S3 的对象生命周期规则混在一起。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>当成只能靠手动快照，或以为自动备份能保留 90 天，或拿 S3 生命周期代替。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q41 已过；11/9 白天摸底。</div></div>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html" target="_blank" rel="noopener">RDS 自动备份</a>
+  </div>
+</article>
+</section>
+<section class="bank-cat" data-cat-section="网络与位置">
+<h2>网络与位置（8）</h2>
+<article class="card bank-item" id="focus-az" data-cat="网络与位置" data-search="可用区与边缘位置 同一区域内互不共享单点故障的隔离位置是可用区（Availability Zone）。边缘位置（edge location）用于 CloudFront 等就近缓存，不能代替多可用区，也不能把权威数据放到全球边缘站点。 把区域内隔离位置选成边缘位置。 11/24 模拟 Q51 已过；11/23 模拟 Q49：你选 A，应为 B。 今日已过 仍为重点 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>可用区与边缘位置</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>同一区域内互不共享单点故障的隔离位置是可用区（Availability Zone）。一个区域由多个可用区组成，每个可用区包含一个或多个相互隔离的数据中心。边缘位置（edge location）用于 CloudFront 等就近缓存，不能代替多可用区，也不能把权威数据放到全球边缘站点。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把区域内隔离位置选成边缘位置，或把权威数据放到边缘站点来做驻留和容灾。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q51 已过；11/23 模拟 Q49：你选 A，应为 B。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/47-az-vs-edge.jpg" alt="同一区域内互不共享单点故障的隔离位置是可用区，不是边缘位置" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">区域内隔离位置是可用区；边缘位置做就近缓存，不能代替多可用区。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html" target="_blank" rel="noopener">区域与可用区</a>
+    <a href="https://aws.amazon.com/about-aws/global-infrastructure/regions_az/" target="_blank" rel="noopener">AWS 全球基础设施</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="网络与位置" data-search="可用区与区域 多可用区挡的是机房或单个可用区故障。主区域因灾害等原因不可用时，要多个 AWS 区域做灾备。多可用区不等于区域级容灾。 把多可用区当成区域级容灾。 11/21 加练 Q8 和模拟 Q16 连错。 连错回潮 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>可用区与区域</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">连错回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>多可用区挡的是机房或单个可用区故障。主区域因灾害等原因不可用时，要多个 AWS 区域做灾备。多可用区不等于区域级容灾。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把多可用区当成区域级容灾。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/21 加练 Q8 和模拟 Q16 连错。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/34-az-vs-region.jpg" alt="可用区故障和区域故障扛法不一样" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">多可用区挡的是单个可用区故障；主区域不可用时，要多个 AWS 区域做灾备。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://aws.amazon.com/about-aws/global-infrastructure/regions_az/" target="_blank" rel="noopener">AWS 全球基础设施</a>
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html" target="_blank" rel="noopener">区域与可用区</a>
+  </div>
+</article>
+<article class="card bank-item" id="focus-sg" data-cat="网络与位置" data-search="安全组与网络 ACL 拒绝 子网 临时端口 安全组有状态，作用在弹性网卡，只允许；入站放行后回程自动允许，没有拒绝规则。网络 ACL 无状态，作用在子网，允许和拒绝都要写，回程和临时端口必须另写规则。 以为安全组也支持拒绝，或选对安全组却配上网络 ACL；字母对了但说不清状态与作用位置。 11/24 模拟 Q18、Q33 已过；11/16 理由不稳；11/22 模拟 Q6；11/23 加练 Q7 机制未闭环，模拟 Q10 你选 A+C，应为 A+B。 今日已过 仍为重点 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>安全组与网络 ACL</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>安全组有状态，作用在弹性网卡，只允许；入站放行后回程自动允许。没有「拒绝规则」这种写法：不写允许，流量就不会通过。网络 ACL 无状态，作用在子网，允许和拒绝都要写，回程和临时端口必须另写规则。要在整段子网上明确拒绝某个端口，用网络 ACL，不要指望安全组去写拒绝。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>以为安全组也支持拒绝，或选对安全组却配上网络 ACL；字母对了但说不清状态与作用位置。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q18、Q33 已过；11/16 理由不稳；11/22 模拟 Q6；11/23 加练 Q7 机制未闭环，模拟 Q10 你选 A+C，应为 A+B。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/38-sg-vs-nacl.jpg" alt="安全组有状态、作用在网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">安全组有状态、作用在弹性网卡、只允许，回程自动放行；网络 ACL 无状态、作用在子网，允许和拒绝都要写。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/vpc/latest/userguide/infrastructure-security.html" target="_blank" rel="noopener">安全组与网络 ACL</a>
+    <a href="https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html" target="_blank" rel="noopener">安全组</a>
+    <a href="https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html" target="_blank" rel="noopener">网络 ACL</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="网络与位置" data-search="NAT 网关与互联网网关 私有子网要主动出站（如下载补丁）且不能被互联网直接连入，用 NAT 网关：它放在公有子网，私有子网把默认路由指向它。公有子网出公网用互联网网关（Internet Gateway）。不能靠给私有子网再挂一个互联网网关来出站。 私有出站只挂互联网网关，或当成给私有子网再附一个互联网网关就能出站。 11/9、11/15、11/18；11/22 模拟 Q5；11/23 加练 Q2 未过。 11/23 加练未过 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>NAT 网关与互联网网关</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag danger">11/23 加练未过</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>私有子网要主动出站（如下载补丁）且不能被互联网直接连入，用 NAT 网关：它放在公有子网，私有子网把默认路由指向它。公有子网出公网用互联网网关（Internet Gateway）。不能靠给私有子网再挂一个互联网网关来出站。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>私有出站只挂互联网网关，或当成给私有子网再附一个互联网网关就能出站。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/9、11/15、11/18；11/22 模拟 Q5；11/23 加练 Q2 未过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/10-nat-igw.jpg" alt="私有子网只出不进用 NAT 网关，公有子网双向进出用 Internet Gateway" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">私有子网要出站又不能被直接连入，用 NAT 网关；公有子网出公网用互联网网关。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html" target="_blank" rel="noopener">NAT 网关</a>
+    <a href="https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html" target="_blank" rel="noopener">互联网网关</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="网络与位置" data-search="CloudFront 不是万能解 全球静态内容就近缓存、降低源站负载，用 CloudFront。它不做账户级 API 审计，不是削峰队列，不是 EBS，也不是数据库 Multi-AZ，更不是 VPC。 选成 VPC、RDS Multi-AZ、EBS、CloudFront 访问日志或 Global Accelerator。 11/14 选成 VPC；11/21 模拟 Q41 选成 Multi-AZ；11/22 Q7、Q19、Q28、Q31；11/23 加练 Q4 把静态缓存做成了 Global Accelerator。 反复回潮 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>CloudFront 不是万能解</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">反复回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>全球静态内容就近缓存、降低源站负载，用 CloudFront。它不做账户级 API 审计，不是削峰队列，不是 EBS，也不是数据库 Multi-AZ，更不是 VPC。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 VPC、RDS Multi-AZ、EBS、CloudFront 访问日志或 Global Accelerator。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14 选成 VPC；11/21 模拟 Q41 选成 Multi-AZ；11/22 Q7、Q19、Q28、Q31；11/23 加练 Q4 把静态缓存做成了 Global Accelerator。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/15-cloudfront-vpc.jpg" alt="全球就近分发用 CloudFront，不是 VPC" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">全球静态内容就近缓存用 CloudFront，不是 VPC。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/37-cloudfront-vs-multiaz.jpg" alt="全球就近分发不是数据库容灾" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">CloudFront 做内容缓存，不能代替 RDS Multi-AZ，也不是 EBS 或削峰队列。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html" target="_blank" rel="noopener">Amazon CloudFront</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="网络与位置" data-search="Global Accelerator 全球 TCP/UDP 连接、固定的静态任播 IP、走 AWS 全球网络就近进入，用 Global Accelerator。它不缓存内容，不能用 CloudFront 或 RDS Multi-AZ 替代。 选成 RDS Multi-AZ；或在静态图片与 HTML 就近缓存的题里选成它。 11/22 模拟 Q57 选成 RDS Multi-AZ；11/23 加练 Q4 对调，Q8 已过。 会认名，仍会和 CloudFront 对调 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>Global Accelerator</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">会认名，仍会和 CloudFront 对调</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>全球 TCP/UDP 连接、固定的静态任播 IP、走 AWS 全球网络就近进入，用 Global Accelerator。它不缓存内容，不能用 CloudFront 或 RDS Multi-AZ 替代。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 RDS Multi-AZ；或在静态图片与 HTML 就近缓存的题里选成它。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/22 模拟 Q57 选成 RDS Multi-AZ；11/23 加练 Q4 对调，Q8 已过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/43-global-accelerator.jpg" alt="全球 TCP/UDP 和静态任播 IP 用 Global Accelerator，不是内容缓存，也不是数据库容灾" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">全球 TCP/UDP、固定任播 IP、走 AWS 骨干就近进入，用 Global Accelerator；它不缓存内容。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html" target="_blank" rel="noopener">Global Accelerator</a>
+    <a href="https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html" target="_blank" rel="noopener">Amazon CloudFront</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="网络与位置" data-search="Route 53 Route 53 是 DNS：解析域名，并可按健康检查做故障转移。它不是对象存储，不是租服务器，也不是专线或内容分发。 选成 S3、租服务器、专线或 CloudFront。 11/14、11/15 认混；后来有对过。 已对过，防回潮 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>Route 53</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>Route 53 是 DNS：解析域名，并可按健康检查做故障转移。它不是对象存储，不是租服务器，也不是专线或内容分发。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 S3、租服务器、专线或 CloudFront。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14、11/15 认混；后来有对过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/12-route53.jpg" alt="Route 53 负责域名解析，不是对象存储，也不是租服务器" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">Route 53 是 DNS，可按健康检查做故障转移；不是对象存储、专线或内容分发。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html" target="_blank" rel="noopener">Amazon Route 53</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="网络与位置" data-search="VPN 与 Direct Connect 本地环境与 VPC 用加密隧道连接、暂不建设专线，用 AWS Site-to-Site VPN。更稳定、可预期的私有专线是 Direct Connect。互联网网关是 VPC 出公网的大门，不是加密隧道。 把 VPN 选成互联网网关。 11/17 把 VPN 选成 IGW（机制对、字母错）。 机制曾对，字母错过 网络与位置">
+  <div class="kicker">网络与位置</div>
+  <h3>VPN 与 Direct Connect</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">机制曾对，字母错过</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>本地环境与 VPC 用加密隧道连接、暂不建设专线，用 AWS Site-to-Site VPN。更稳定、可预期的私有专线是 Direct Connect。互联网网关是 VPC 出公网的大门，不是加密隧道。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 VPN 选成互联网网关。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/17 把 VPN 选成 IGW（机制对、字母错）。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/22-vpn-directconnect.jpg" alt="尽快先开加密隧道用 Site-to-Site VPN，更稳定专线用 Direct Connect" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">本地和 VPC 先用加密隧道，走 Site-to-Site VPN；更稳定、可预期的私有专线是 Direct Connect。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html" target="_blank" rel="noopener">AWS Site-to-Site VPN</a>
+    <a href="https://docs.aws.amazon.com/directconnect/latest/UserGuide/Welcome.html" target="_blank" rel="noopener">AWS Direct Connect</a>
+  </div>
+</article>
+</section>
+<section class="bank-cat" data-cat-section="安全与身份">
+<h2>安全与身份（7）</h2>
+<article class="card bank-item" data-cat="安全与身份" data-search="根用户 MFA 与 SCP 新账户第一步是给根用户开启 MFA。日常运维用 IAM 用户或角色，不要把根访问密钥嵌进应用。服务控制策略（SCP）需要 AWS Organizations，用来限制成员账户能用哪些服务，不授予权限，也不能替代根用户 MFA。安全组管的是网卡流量，管不到根用户登录。 把第一步 MFA 选成 SCP 或安全组；或把根密钥嵌进应用。 11/19 把 MFA 选成安全组；11/21 模拟 Q7、11/22 加练 Q5 选成 SCP；11/22 模拟 Q14 把根密钥嵌进应用。 11/22 回潮 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>根用户 MFA 与 SCP</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">11/22 回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>新账户第一步是给根用户开启 MFA。日常运维用 IAM 用户或角色，不要把根访问密钥嵌进应用。服务控制策略（SCP）需要 AWS Organizations，用来限制成员账户能用哪些服务，不授予权限，也不能替代根用户 MFA。安全组管的是网卡流量，管不到根用户登录。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把第一步 MFA 选成 SCP 或安全组；或把根密钥嵌进应用。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/19 把 MFA 选成安全组；11/21 模拟 Q7、11/22 加练 Q5 选成 SCP；11/22 模拟 Q14 把根密钥嵌进应用。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/35-sg-mfa-scp.jpg" alt="安全组管流量，MFA 管登录，SCP 从组织层限制服务" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">新账户第一步是给根用户开 MFA。SCP 需要 Organizations，只限制服务、不授予权限，也不能替代 MFA。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/32-mfa-vs-sg.jpg" alt="一次性验证码是 MFA，不是安全组" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">根用户登录要开 MFA；安全组只管网卡流量，管不到根用户登录。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user.html" target="_blank" rel="noopener">AWS 账户根用户</a>
+    <a href="https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html" target="_blank" rel="noopener">服务控制策略</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="安全与身份" data-search="IAM 策略与临时凭证 IAM 策略是权限文档，说明允许或拒绝哪些操作。临时凭证来自 IAM 角色和 STS（Security Token Service），不是 IAM 策略本身。登录控制台用用户名和密码；访问密钥给程序用。 把读 S3 或 IAM 策略说成临时访问。 11/18、11/19 把 IAM 策略说成临时访问。 机制仍易混 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>IAM 策略与临时凭证</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">机制仍易混</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>IAM 策略是权限文档，说明允许或拒绝哪些操作。临时凭证来自 IAM 角色和 STS（Security Token Service），不是 IAM 策略本身。登录控制台用用户名和密码；访问密钥给程序用。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把读 S3 或 IAM 策略说成临时访问。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/18、11/19 把 IAM 策略说成临时访问。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/27-iam-policy-sts-root.jpg" alt="IAM 策略不是临时访问，临时凭证来自角色和 STS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">IAM 策略是权限文档；临时凭证来自 IAM 角色和 STS，不是策略本身。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html" target="_blank" rel="noopener">IAM 策略</a>
+    <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html" target="_blank" rel="noopener">临时安全凭证</a>
+    <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html" target="_blank" rel="noopener">IAM 角色</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="安全与身份" data-search="EC2 访问 S3 的凭证 EC2 调用 S3 应给实例附加 IAM 角色，由角色提供临时凭证。不要把长期访问密钥写进实例。 把长期密钥写进实例，或和 IAM 策略混为一谈。 早期加练出现过；后来有对过，仍要和上一条连着看。 已对过，要和临时凭证连着看 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>EC2 访问 S3 的凭证</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，要和临时凭证连着看</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>EC2 调用 S3 应给实例附加 IAM 角色，由角色提供临时凭证。不要把长期访问密钥写进实例。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把长期密钥写进实例，或和 IAM 策略混为一谈。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>早期加练出现过；后来有对过，仍要和上一条连着看。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/27-iam-policy-sts-root.jpg" alt="实例访问 S3 应附加 IAM 角色，由角色和 STS 提供临时凭证" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">EC2 调用 S3 要给实例附加 IAM 角色，用角色和 STS 的临时凭证，不要把长期密钥写进实例。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/iam-roles-for-amazon-ec2.html" target="_blank" rel="noopener">EC2 的 IAM 角色</a>
+    <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html" target="_blank" rel="noopener">临时安全凭证</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="安全与身份" data-search="Organizations 与合并计费 多个账户用 AWS Organizations 做统一账单（consolidated billing），用量合并后可能享受更低单价，预留实例或节省计划也可在组织内共享。主要好处不是再去多签一份承诺。SCP 是组织层限制服务的策略，和“把账单加在一起”是两件事，都要说清。 合并计费说成再签一份承诺；统一账单说对了，仍说不清 SCP。 11/14 合并计费理由不稳；11/19、11/20 加练统一账单说对了，仍没说清 SCP。 SCP 缺口稳定 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>Organizations 与合并计费</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">SCP 缺口稳定</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>多个账户用 AWS Organizations 做统一账单（consolidated billing），用量合并后可能享受更低单价，预留实例或节省计划也可在组织内共享。主要好处不是再去多签一份承诺。SCP 是组织层限制服务的策略，和“把账单加在一起”是两件事，都要说清。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>合并计费说成再签一份承诺；统一账单说对了，仍说不清 SCP。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14 合并计费理由不稳；11/19、11/20 加练统一账单说对了，仍没说清 SCP。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/13-consolidated-billing.jpg" alt="Organizations 合并账单是用量加在一起统一付一张账单" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">多个账户用 Organizations 做统一账单，用量合并后可能享受更低单价，主要好处不是再签一份承诺。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/28-organizations-scp-iam.jpg" alt="统一账单和 SCP 用 Organizations，IAM 只管一个账户内部" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">SCP 是组织层限制服务的策略，和把账单加在一起是两件事；IAM 只管一个账户内部。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html" target="_blank" rel="noopener">AWS Organizations 概念</a>
+    <a href="https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html" target="_blank" rel="noopener">统一计费</a>
+    <a href="https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html" target="_blank" rel="noopener">服务控制策略</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="安全与身份" data-search="共享责任：补丁分界 EC2 上的客户操作系统补丁由客户打。S3 作为服务的软件补丁由 AWS 打，客户仍负责自己的数据和访问权限。RDS 的底层基础设施和数据库引擎补丁由 AWS 负责，表结构和访问控制仍是客户的事。Lambda 运行函数的主机操作系统也不是客户来管。 把 EC2 操作系统补丁选成 AWS，或把客户补丁责任套到 S3。 11/14 把 EC2 补丁选成 AWS，理由还说过反；11/19 把客户补丁责任套到 S3；11/20 加练已能说出 S3 数据和权限归客户。 加练已对，防回潮 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>共享责任：补丁分界</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">加练已对，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>EC2 上的客户操作系统补丁由客户打。S3 作为服务的软件补丁由 AWS 打，客户仍负责自己的数据和访问权限。RDS 的底层基础设施和数据库引擎补丁由 AWS 负责，表结构和访问控制仍是客户的事。Lambda 运行函数的主机操作系统也不是客户来管。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 EC2 操作系统补丁选成 AWS，或把客户补丁责任套到 S3。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14 把 EC2 补丁选成 AWS，理由还说过反；11/19 把客户补丁责任套到 S3；11/20 加练已能说出 S3 数据和权限归客户。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/16-ec2-patches.jpg" alt="EC2 操作系统补丁由客户打，RDS 和 Lambda 底层由 AWS 负责" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">EC2 上的操作系统补丁由客户打；RDS 引擎补丁和 Lambda 主机操作系统由 AWS 负责。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/26-s3-shared-responsibility.jpg" alt="S3 服务软件补丁由 AWS 负责，不要把 EC2 系统补丁责任套到 S3" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">S3 作为服务的软件补丁由 AWS 打，客户仍负责自己的数据和访问权限。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://aws.amazon.com/compliance/shared-responsibility-model/" target="_blank" rel="noopener">共享责任模型</a>
+    <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html" target="_blank" rel="noopener">Amazon RDS</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="安全与身份" data-search="WAF 与 Shield 过滤 Web 应用上的 SQL 注入和跨站脚本（XSS）用 AWS WAF。针对 DDoS 的基础防护用 AWS Shield。二者不能互换，也不能替代实例级安全组。 把注入和 XSS 选成 Shield。 11/18 把注入和 XSS 选成 Shield；后来有对过。 已对过，防回潮 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>WAF 与 Shield</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>过滤 Web 应用上的 SQL 注入和跨站脚本（XSS）用 AWS WAF。针对 DDoS 的基础防护用 AWS Shield。二者不能互换，也不能替代实例级安全组。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把注入和 XSS 选成 Shield。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/18 把注入和 XSS 选成 Shield；后来有对过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/11-waf-shield.jpg" alt="AWS WAF 过滤 SQL 注入和 XSS，AWS Shield 抵御大规模 DDoS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">过滤 SQL 注入和 XSS 用 WAF；抗 DDoS 用 Shield。二者不能互换。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/waf/latest/developerguide/waf-chapter.html" target="_blank" rel="noopener">AWS WAF</a>
+    <a href="https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html" target="_blank" rel="noopener">AWS Shield</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="安全与身份" data-search="S3 加密与 KMS 加密 S3 对象用 SSE-S3 或 SSE-KMS 等服务器端加密，不是安全组。KMS 用来创建、保管和控制加密密钥。 把 S3 加密选成安全组；KMS 字母对了但解释不了。 11/9 把加密选成安全组；11/17 KMS 字母对但说不清机制。 加密已对过，KMS 要能讲清 安全与身份">
+  <div class="kicker">安全与身份</div>
+  <h3>S3 加密与 KMS</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">加密已对过，KMS 要能讲清</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>加密 S3 对象用 SSE-S3 或 SSE-KMS 等服务器端加密，不是安全组。KMS 用来创建、保管和控制加密密钥。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 S3 加密选成安全组；KMS 字母对了但解释不了。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/9 把加密选成安全组；11/17 KMS 字母对但说不清机制。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/23-kms.jpg" alt="自己控制密钥权限并审计谁用过，用 AWS KMS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">加密 S3 对象用 SSE-S3 或 SSE-KMS；KMS 用来创建、保管和控制加密密钥，不是安全组。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/serv-side-encryption.html" target="_blank" rel="noopener">S3 服务器端加密</a>
+    <a href="https://docs.aws.amazon.com/kms/latest/developerguide/overview.html" target="_blank" rel="noopener">AWS KMS</a>
+  </div>
+</article>
+</section>
+<section class="bank-cat" data-cat-section="检测与审计">
+<h2>检测与审计（5）</h2>
+<article class="card bank-item" data-cat="检测与审计" data-search="GuardDuty、Inspector 与 Macie 威胁检测、盯异常 API 和可疑访问用 GuardDuty（看 CloudTrail、VPC 流日志和 DNS 等）。扫描 EC2 或容器镜像的软件漏洞和网络暴露用 Inspector。在 S3 中发现和分类敏感数据用 Macie。Shield 抗 DDoS，不是这三件。 把 GuardDuty 选成 Inspector 或 CloudFront；把 Inspector 说成“异常损坏”。 11/9、11/15 把 GuardDuty 选成 CloudFront；11/22 模拟 Q9、Q56 都选成 Inspector；11/23 加练 Q3 已过。 11/22 新错，加练已过 检测与审计">
+  <div class="kicker">检测与审计</div>
+  <h3>GuardDuty、Inspector 与 Macie</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">11/22 新错，加练已过</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>威胁检测、盯异常 API 和可疑访问用 GuardDuty（看 CloudTrail、VPC 流日志和 DNS 等）。扫描 EC2 或容器镜像的软件漏洞和网络暴露用 Inspector。在 S3 中发现和分类敏感数据用 Macie。Shield 抗 DDoS，不是这三件。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 GuardDuty 选成 Inspector 或 CloudFront；把 Inspector 说成“异常损坏”。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/9、11/15 把 GuardDuty 选成 CloudFront；11/22 模拟 Q9、Q56 都选成 Inspector；11/23 加练 Q3 已过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/39-guardduty-inspector-macie.jpg" alt="威胁检测用 GuardDuty，漏洞评估用 Inspector，S3 敏感数据用 Macie" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">异常 API 和可疑访问用 GuardDuty；扫描漏洞和网络暴露用 Inspector；在 S3 里发现敏感数据用 Macie。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html" target="_blank" rel="noopener">Amazon GuardDuty</a>
+    <a href="https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html" target="_blank" rel="noopener">Amazon Inspector</a>
+    <a href="https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html" target="_blank" rel="noopener">Amazon Macie</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="检测与审计" data-search="CloudWatch 与 CloudTrail 看指标、日志和告警用 CloudWatch，例如 CPU 利用率超阈值。查谁用哪些凭证调用了哪些控制平面 API，用 CloudTrail。CloudFront 访问日志不是账户级 API 审计。CloudTrail 的范围是账户级控制平面 API，不限于数据库。 把 CloudTrail 选成 CloudWatch，或选成 CloudFront 访问日志。 11/15、11/19、11/20 加练、11/21 模拟 Q40；11/22 模拟 Q19 选成 CloudFront 访问日志；11/23 加练 Q5 已过。 反复回潮 检测与审计">
+  <div class="kicker">检测与审计</div>
+  <h3>CloudWatch 与 CloudTrail</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">反复回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>看指标、日志和告警用 CloudWatch，例如 CPU 利用率超阈值。查谁用哪些凭证调用了哪些控制平面 API，用 CloudTrail。CloudFront 访问日志不是账户级 API 审计。CloudTrail 的范围是账户级控制平面 API，不限于数据库。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 CloudTrail 选成 CloudWatch，或选成 CloudFront 访问日志。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/15、11/19、11/20 加练、11/21 模拟 Q40；11/22 模拟 Q19 选成 CloudFront 访问日志；11/23 加练 Q5 已过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">看指标、日志和告警用 CloudWatch；查谁调用了控制平面 API 用 CloudTrail，不是 CloudFront 访问日志。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html" target="_blank" rel="noopener">Amazon CloudWatch</a>
+    <a href="https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html" target="_blank" rel="noopener">AWS CloudTrail</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="检测与审计" data-search="AWS Config Config 跟踪资源配置与合规变化，不是负载均衡分流，也不是按模板部署。 选成 ELB 或其他检测类服务。 11/9 选成 ELB。 未再大面积测，保留抽查 检测与审计">
+  <div class="kicker">检测与审计</div>
+  <h3>AWS Config</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">未再大面积测，保留抽查</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>Config 跟踪资源配置与合规变化，不是负载均衡分流，也不是按模板部署。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 ELB 或其他检测类服务。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/9 选成 ELB。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/33-config-artifact.jpg" alt="持续检查配置用 Config，下载 AWS 合规报告用 Artifact" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">Config 跟踪资源配置与合规变化；下载 SOC、ISO 等报告是 Artifact，不是同一件事。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html" target="_blank" rel="noopener">AWS Config</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="检测与审计" data-search="Trusted Advisor 按成本、安全、性能、容错、服务配额（服务限制）等类别检查账户、给出建议，是 Trusted Advisor。Rekognition 是图像识别，不管账户检查。Basic 计划只能看部分核心检查。 选成 Rekognition。 11/22 模拟 Q47 选成 Rekognition。 11/22 新错 检测与审计">
+  <div class="kicker">检测与审计</div>
+  <h3>Trusted Advisor</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">11/22 新错</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>按成本、安全、性能、容错、服务配额（服务限制）等类别检查账户、给出建议，是 Trusted Advisor。Rekognition 是图像识别，不管账户检查。Basic 计划只能看部分核心检查。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 Rekognition。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/22 模拟 Q47 选成 Rekognition。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/41-trusted-advisor-rekognition.jpg" alt="五类账户检查是 Trusted Advisor，不是识图的 Rekognition" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">按成本、安全、性能、容错、服务配额检查账户、给出建议，是 Trusted Advisor，不是 Rekognition。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html" target="_blank" rel="noopener">AWS Trusted Advisor</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="检测与审计" data-search="AWS Artifact 下载 AWS 出具的 SOC、ISO 等安全与合规报告，用 Artifact，不是 Inspector，也不是 WAF。 选成 Inspector 或其他安全扫描服务。 11/15 及早期加练出现过；后来有对过。 已对过，防回潮 检测与审计">
+  <div class="kicker">检测与审计</div>
+  <h3>AWS Artifact</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>下载 AWS 出具的 SOC、ISO 等安全与合规报告，用 Artifact，不是 Inspector，也不是 WAF。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 Inspector 或其他安全扫描服务。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/15 及早期加练出现过；后来有对过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/18-artifact-inspector.jpg" alt="合规报告去 Artifact，扫描实例漏洞用 Inspector" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">下载 AWS 出具的 SOC、ISO 等合规报告用 Artifact，不是 Inspector，也不是 WAF。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/33-config-artifact.jpg" alt="持续检查配置用 Config，下载 AWS 合规报告用 Artifact" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">下载合规报告是 Artifact；持续检查资源配置是 Config。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html" target="_blank" rel="noopener">AWS Artifact</a>
+  </div>
+</article>
+</section>
+<section class="bank-cat" data-cat-section="计算与消息">
+<h2>计算与消息（6）</h2>
+<article class="card bank-item" data-cat="计算与消息" data-search="Lambda 与 EC2 只跑短时、事件触发的代码，按实际执行时间计费、不必预留服务器，用 Lambda。EC2 是租虚拟机，实例开着通常就要付费，操作系统要自己管。 选成一直开着的 EC2 按需实例。 11/14 选成 EC2 按需；后来有对过。 已对过，防回潮 计算与消息">
+  <div class="kicker">计算与消息</div>
+  <h3>Lambda 与 EC2</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>只跑短时、事件触发的代码，按实际执行时间计费、不必预留服务器，用 Lambda。EC2 是租虚拟机，实例开着通常就要付费，操作系统要自己管。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成一直开着的 EC2 按需实例。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/14 选成 EC2 按需；后来有对过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/17-lambda-ec2.jpg" alt="按调用跑短代码用 Lambda，不是一直开着的 EC2 按需实例" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">短时、事件触发、按实际执行时间计费用 Lambda；EC2 是租虚拟机，实例开着通常就要付费。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html" target="_blank" rel="noopener">AWS Lambda</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计算与消息" data-search="竞价型实例 要用空闲容量压成本、可接受中断，用竞价型实例（Spot Instances）。按需实例更贵，但不会因竞价被收回；预留实例或节省计划是承诺用量换折扣，不是“可被收回的闲置容量”。 选成按需实例或预留实例。 11/9、11/12、11/16 选成按需；后来有对过。 已对过，防回潮 计算与消息">
+  <div class="kicker">计算与消息</div>
+  <h3>竞价型实例</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>要用空闲容量压成本、可接受中断，用竞价型实例（Spot Instances）。按需实例更贵，但不会因竞价被收回；预留实例或节省计划是承诺用量换折扣，不是“可被收回的闲置容量”。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成按需实例或预留实例。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/9、11/12、11/16 选成按需；后来有对过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/25-spot-ondemand.jpg" alt="可中断可重跑要压费用选 Spot，不是按需实例" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">要用空闲容量压成本、可接受中断，用竞价型实例，不是按需或预留实例。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html" target="_blank" rel="noopener">竞价型实例</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计算与消息" data-search="SQS 与 SNS 先排队、异步解耦、消费者按自己节奏拉取，用 SQS。一条消息同时推给多个订阅者（广播通知），用 SNS。都不是 CloudFront，也不是 DNS、Macie 或 Glacier。 把 SQS 当成 Macie 或缓存；把 SNS 选成 CloudWatch；把削峰解耦选成 CloudFront。 11/16 把 SQS 当成 Macie；11/17、11/18 把 SNS 选成 CloudWatch；11/22 模拟 Q28 选成 CloudFront；11/23 加练 Q6 已过。 11/22 回潮，加练已过 计算与消息">
+  <div class="kicker">计算与消息</div>
+  <h3>SQS 与 SNS</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">11/22 回潮，加练已过</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>先排队、异步解耦、消费者按自己节奏拉取，用 SQS。一条消息同时推给多个订阅者（广播通知），用 SNS。都不是 CloudFront，也不是 DNS、Macie 或 Glacier。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 SQS 当成 Macie 或缓存；把 SNS 选成 CloudWatch；把削峰解耦选成 CloudFront。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/16 把 SQS 当成 Macie；11/17、11/18 把 SNS 选成 CloudWatch；11/22 模拟 Q28 选成 CloudFront；11/23 加练 Q6 已过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/14-sqs-sns.jpg" alt="先存再取用 SQS，一次发布扇出给多人用 SNS" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">先排队、按自己节奏拉取用 SQS；一条消息同时推给多个订阅者用 SNS。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/05-sns-cloudwatch.jpg" alt="CloudWatch 负责监控，SNS 把消息扇出给多人" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">监控和告警用 CloudWatch；一次发布、通知多人，仍走 SNS。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html" target="_blank" rel="noopener">Amazon SQS</a>
+    <a href="https://docs.aws.amazon.com/sns/latest/dg/welcome.html" target="_blank" rel="noopener">Amazon SNS</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计算与消息" data-search="CloudFormation 用模板定义资源、按同一份模板重复创建环境，是 CloudFormation（基础设施即代码）。CloudTrail、Config、CloudWatch、Rekognition 都不负责按模板部署。 选成 Rekognition 或审计、监控类服务。 11/15 选成 Rekognition；后来有对过。 已对过，防回潮 计算与消息">
+  <div class="kicker">计算与消息</div>
+  <h3>CloudFormation</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>用模板定义资源、按同一份模板重复创建环境，是 CloudFormation（基础设施即代码）。CloudTrail、Config、CloudWatch、Rekognition 都不负责按模板部署。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>选成 Rekognition 或审计、监控类服务。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/15 选成 Rekognition；后来有对过。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/21-cloudformation.jpg" alt="用模板重复搭建同一套环境，用 CloudFormation" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">用模板定义资源、按同一份模板重复创建环境，是 CloudFormation，不是监控或审计类服务。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html" target="_blank" rel="noopener">AWS CloudFormation</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计算与消息" data-search="Elastic Beanstalk 与 SageMaker 上传代码后由 AWS 处理容量、负载均衡、扩展和健康检查，是 Elastic Beanstalk。训练和部署机器学习模型用 SageMaker，不要对调。 把普通 Web 应用的托管部署选成 SageMaker。 11/22 模拟 Q51 选成 SageMaker。 11/22 新错 计算与消息">
+  <div class="kicker">计算与消息</div>
+  <h3>Elastic Beanstalk 与 SageMaker</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">11/22 新错</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>上传代码后由 AWS 处理容量、负载均衡、扩展和健康检查，是 Elastic Beanstalk。训练和部署机器学习模型用 SageMaker，不要对调。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把普通 Web 应用的托管部署选成 SageMaker。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/22 模拟 Q51 选成 SageMaker。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/42-beanstalk-sagemaker.jpg" alt="上传代码代管运行环境是 Elastic Beanstalk，不是 SageMaker" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">上传代码后由 AWS 处理容量、负载均衡和扩展，是 Elastic Beanstalk；训练部署模型才用 SageMaker。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html" target="_blank" rel="noopener">AWS Elastic Beanstalk</a>
+    <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html" target="_blank" rel="noopener">Amazon SageMaker</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计算与消息" data-search="Snowball 公网带宽有限、要一次性搬大量数据，用 Snowball 这类物理设备离线搬运：设备寄到你处拷数据，再寄回 AWS 导入云上（通常是 S3）。不是快照（snapshot），也不是必须走 Direct Connect 专线。 说成 snapshot，或说成要走专线。 11/19 说成快照或专线；11/20 加练已能说出寄设备到 AWS。 加练已对，防回潮 计算与消息">
+  <div class="kicker">计算与消息</div>
+  <h3>Snowball</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">加练已对，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>公网带宽有限、要一次性搬大量数据，用 Snowball 这类物理设备离线搬运：设备寄到你处拷数据，再寄回 AWS 导入云上（通常是 S3）。不是快照（snapshot），也不是必须走 Direct Connect 专线。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>说成 snapshot，或说成要走专线。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/19 说成快照或专线；11/20 加练已能说出寄设备到 AWS。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/30-snowball-dx-transfer.jpg" alt="带宽不够要离线设备用 Snowball，不是专线，也不是快照" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">公网带宽有限、要一次搬大量数据，用 Snowball 寄设备拷数据，不是快照，也不是必须走 Direct Connect。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/20-snow-elasticache.jpg" alt="带宽不够搬几十 TB 用 Snow 系列，不是 ElastiCache" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">离线搬迁大量数据用 Snow 系列，不是内存缓存 ElastiCache。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/snowball/latest/developer-guide/" target="_blank" rel="noopener">AWS Snowball</a>
+  </div>
+</article>
+</section>
+<section class="bank-cat" data-cat-section="计费与支柱">
+<h2>计费与支柱（4）</h2>
+<article class="card bank-item" id="focus-six" data-cat="计费与支柱" data-search="六项优势 CapEx 转为 OpEx 多选 假干扰项 上云的核心经济变化之一，是把一次性资本支出（买设备，CapEx）转成按使用付费的运营支出（OpEx），也就是用随用量变化的支出替代预先投入的固定支出。这也是官方六项优势之一。几分钟内走向全球同样在清单上。「必须先预付三年才能使用任何一项 AWS 服务」「AWS 会替客户编写并维护全部业务应用程序代码」都不是官方优势。多选要先划掉这类假干扰项，再对官方清单。 把运营费用理解成再变回一次性买断；或单选做对了，多选却配上「AWS 代写代码」，漏掉 CapEx→OpEx。 11/24 模拟 Q1 已过，Q35 你选 B、D，应为 A、D；11/21 模拟 Q1 选错。 11/24 多选回潮 重点题型 计费与支柱">
+  <div class="kicker">计费与支柱</div>
+  <h3>六项优势与 CapEx→OpEx</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag danger">11/24 多选回潮</span> <span class="tag focus">重点题型</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>上云的核心经济变化之一，是把一次性资本支出（买设备，CapEx）转成按使用付费的运营支出（OpEx），也就是用随用量变化的支出替代预先投入的固定支出。这也是官方六项优势之一；几分钟内走向全球同样在清单上。「必须先预付三年才能使用任何一项 AWS 服务」「AWS 会替客户编写并维护全部业务应用程序代码」都不是官方优势。多选须全对才得分：先划掉一眼假的干扰项，再对官方清单。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把运营费用理解成再变回一次性买断；或单选做对了，多选却配上「AWS 代写代码」，漏掉 CapEx→OpEx。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/24 模拟 Q1 已过，Q35 你选 B、D，应为 A、D；11/21 模拟 Q1 选错。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/48-six-advantages.jpg" alt="官方六项优势里包含 CapEx 转 OpEx 和几分钟内走向全球，AWS 代写代码和必须预付三年都不是官方优势" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">多选先划掉「必须预付三年」和「AWS 代写代码」，再对官方六项优势清单。</figcaption>
+  </figure>
+  <figure class="scenario">
+    <img src="img/scenarios/36-capex-opex.jpg" alt="上云把资本支出转成运营支出" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">上云是把一次性买设备的资本支出（CapEx）转成按使用付费的运营支出（OpEx），不是再变回一次性买断。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html" target="_blank" rel="noopener">云计算的六项优势</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计费与支柱" data-search="Budgets、Cost Explorer 与定价计算器 已产生的费用要设阈值，并在接近或超过时通知，用 AWS Budgets。查看历史花费趋势用 Cost Explorer。还没有实际账单、先估算上云后大约每月花多少，用 AWS Pricing Calculator。 把通知当成 Cost Explorer 的预测，或把上线前估算当成预算告警。 归档里 Budgets 与 Cost Explorer 易混；模拟中也作为考点出现过。 已对过，三者要能对调 计费与支柱">
+  <div class="kicker">计费与支柱</div>
+  <h3>Budgets、Cost Explorer 与定价计算器</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">已对过，三者要能对调</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>已产生的费用要设阈值，并在接近或超过时通知，用 AWS Budgets。查看历史花费趋势用 Cost Explorer。还没有实际账单、先估算上云后大约每月花多少，用 AWS Pricing Calculator。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把通知当成 Cost Explorer 的预测，或把上线前估算当成预算告警。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>归档里 Budgets 与 Cost Explorer 易混；模拟中也作为考点出现过。</div></div>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html" target="_blank" rel="noopener">AWS Budgets</a>
+    <a href="https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html" target="_blank" rel="noopener">AWS Cost Explorer</a>
+    <a href="https://docs.aws.amazon.com/pricing-calculator/latest/userguide/what-is-pricing-calculator.html" target="_blank" rel="noopener">AWS Pricing Calculator</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计费与支柱" data-search="支持计划响应时间 业务关键系统宕机要 15 分钟响应，是 Enterprise 支持计划。Business 对生产系统宕机的目标响应时间约为 1 小时，并提供全天候技术支持。Developer 提供工作时间的技术支持，工单从这里开始；Basic 没有这类技术支持案例。不要把 15 分钟落在 Business 上，也不要把 Developer 当成 Basic。 把 15 分钟选成 Business；或把 Developer 选成 Basic。 11/19 把 15 分钟选成 Business；11/14 把 Developer 选成 Basic。 15 分钟仍错过 计费与支柱">
+  <div class="kicker">计费与支柱</div>
+  <h3>支持计划响应时间</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag warn">15 分钟仍错过</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>业务关键系统宕机要 15 分钟响应，是 Enterprise 支持计划。Business 对生产系统宕机的目标响应时间约为 1 小时，并提供全天候技术支持。Developer 提供工作时间的技术支持，工单从这里开始；Basic 没有这类技术支持案例。不要把 15 分钟落在 Business 上，也不要把 Developer 当成 Basic。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把 15 分钟选成 Business；或把 Developer 选成 Basic。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>11/19 把 15 分钟选成 Business；11/14 把 Developer 选成 Basic。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/31-support-plans.jpg" alt="15 分钟业务关键响应是 Enterprise，不是 Business" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">业务关键系统宕机要 15 分钟响应，是 Enterprise；Business 对生产宕机约 1 小时。不要把 15 分钟落在 Business 上。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://aws.amazon.com/premiumsupport/plans/" target="_blank" rel="noopener">AWS 支持计划</a>
+  </div>
+</article>
+<article class="card bank-item" data-cat="计费与支柱" data-search="可靠性与成本优化支柱 多可用区、故障可恢复属于可靠性（Reliability）支柱，不是运维卓越（Operational Excellence），也不是可持续性（Sustainability）。关掉闲置资源、减少浪费属于成本优化（Cost Optimization）。 把跨可用区当成运维卓越，或把关闲置当成可靠性。 Domain 1 和可靠性加练把跨 AZ 当成运维卓越；11/9 把关闲置当成 Reliability。 复盘已对过，防回潮 计费与支柱">
+  <div class="kicker">计费与支柱</div>
+  <h3>可靠性与成本优化支柱</h3>
+  <div class="bank-prop"><div class="k">状态</div><div><span class="tag ok">复盘已对过，防回潮</span></div></div>
+  <div class="bank-prop"><div class="k">机制</div><div>多可用区、故障可恢复属于可靠性（Reliability）支柱，不是运维卓越（Operational Excellence），也不是可持续性（Sustainability）。关掉闲置资源、减少浪费属于成本优化（Cost Optimization）。</div></div>
+  <div class="bank-prop"><div class="k">易混成</div><div>把跨可用区当成运维卓越，或把关闲置当成可靠性。</div></div>
+  <div class="bank-prop"><div class="k">出现在</div><div>Domain 1 和可靠性加练把跨 AZ 当成运维卓越；11/9 把关闲置当成 Reliability。</div></div>
+  <figure class="scenario">
+    <img src="img/scenarios/24-reliability-multiaz.jpg" alt="多可用区主要是可靠性，不是性能效率" width="1280" height="720" loading="lazy" decoding="async"/>
+    <figcaption class="cap">多可用区、故障可恢复属于可靠性支柱，不是运维卓越或性能效率；关掉闲置资源才是成本优化。</figcaption>
+  </figure>
+  <div class="bank-links">
+    <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html" target="_blank" rel="noopener">可靠性支柱</a>
+    <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html" target="_blank" rel="noopener">成本优化支柱</a>
+    <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/operational-excellence.html" target="_blank" rel="noopener">运维卓越支柱</a>
+  </div>
+</article>
+</section>
+
+<section id="koujue">
+<h2>五块口诀</h2>
+<div class="row"><div class="t">存储</div><div class="d">对象柜 S3 · 单机盘 EBS · 共享盘 EFS · 冷仓 Glacier · 临时盘 Instance Store</div></div>
+<div class="row"><div class="t">网络</div><div class="d">公有大门 IGW · 私有单向 NAT · 边缘小卖部 CloudFront · 任播进入 Global Accelerator · 门牌 Route 53</div></div>
+<div class="row"><div class="t">安全</div><div class="d">钥匙 IAM · 门洞 安全组 · 子网拒绝 网络 ACL · 加密 SSE / KMS · 根用户先开 MFA</div></div>
+<div class="row"><div class="t">运维</div><div class="d">仪表盘 CloudWatch · 录像 CloudTrail · 台账 Config · 保安 GuardDuty · 漏洞 Inspector · 敏感数据 Macie</div></div>
+<div class="row"><div class="t">计算价钱</div><div class="d">跑腿 Lambda · 养车 EC2 · 拼车 Spot · 承诺折扣 RI/SP · 工单从 Developer 起 · 15 分钟是 Enterprise · 关闲置=Cost · 故障恢复=Reliability</div></div>
+</section>
+
+<p class="foot"><a href="#top">回到顶部</a></p>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+<script>
+(function () {
+  var q = document.getElementById("bank-q");
+  var filters = document.getElementById("bank-filters");
+  var items = Array.prototype.slice.call(document.querySelectorAll(".bank-item"));
+  var cats = Array.prototype.slice.call(document.querySelectorAll(".bank-cat"));
+  var koujue = document.getElementById("koujue");
+  var count = document.getElementById("bank-count");
+  var cat = "全部";
+  var total = items.length;
+
+  function apply() {
+    var key = (q.value || "").trim().toLowerCase();
+    var n = 0;
+    items.forEach(function (el) {
+      if (cat === "口诀") {
+        el.hidden = true;
+        return;
+      }
+      if (cat !== "全部" && el.getAttribute("data-cat") !== cat) {
+        el.hidden = true;
+        return;
+      }
+      var blob = (el.getAttribute("data-search") || "").toLowerCase();
+      var ok = !key || blob.indexOf(key) !== -1;
+      el.hidden = !ok;
+      if (ok) n++;
+    });
+    cats.forEach(function (sec) {
+      if (cat === "口诀") {
+        sec.hidden = true;
+        return;
+      }
+      if (cat !== "全部" && sec.getAttribute("data-cat-section") !== cat) {
+        sec.hidden = true;
+        return;
+      }
+      var any = false;
+      var kids = sec.querySelectorAll(".bank-item");
+      for (var i = 0; i < kids.length; i++) {
+        if (!kids[i].hidden) { any = true; break; }
+      }
+      sec.hidden = !any;
+    });
+    if (koujue) {
+      koujue.hidden = !(cat === "口诀" || (cat === "全部" && key === ""));
+    }
+    if (count) {
+      if (cat === "口诀") {
+        count.textContent = "五块口诀。";
+      } else if (n > 0) {
+        count.textContent = "当前显示 " + n + " 条，共 " + total + " 条。";
+      } else {
+        count.textContent = "没有匹配的条目。";
+      }
+    }
+  }
+
+  filters.addEventListener("click", function (e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    cat = btn.getAttribute("data-cat");
+    Array.prototype.forEach.call(filters.querySelectorAll("button"), function (b) {
+      b.classList.toggle("active", b === btn);
+    });
+    apply();
+  });
+  q.addEventListener("input", apply);
+})();
+</script>
+</body>
+</html>

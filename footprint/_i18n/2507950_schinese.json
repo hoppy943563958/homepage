@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "appid": 2507950,
+    "language": "schinese",
+    "count": 53,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "30001",
+      "name": "顶级特工",
+      "description": "游戏内烽火地带模式达到满级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30002",
+      "name": "资深特勤",
+      "description": "游戏内烽火地带模式达到30级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30003",
+      "name": "战场指挥官",
+      "description": "游戏内全面战场模式达到满级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30004",
+      "name": "久战尖兵",
+      "description": "游戏内全面战场模式达到25级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30006",
+      "name": "一颗永流传",
+      "description": "烽火地带模式撤离时带出非洲之星1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30007",
+      "name": "军事爱好者",
+      "description": "烽火地带模式撤离时带出主战坦克模型1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30008",
+      "name": "机械心肺",
+      "description": "烽火地带模式撤离时带出复苏呼吸机1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30009",
+      "name": "物理黑客",
+      "description": "烽火地带模式撤离时带出绝密服务器1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30010",
+      "name": "次世代材料",
+      "description": "烽火地带模式撤离时带出强化碳纤维板1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30011",
+      "name": "精确探测",
+      "description": "烽火地带模式撤离时带出便携军用雷达1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30012",
+      "name": "多核处理",
+      "description": "烽火地带模式撤离时带出曼德尔超算单元1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30013",
+      "name": "科技化保姆",
+      "description": "烽火地带模式撤离时带出扫拖一体机器人1次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30014",
+      "name": "我的地盘",
+      "description": "烽火地带模式单局内击败8名敌方干员",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30015",
+      "name": "砖厂老板",
+      "description": "烽火地带模式成功破译曼德尔砖一次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30016",
+      "name": "酒店转让通知",
+      "description": "烽火地带模式累计击败雷斯5次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30017",
+      "name": "楼中恶鬼",
+      "description": "烽火地带模式累计击败赛伊德5次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30018",
+      "name": "狙谁呢",
+      "description": "烽火地带模式累计击败德穆兰5次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30019",
+      "name": "海纳百川",
+      "description": "烽火地带模式特勤处仓库升至满级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30021",
+      "name": "首战告捷",
+      "description": "全面战场模式取得一局胜利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30022",
+      "name": "开罐仙人",
+      "description": "全面战场模式单局摧毁载具3辆以上",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30023",
+      "name": "再救一个！",
+      "description": "全面战场模式单局救助75人以上",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30024",
+      "name": "人形杀器",
+      "description": "全面战场模式单局击杀120人以上",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30025",
+      "name": "焊武帝",
+      "description": "全面战场模式单局维修得分超过1000分",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30026",
+      "name": "狙神",
+      "description": "全面战场模式在400米外击杀1人",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30027",
+      "name": "核爆",
+      "description": "全面战场模式单局使用制导导弹得分超过4000分",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30028",
+      "name": "开颅医生",
+      "description": "全面战场模式单局内爆头击杀25人",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30029",
+      "name": "无限制开火",
+      "description": "全面战场模式单局内弹药箱为队友补充40次弹药",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30030",
+      "name": "紧急换弹",
+      "description": "全面战场模式单局内使用手枪击杀30人",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30031",
+      "name": "看烟花咯",
+      "description": "全面战场模式累计摧毁载具500辆",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30032",
+      "name": "战地天使",
+      "description": "全面战场模式累计救人5000次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30033",
+      "name": "屠夫",
+      "description": "全面战场模式累计击杀10000人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30034",
+      "name": "战场全马",
+      "description": "全面战场模式累计移动42.195公里",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30035",
+      "name": "战场半马",
+      "description": "全面战场模式累计移动21.97公里",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30036",
+      "name": "头骨收集者",
+      "description": "全面战场模式累计爆头击杀1000人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30037",
+      "name": "以眼还眼",
+      "description": "全面战场模式累计一雪前耻500次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30038",
+      "name": "红狼-烽火地带",
+      "description": "使用红狼在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30039",
+      "name": "红狼-全面战场",
+      "description": "使用红狼在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30040",
+      "name": "威龙-烽火地带",
+      "description": "使用威龙在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30041",
+      "name": "威龙-全面战场",
+      "description": "使用威龙在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30042",
+      "name": "蜂医-烽火地带",
+      "description": "使用蜂医在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30043",
+      "name": "蜂医-全面战场",
+      "description": "使用蜂医在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30044",
+      "name": "蛊-烽火地带",
+      "description": "使用蛊在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30045",
+      "name": "蛊-全面战场",
+      "description": "使用蛊在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30046",
+      "name": "牧羊人-烽火地带",
+      "description": "使用牧羊人在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30047",
+      "name": "牧羊人-全面战场",
+      "description": "使用牧羊人在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30048",
+      "name": "乌鲁鲁-烽火地带",
+      "description": "使用乌鲁鲁在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30049",
+      "name": "乌鲁鲁-全面战场",
+      "description": "使用乌鲁鲁在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30050",
+      "name": "露娜-烽火地带",
+      "description": "使用露娜在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30051",
+      "name": "露娜-全面战场",
+      "description": "使用露娜在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30052",
+      "name": "骇爪-烽火地带",
+      "description": "使用骇爪在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30053",
+      "name": "骇爪-全面战场",
+      "description": "使用骇爪在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30054",
+      "name": "深蓝-烽火地带",
+      "description": "使用深蓝在烽火地带累计造成伤害100000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30055",
+      "name": "深蓝-全面战场",
+      "description": "使用深蓝在全面战场累计造成伤害200000点",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

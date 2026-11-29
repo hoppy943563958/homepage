@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "appid": 3595230,
+    "language": "english",
+    "count": 24,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "acrappywaytodie",
+      "name": "A Crappy Way to Die",
+      "description": "Kill the enemy in the porta-potty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "backpackguy",
+      "name": "Backpack Guy",
+      "description": "Kill gassed or blinded enemies using a Molotov, Semtex and Frag in 'Prison Break'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "crocodile",
+      "name": "Crocodile",
+      "description": "Shoot three enemies while underwater in 'Wetwork'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "daredevil",
+      "name": "Daredevil",
+      "description": "While affected by one Flashbang, kill two enemies in the Campaign or in Co-op.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "gentlemanthief",
+      "name": "Gentleman Thief",
+      "description": "Open three safes in the Campaign.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ghostintraining",
+      "name": "Ghost-in-Training",
+      "description": "Reach the penthouse in 'El Sin Nombre' without killing anyone or triggering the alarm.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "mustbewind",
+      "name": "Must be Wind",
+      "description": "Rescue the hostages in 'Countdown' without the enemies firing their weapons.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "nessy",
+      "name": "Nessie",
+      "description": "Reach the barge without being seen in 'Wetwork'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "nobodywasthere",
+      "name": "Nobody was There",
+      "description": "Never trigger the alarm in 'Recon by Fire'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "noshootwounded",
+      "name": "Gunless",
+      "description": "Finish 'Alone' without firing a gun.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "notimetolose",
+      "name": "No time to lose",
+      "description": "Complete the CCTV sequence in four minutes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "onehijack",
+      "name": "Keeping this One",
+      "description": "Reach Price using the first vehicle you hijack.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "practicemakesperfect",
+      "name": "Practice makes Perfect",
+      "description": "Shoot all the targets in the training area in 'Ghost Team'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "spfinish",
+      "name": "Time for Pints",
+      "description": "Finish the Campaign on any difficulty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "testdrive",
+      "name": "Test Drive",
+      "description": "Drive five vehicle types in 'Violence and Timing'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "thefloorislava",
+      "name": "Don’t touch the deck!",
+      "description": "In 'Dark Water' advance 90 meters towards the front of the ship without touching the deck.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "vetfinish",
+      "name": "Cutting heads off Snakes",
+      "description": "Finish all Campaign missions on Veteran or Realism difficulty.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "wallofduty",
+      "name": "Wall of Duty",
+      "description": "Kill three Enemies with the Riot Shield in the Campaign or in Co-op.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "fullsse",
+      "name": "Full SSE",
+      "description": "Find 20 intel fragments in Co-op.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "noalarmbadsit",
+      "name": "Going Dark",
+      "description": "Complete 'Low Profile' without triggering any Alarms.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "onestarcp",
+      "name": "Only the Beginning",
+      "description": "Earn at least one Star in Co-op.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "threestarbadsit",
+      "name": "Night Fight",
+      "description": "Earn three Stars in 'Low Profile'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "threestarobservatory",
+      "name": "Kings of the Mountain",
+      "description": "Earn three Stars in 'Defender: Mt. Zaya'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "threestarvehesc",
+      "name": "Hellride",
+      "description": "Earn three Stars in 'Denied Area'.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

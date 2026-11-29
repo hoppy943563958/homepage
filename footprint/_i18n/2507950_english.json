@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "appid": 2507950,
+    "language": "english",
+    "count": 53,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "30001",
+      "name": "Top Agent",
+      "description": "Reach max Operations level.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30002",
+      "name": "Veteran Operator",
+      "description": "Reach Operations Lv.30.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30003",
+      "name": "Field Marshal ",
+      "description": "Reach max Warfare level.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30004",
+      "name": "Field Vanguard",
+      "description": "Reach Warfare Lv.25.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30006",
+      "name": "Everlasting Heart",
+      "description": "Extract with 1 Heart of Africa from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30007",
+      "name": "Military Enthusiast",
+      "description": "Extract with 1 Battle Tank Model from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30008",
+      "name": "Mechanical Cardio",
+      "description": "Extract with 1 Medical Ventilator from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30009",
+      "name": "Physical Hacker",
+      "description": "Extract with 1 Top Secret Server from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30010",
+      "name": "Next-Gen Material",
+      "description": "Extract with 1 Reinforced Carbon Fiberboard from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30011",
+      "name": "Precise Detection",
+      "description": "Extract with 1 Portable Military Radar from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30012",
+      "name": "Multi-Core Processing",
+      "description": "Extract with 1 MandelBrick Supercomputing Unit from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30013",
+      "name": "Cleaner Bot",
+      "description": "Extract with 1 Robot Cleaner from Operations.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30014",
+      "name": "My Turf",
+      "description": "Kill 8 enemy operators in an Operations match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30015",
+      "name": "Brickyard Supervisor",
+      "description": "Decode 1 MandelBrick in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30016",
+      "name": "Hotel Ownership Transfer Notice",
+      "description": "Kill Reis 5 times in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30017",
+      "name": "Ghost in the Halls",
+      "description": "Kill Saeed 5 times in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30018",
+      "name": "On the Scope",
+      "description": "Kill Desmoulins 5 times in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30019",
+      "name": "Ultimate Stash",
+      "description": "Upgrade the Black Site Stash to max level in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30021",
+      "name": "First Victory",
+      "description": "Win 1 Warfare match.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30022",
+      "name": "Tank Terminator",
+      "description": "Destroy more than 3 vehicles in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30023",
+      "name": "Rescue More!",
+      "description": "Rescue more than 75 allies in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30024",
+      "name": "Killing Machine",
+      "description": "Kill more than 120 enemies in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30025",
+      "name": "Welding Warlord",
+      "description": "Score more than 1,000 from repair in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30026",
+      "name": "Ace Sniper",
+      "description": "Kill 1 enemy from beyond 400m in Warfare.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30027",
+      "name": "Nuclear Strike",
+      "description": "Score more than 4,000 using Guided Missile in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30028",
+      "name": "Headshot Expert",
+      "description": "Make 25 headshot kills in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30029",
+      "name": "Endless Barrage",
+      "description": "Resupply squadmates 40 times via Ammo Crate in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30030",
+      "name": "Pistol Cleaner",
+      "description": "Kill 30 enemies using a pistol in a Warfare match.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30031",
+      "name": "Heavy Barrage",
+      "description": "Destroy 500 vehicles in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30032",
+      "name": "Battlefield Angel",
+      "description": "Rescue 5,000 allies in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30033",
+      "name": "The Butcher",
+      "description": "Kill 10,000 enemies in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30034",
+      "name": "Field Marathon",
+      "description": "Move 42.195km in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30035",
+      "name": "Field Half-Marathon",
+      "description": "Move 21.97km in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30036",
+      "name": "Bone Collector",
+      "description": "Make 1,000 headshot kills in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30037",
+      "name": "An Eye for an Eye",
+      "description": "Revenge 500 times in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30038",
+      "name": "D-wolf - Operations",
+      "description": "Deal 100,000 damage as D-wolf in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30039",
+      "name": "D-wolf - Warfare",
+      "description": "Deal 200,000 damage as D-wolf in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30040",
+      "name": "Vyron - Operations",
+      "description": "Deal 100,000 damage as Vyron in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30041",
+      "name": "Vyron - Warfare",
+      "description": "Deal 200,000 damage as Vyron in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30042",
+      "name": "Stinger - Operations",
+      "description": "Deal 100,000 damage as Stinger in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30043",
+      "name": "Stinger - Warfare",
+      "description": "Deal 200,000 damage as Stinger in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30044",
+      "name": "Toxik - Operations",
+      "description": "Deal 100,000 damage as Toxik in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30045",
+      "name": "Toxik - Warfare",
+      "description": "Deal 200,000 damage as Toxik in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30046",
+      "name": "Shepherd - Operations",
+      "description": "Deal 100,000 damage as Shepherd in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30047",
+      "name": "Shepherd - Warfare",
+      "description": "Deal 200,000 damage as Shepherd in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30048",
+      "name": "Uluru - Operations",
+      "description": "Deal 100,000 damage as Uluru in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30049",
+      "name": "Uluru - Warfare",
+      "description": "Deal 200,000 damage as Uluru in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30050",
+      "name": "Luna - Operations",
+      "description": "Deal 100,000 damage as Luna in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30051",
+      "name": "Luna - Warfare",
+      "description": "Deal 200,000 damage as Luna in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30052",
+      "name": "Hackclaw - Operations",
+      "description": "Deal 100,000 damage as Hackclaw in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30053",
+      "name": "Hackclaw - Warfare",
+      "description": "Deal 200,000 damage as Hackclaw in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30054",
+      "name": "Sineva - Operations",
+      "description": "Deal 100,000 damage as Sineva in Operations.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30055",
+      "name": "Sineva - Warfare",
+      "description": "Deal 200,000 damage as Sineva in Warfare.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

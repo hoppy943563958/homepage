@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "appid": 952060,
+    "language": "english",
+    "count": 32,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_1",
+      "name": "First Escape",
+      "description": "Escape from Jill's apartment building.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_2",
+      "name": "Somebody to Lean On",
+      "description": "Escape from uptown Raccoon City.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_3",
+      "name": "Escape from the City",
+      "description": "Make it out of downtown Raccoon City.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_4",
+      "name": "I Don't Feel So Good",
+      "description": "Leave the clock tower plaza.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_5",
+      "name": "Dominator",
+      "description": "Complete the game on \"Inferno.\"",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_6",
+      "name": "Basic Chemistry",
+      "description": "Craft an item.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_7",
+      "name": "Gunsmith",
+      "description": "Improve a weapon.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_8",
+      "name": "Get Organized",
+      "description": "Expand your inventory.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_9",
+      "name": "Nemesis Down",
+      "description": "Cause Nemesis to relinquish an item.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_10",
+      "name": "Nemesis Down?",
+      "description": "Defeat Nemesis on the rooftop.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_11",
+      "name": "Power Stones",
+      "description": "Place all jewels in the clock tower monument.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_12",
+      "name": "The Carlos Express",
+      "description": "Leave R.P.D.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_13",
+      "name": "An Unfortunate End",
+      "description": "Defeat zombie Brad.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_14",
+      "name": "Jill Valentine",
+      "description": "Complete the game with an S rank on \"Inferno.\"",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_15",
+      "name": "I Need a Hero",
+      "description": "Withstand the zombie siege.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_16",
+      "name": "The Pursuer",
+      "description": "Follow Nicholai deeper underground.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_17",
+      "name": "Electric Slide",
+      "description": "Gather all the fuses in the warehouse within 5 minutes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_18",
+      "name": "Nemesis Down!?",
+      "description": "Defeat Stage 2 Nemesis.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_19",
+      "name": "Nemesis Down!!!",
+      "description": "Defeat Stage 3 Nemesis.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_20",
+      "name": "Hello, Charlie!",
+      "description": "Destroy a Charlie Doll.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_21",
+      "name": "Two For One Deal",
+      "description": "Defeat two enemies with a single shot.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_22",
+      "name": "Bookworm",
+      "description": "Read all story files.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_23",
+      "name": "Goodbye, Charlie!",
+      "description": "Destroy all Charlie dolls.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_24",
+      "name": "Kendo's Armory",
+      "description": "Collect all weapons in the campaign.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_25",
+      "name": "RE: Master of Unlocking",
+      "description": "Unlock all safes, lockers, strongboxes, and pickable locks.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_26",
+      "name": "Survivor",
+      "description": "Complete the game on \"Standard\" or higher.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_27",
+      "name": "Veteran",
+      "description": "Complete the game on \"Hardcore\" or higher.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_28",
+      "name": "Conqueror",
+      "description": "Complete the game on \"Nightmare\" or higher.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_29",
+      "name": "Sensational Work!",
+      "description": "Complete the game with an S rank.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_30",
+      "name": "Minimalist",
+      "description": "Complete the game without opening the item box.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_31",
+      "name": "I Might Need These Later!",
+      "description": "Complete the game using 1 or fewer recovery items.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_32",
+      "name": "Sprinter",
+      "description": "Complete the game in under 2 hours of play time.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

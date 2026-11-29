@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/16）</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html" class="active">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/16）</h1>
+  <p>先过对照，再做滚动 30 题，成绩 27/30。先不要往下翻「对答案」，把这 3 道错题再口答一遍，再说出为什么。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">今日成绩</div><div class="v">27/30</div></div>
+  <div class="metric"><div class="k">要过的错题</div><div class="v">3 道</div></div>
+  <div class="metric"><div class="k">建议用时</div><div class="v">10–15 分钟</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 8 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">怎么过这 3 道</div>
+  只点对字母还不够，要能说出机制。选对但先说不出、或只写「记忆 / 排除 / 由题意得」的点，也要用自己的话再讲一遍。
+</div>
+<p><a href="today-1115.html" style="color:var(--accent)">查看 11/15 复习归档（21/30）</a> · <a href="today-1114.html" style="color:var(--accent)">查看 11/14 复习归档（13/20）</a></p>
+
+<h2>今晚对照里钉住的句子</h2>
+<div class="row"><div class="t">Route 53 ↔ Direct Connect</div><div class="d">Route 53 解析域名，把名字翻成 IP；Direct Connect 是不走公网的物理专线。两者不是一回事。</div></div>
+<div class="row"><div class="t">IGW ↔ NAT</div><div class="d">有公网 IP、要双向进出，用 Internet Gateway；没有公网 IP、只出不进，用 NAT。</div></div>
+<div class="row"><div class="t">443 开了仍是 HTTP</div><div class="d">安全组开 443 只是把门洞打开；没装受信任证书，站点仍是 HTTP。开端口不等于已经加密。</div></div>
+<div class="row"><div class="t">RDS Multi-AZ 端点</div><div class="d">故障转移后要重新连，但连接地址不用改，名称记录会自己指到新的主库。</div></div>
+<div class="row"><div class="t">EFS ↔ EBS</div><div class="d">跨可用区、多台同时挂同一份文件用 EFS；EBS 主要是单机块盘。</div></div>
+<div class="row"><div class="t">五个门牌</div><div class="d">排队是 SQS；合规报告是 Artifact；指标和报警是 CloudWatch；带宽不够搬海量数据是 Snow；用模板重复建资源是 CloudFormation。</div></div>
+
+<h2>先自测（先别往后翻）</h2>
+<div class="card"><div><span class="qnum">Q9</span>顾客下单很快，后厨处理较慢。希望订单先存起来，后厨按自己的速度取单，两边不必同时在线。应使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS Artifact</li><li>B. Amazon Route 53</li><li>C. Amazon SQS</li><li>D. Amazon Macie</li></ol></div>
+<div class="card"><div><span class="qnum">Q20</span>把网站的计算实例放到同一 AWS 区域里的多个可用区。这主要是为了提升 Well-Architected 中的哪一项？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 运维卓越（Operational Excellence）</li><li>B. 可靠性（Reliability）</li><li>C. 成本优化（Cost Optimization）</li><li>D. 性能效率（Performance Efficiency）</li></ol></div>
+<div class="card"><div><span class="qnum">Q29</span>有一批可中断的图片处理任务，希望尽量压低计算费用，任务被打断后可以重跑。通常应优先考虑哪种 EC2 购买选项？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 按需实例（On-Demand），因为可中断的任务只能用按需</li><li>B. 竞价实例（Spot），它使用空闲容量，更便宜但可能被收回</li><li>C. 专属主机（Dedicated Hosts），因为它一定是最便宜的选项</li><li>D. 预留实例，因为所有短时批处理都必须先承诺一年</li></ol></div>
+
+<h2>对答案</h2>
+<div class="card">
+  <div><span class="qnum">Q9</span>顾客下单很快，后厨处理较慢。希望订单先存起来，后厨按自己的速度取单，两边不必同时在线。应使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>把排队当成了缓存，选成了 Macie。</p>
+  <p><strong>下次看什么：</strong>先存单、后厨按自己的速度取，是消息队列 SQS。Macie 发现敏感数据；Artifact 下载合规报告；Route 53 解析域名。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q20</span>把网站的计算实例放到同一 AWS 区域里的多个可用区。这主要是为了提升 Well-Architected 中的哪一项？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把多可用区当成了性能效率。这是回潮：11/14 已经选对过。</p>
+  <p><strong>下次看什么：</strong>一个可用区出事、另一个还能继续，是可靠性。性能效率说的是用合适的资源把活干快，不是跨可用区容灾。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q29</span>有一批可中断的图片处理任务，希望尽量压低计算费用，任务被打断后可以重跑。通常应优先考虑哪种 EC2 购买选项？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把可中断、可重跑、要压费用的任务选成了按需。</p>
+  <p><strong>下次看什么：</strong>这类任务优先用 Spot：用空闲容量更便宜，但可能被收回。按需更贵；专属主机不是最便宜；预留要先承诺。</p>
+</div>
+
+<div class="callout ok">
+  <div class="lead">今天选对、但理由还不稳的点</div>
+  Block Public Access（会盖过公开授权，S3 不靠安全组）、安全组有状态且作用在网卡 / 网络 ACL 无状态且作用在子网、办公室先加密走公网用 Site-to-Site VPN（专线才是 Direct Connect）、WAF 挡 SQL 注入和跨站脚本、Config 是台账并按规则检查合规、限制谁读 S3 用 IAM 或存储桶策略（不是生成临时凭证）、合并账单是把多账户用量加在一起（不是再签一份新承诺）。下次不仅要选对，还要能先说出机制。
+</div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

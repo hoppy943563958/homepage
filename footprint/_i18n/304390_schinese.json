@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "appid": 304390,
+    "language": "schinese",
+    "count": 60,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "ForHonor_Ach_1",
+      "name": "不名誉除籍",
+      "description": "完成骑士章节。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_2",
+      "name": "为战利品努力",
+      "description": "完成维京人章节。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_3",
+      "name": "你若期盼和平，为战争做准备",
+      "description": "完成武士章节。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_4",
+      "name": "欢迎来到黑石军团",
+      "description": "完成任务 1。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_5",
+      "name": "流氓",
+      "description": "在剧情模式的所有任务中取得 100% 的可破坏对象。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_6",
+      "name": "学问大师",
+      "description": "在剧情模式的所有任务中取得 100% 的可查看对象。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_7",
+      "name": "一般成就",
+      "description": "以普通难度完成剧情模式。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_8",
+      "name": "杰出成就",
+      "description": "以困难难度完成剧情模式。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_9",
+      "name": "卓越成就",
+      "description": "以拟真难度完成剧情模式。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_10",
+      "name": "战役开端",
+      "description": "在剧情模式中提升至等级 10。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_11",
+      "name": "战役期间",
+      "description": "在剧情模式中提升至等级 20。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_12",
+      "name": "战役结束",
+      "description": "在剧情模式中提升至最高等级 30。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_13",
+      "name": "把大家都找回来了",
+      "description": "招募 4 位同一阵营的英雄。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_14",
+      "name": "受封骑士",
+      "description": "让骑士阵营的其中一位英雄达到名声等级 1。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_15",
+      "name": "印象深刻",
+      "description": "让武士阵营的其中一位英雄达到名声等级 1。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_16",
+      "name": "久仰大名",
+      "description": "让维京人阵营的其中一位英雄达到名声等级 1。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_17",
+      "name": "传奇英雄",
+      "description": "让任一英雄达到名声等级 5。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_18",
+      "name": "漫漫长落",
+      "description": "将 50 位敌人从突出边缘丢下致死。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_19",
+      "name": "任何东西都能是武器",
+      "description": "将敌人抛掷进火焰或尖刺 50 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_20",
+      "name": "不公平的战斗",
+      "description": "在 1v2 的 PvP 对战中杀死一名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_21",
+      "name": "抬头注意！",
+      "description": "在 PvP 对战中从上方攻击并杀死 25 位英雄。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_22",
+      "name": "有原则的战士",
+      "description": "不使用任何卑劣击杀就完成 PvP 争权对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_23",
+      "name": "为了荣耀而战吧！",
+      "description": "在 4v4 的 PvP 对战中完成 50 次光荣击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_24",
+      "name": "我来挺你！",
+      "description": "在 4v4 的 PvP 对战中拯救同伴 50 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_25",
+      "name": "你真威猛！",
+      "description": "在 PvP 淘汰或冲突战中达成 5 次 5 连杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_26",
+      "name": "看看这些特长",
+      "description": "在 PvP 争权对战中达到最高声望等级 50 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_27",
+      "name": "复仇滥用者",
+      "description": "启动复仇模式 50 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_28",
+      "name": "这你不能碰",
+      "description": "招架攻击 50 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_29",
+      "name": "杀蝼蚁一般",
+      "description": "杀死 5000 名士兵。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_30",
+      "name": "对决者",
+      "description": "赢得你第一场的 PvP 对决。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_31",
+      "name": "对决大师",
+      "description": "赢得 20 场 PvP 对决。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_32",
+      "name": "乱斗者",
+      "description": "赢得你的第一场 PvP 乱斗对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_33",
+      "name": "乱斗大师",
+      "description": "赢得 20 场 PvP 乱斗对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_34",
+      "name": "争权者",
+      "description": "赢得你的第一场 PvP 争权对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_35",
+      "name": "争权大师",
+      "description": "赢得 20 场 PvP 争权对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_36",
+      "name": "冲突者",
+      "description": "赢得你的第一场 PvP 冲突战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_37",
+      "name": "冲突大师",
+      "description": "赢得 20 场 PvP 冲突战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_38",
+      "name": "淘汰者",
+      "description": "赢得你的第一场 PvP 淘汰对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_39",
+      "name": "淘汰大师",
+      "description": "赢得 20 场 PvP 淘汰对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_40",
+      "name": "顶尖装备",
+      "description": "提升任何稀有的装备至最高等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_41",
+      "name": "有鉴别力的品味",
+      "description": "将你的第一个符号，彩绘图样以及配色装备在任何英雄上。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_42",
+      "name": "用你的方式玩",
+      "description": "在一位英雄身上装备不同的特殊效果，表情动作与处决动作。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_43",
+      "name": "向上提升",
+      "description": "在一位英雄的全部装备栏中装上英雄护具与武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_44",
+      "name": "大变身！",
+      "description": "变更任何一件装备的外观。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_45",
+      "name": "晚礼服",
+      "description": "至少设置默认以外的特长来为英雄更新第二配置。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_46",
+      "name": "你真爱慕虚荣",
+      "description": "为同一阵营的 4 位英雄添加装饰。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_47",
+      "name": "你是个巫师",
+      "description": "为一位英雄设置 4 个非预先设置好的特长。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_48",
+      "name": "哭喊浩劫",
+      "description": "在领地上第一次手动部署部队。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_49",
+      "name": "放出战争走狗",
+      "description": "在诸多领地上手动部署部队 100 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_50",
+      "name": "为了荣耀！",
+      "description": "参与一整个赛季，并在下一个赛季开始时回来查看结果。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_51",
+      "name": "后备军人",
+      "description": "在 5 场不同的战役中手动部署部队。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_52",
+      "name": "现役军人",
+      "description": "在 50 场不同的战斗中手动部署部队。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_53",
+      "name": "好战者",
+      "description": "在敌人领地上手动部署部队 10 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_54",
+      "name": "守护者",
+      "description": "在友军领地上手动部署部队 10 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_55",
+      "name": "攻城学徒",
+      "description": "赢得你的第一场攻城对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_56",
+      "name": "攻城大师",
+      "description": "完成 15 场攻城对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_57",
+      "name": "荣耀任务",
+      "description": "完成你在无限战场模式的第一个任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_58",
+      "name": "连环任务挑战者",
+      "description": "完成 5 个不同稀有度等级的任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_59",
+      "name": "势不可挡的部队",
+      "description": "以任何武林英雄完成 10 场对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ForHonor_Ach_60",
+      "name": "忠诚与正义",
+      "description": "让武林阵营的其中一位英雄达到名声等级 7。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

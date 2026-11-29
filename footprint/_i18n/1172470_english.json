@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "appid": 1172470,
+    "language": "english",
+    "count": 12,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "THE_PLAYER_0",
+      "name": "The Player",
+      "description": "Reach player level 50",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DECKED_OUT_1",
+      "name": "Decked Out",
+      "description": "Equip any 2 legendary equipment items at the same time",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TEAM_PLAYER_2",
+      "name": "Team Player",
+      "description": "Respawn a teammate",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FULLY_KITTED_3",
+      "name": "Fully Kitted",
+      "description": "Equip a fully kitted weapon",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "JUMPMASTER_4",
+      "name": "Jumpmaster",
+      "description": "Be the Jumpmaster 5 times",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WELL_ROUNDED_5",
+      "name": "Well-Rounded",
+      "description": "Deal 5,000 damage with 8 different Legends",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KILL_LEADER_6",
+      "name": "Kill Leader",
+      "description": "Become the Kill Leader",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_OFFENSE_7",
+      "name": "Apex Assault",
+      "description": "Win a game as an assault character",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_DEFENSE_8",
+      "name": "Apex Controller",
+      "description": "Win a game as a controller character",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_SUPPORT_9",
+      "name": "Apex Support",
+      "description": "Win a game as a support character",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_RECON_10",
+      "name": "Apex Recon",
+      "description": "Win a game as a recon character",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "APEX_LEGEND_11",
+      "name": "Apex Legend",
+      "description": "Win a game with 8 different Legends",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

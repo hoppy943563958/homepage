@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "appid": 4108000,
+    "language": "english",
+    "count": 15,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "ACH_01",
+      "name": "Quick draw!",
+      "description": "Kill someone that has already assembled a gun before you in Firearm Factory.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_02",
+      "name": "Mind the gap.",
+      "description": "Survive until there are only 10 tiles left in Stable Footing.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_03",
+      "name": "Catch this!",
+      "description": "Knock someone off by throwing a crate at them in Debris Platforms.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_04",
+      "name": "Will it blend?",
+      "description": "Push 15 people into hacksaws in Lethal Rebound.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_05",
+      "name": "Flourished Memories",
+      "description": "Survive a round until the maximum number of cube segments are removed in Chisel Gauntlet.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_06",
+      "name": "Leg it!",
+      "description": "Reach the end of the minefield without using the sonar.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_07",
+      "name": "Stairmaster",
+      "description": "Take 50 correct steps in a row in Wrong Way.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_08",
+      "name": "Full Pack",
+      "description": "Smoke a total of 20 cigarettes.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_09",
+      "name": "About those TPS reports.",
+      "description": "Infect someone in under 3 seconds after getting the syringe in Inside Job.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_10",
+      "name": "This is my hole.",
+      "description": "Win by taking the last nook in Tunnel Hazard.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_11",
+      "name": "BOOM HEADSHOT!",
+      "description": "Land a headshot in Duck Hunt.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_12",
+      "name": "Gluttony",
+      "description": "Finish eating your meal in under 20 seconds in Table Manners.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_13",
+      "name": "Dodge this!",
+      "description": "Throw the device with under 1 second left on its timer in Spinebreaker.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_14",
+      "name": "Mine. All mine!",
+      "description": "Have 4 crates in your deposit area in Forklift Certified.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH_15",
+      "name": "Just another day at the job.",
+      "description": "Win a round with 100% accuracy in the Filter.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

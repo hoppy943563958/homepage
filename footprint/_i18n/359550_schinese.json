@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "appid": 359550,
+    "language": "schinese",
+    "count": 48,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "RB6X_Ach_1",
+      "name": "重温往日",
+      "description": "多人快速对战/排名战期间，使用开拓者进攻干员参加10回合游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_2",
+      "name": "防御一流",
+      "description": "多人快速对战/排名战期间，使用开拓者防守干员参加10回合游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_3",
+      "name": "老派风格",
+      "description": "多人快速对战/排名战期间，使用一个开拓者组织的所有特勤干员参加10回合游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_4",
+      "name": "全员就位",
+      "description": "多人快速对战或排名战期间，使用各个开拓者特勤干员参加10回合游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_5",
+      "name": "样样皆通",
+      "description": "使用每个开拓者特勤干员参加多人快速对战/排名战，并分别赢得1个回合胜利。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_6",
+      "name": "登峰造极",
+      "description": "等级达到50。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_7",
+      "name": "设计大师",
+      "description": "自定义一件武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_8",
+      "name": "积攒有道",
+      "description": "积攒5000点声望值。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_9",
+      "name": "杀戒初开",
+      "description": "多人快速对战/排名战期间，完成100次击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_10",
+      "name": "时装周",
+      "description": "30件武器使用涂装。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_11",
+      "name": "祸从天降",
+      "description": "多人快速对战/排名战期间，使用爆破炸药摧毁一处地板。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_12",
+      "name": "破窗而入！",
+      "description": "多人快速对战/排名战期间，利用绳降，撞碎一扇窗户，进入建筑。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_13",
+      "name": "要塞",
+      "description": "多人快速对战/排名战期间，加固两面可破坏墙体。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_14",
+      "name": "拒绝上镜",
+      "description": "以进攻方身份破坏10个摄像头。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_15",
+      "name": "崩沙卡拉卡",
+      "description": "多人快速对战/排名战期间，赢得10局炸弹对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_16",
+      "name": "固若金汤",
+      "description": "多人快速对战/排名战期间，以防守方身份赢得100回合胜利。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_17",
+      "name": "拉开序幕……",
+      "description": "多人快速对战/排名战期间，完成10局对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_18",
+      "name": "开颅手术",
+      "description": "多人快速对战/排名战期间，完成50次爆头。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_19",
+      "name": "速战速决",
+      "description": "多人快速对战/排名战期间，在2分钟之内赢得1个回合。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_20",
+      "name": "环球旅行家",
+      "description": "在10张不同地图上游玩10场多人对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_21",
+      "name": "两眼抓瞎",
+      "description": "多人快速对战/排名战期间，击杀10名被眩晕手榴弹眩盲的敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_22",
+      "name": "破坏无人机",
+      "description": "多人快速对战/排名战期间，摧毁5架无人机。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_23",
+      "name": "肉身之墙",
+      "description": "多人快速对战/排名战期间，使用爆破炸药击杀一名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_24",
+      "name": "噢耶！",
+      "description": "多人快速对战/排名战期间，使用Thermite的铝热炸药摧毁一面加固墙体。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_25",
+      "name": "闲人勿入！",
+      "description": "多人快速对战/排名战期间，击杀被倒刺铁丝网困住的一名进攻方干员。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_26",
+      "name": "夺命电话",
+      "description": "多人快速对战/排名战期间，使用遥控炸药击杀10名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_27",
+      "name": "模范木工",
+      "description": "多人快速对战/排名战期间，以防守方的身份布置5个封阻物。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_28",
+      "name": "非请勿入",
+      "description": "多人快速对战/排名战期间，完成10次阔剑地雷击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_29",
+      "name": "清理完毕",
+      "description": "多人快速对战/排名战期间，完成10次破片手榴弹击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_30",
+      "name": "人多力量大",
+      "description": "多人快速对战/排名战期间，与小队成员一同赢得10局对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_31",
+      "name": "险中求胜",
+      "description": "多人快速对战/排名战期间，在10回合炸弹模式对战中成功部署拆弹器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_32",
+      "name": "功亏一篑",
+      "description": "多人快速对战/排名战期间，在5局炸弹对战中成功解除拆弹器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_33",
+      "name": "保护任务目标",
+      "description": "多人快速对战/排名战期间，摧毁20个装备。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_34",
+      "name": "不在话下",
+      "description": "使用精确射手步枪完成5次击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_35",
+      "name": "小试霰弹枪",
+      "description": "使用霰弹枪完成5次击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_36",
+      "name": "全自动化",
+      "description": "使用突击步枪完成5次击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_37",
+      "name": "小试冲锋枪",
+      "description": "使用冲锋枪完成5次击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_38",
+      "name": "完美主义",
+      "description": "在多人快速对战/排名战期间赢得5次无伤亡胜利。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_39",
+      "name": "常超发挥",
+      "description": "多人快速对战/排名战期间，以进攻方身份赢得100回合胜利。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_40",
+      "name": "砰！",
+      "description": "使用手枪完成5次击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_41",
+      "name": "兵贵神速！",
+      "description": "多人非排名战/排名战期间，在准备阶段的前15秒内找到1个炸弹。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_42",
+      "name": "目标为重",
+      "description": "多人快速对战/排名战期间，赢得50回合胜利。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_43",
+      "name": "专家",
+      "description": "完成所有特勤干员专业特长。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_44",
+      "name": "装配满满",
+      "description": "装备50个武器附挂配件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_45",
+      "name": "肃清威胁",
+      "description": "在多人快速对战的肃清威胁模式中赢得一局对战。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_46",
+      "name": "隔墙有眼……",
+      "description": "多人快速对战/排名战期间，完成10次穿墙击杀。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_47",
+      "name": "齐心协力",
+      "description": "多人快速对战/排名战期间，在1局对战中赢得所有回合。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RB6X_Ach_48",
+      "name": "飓风营救",
+      "description": "多人快速对战/排名战期间，救治受伤的队友10次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

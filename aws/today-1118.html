@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 11/18 复习归档</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习归档（11/18）</h1>
+  <p>滚动 30 题成绩 16/30。14 道未过题（含字母对但机制没讲清的）。先自测再看对答案。对完后可看下面的情境通路图。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">今日成绩</div><div class="v">16/30</div></div>
+  <div class="metric"><div class="k">要过的错题</div><div class="v">14 道</div></div>
+  <div class="metric"><div class="k">建议用时</div><div class="v">稍长</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 6 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">怎么过这 14 道</div>
+  只点对字母还不够，要能说出机制。选对但先说不出、说错、或只写「不知道 / 忘了 / 解释不清」的，也记错，要用自己的话再讲一遍。
+</div>
+<p><a href="today.html" style="color:var(--accent)">查看 11/19 今日复习（20/30）</a> · <a href="today-1117.html" style="color:var(--accent)">查看 11/17 复习归档（21/30）</a> · <a href="today-1116.html" style="color:var(--accent)">查看 11/16 复习归档（27/30）</a> · <a href="today-1115.html" style="color:var(--accent)">查看 11/15 复习归档（21/30）</a> · <a href="today-1114.html" style="color:var(--accent)">查看 11/14 复习归档（13/20）</a></p>
+
+<h2>今晚对照里钉住的句子</h2>
+<div class="row"><div class="t">RDS ↔ DynamoDB</div><div class="d">多表关联+事务用 RDS；按主键毫秒读写、不必管库服务器用 DynamoDB。</div></div>
+<div class="row"><div class="t">EBS ↔ EFS ↔ FSx</div><div class="d">EBS=单机低延迟块盘；EFS=多台 Linux 用 NFS 同时挂同一目录；FSx for Windows File Server=给 Windows 应用提 SMB 共享。S3 是对象存储，不能当普通磁盘挂上去。</div></div>
+<div class="row"><div class="t">Instance Store ↔ EBS</div><div class="d">实例存储是临时盘，停止或终止后数据通常丢失；停机还要留着用 EBS。</div></div>
+<div class="row"><div class="t">Block Public Access</div><div class="d">会盖过允许公开读的策略和 ACL；不关 CloudTrail；安全组不管 S3 对象权限。</div></div>
+<div class="row"><div class="t">谁能读 / 删 S3 对象</div><div class="d">IAM 策略或存储桶策略，不靠安全组。</div></div>
+<div class="row"><div class="t">SNS ↔ CloudWatch</div><div class="d">一次发布、同时邮件和短信通知多人是 SNS；CloudWatch 是监控，扇出通知仍走 SNS。</div></div>
+<div class="row"><div class="t">Aurora</div><div class="d">兼容 MySQL 和 PostgreSQL，是 RDS 提供的一种托管关系库；现有 MySQL 应用通常少改代码可迁。不是 NoSQL，不是对象存储，引擎补丁主要由 AWS 负责。</div></div>
+<div class="row"><div class="t">RDS Multi-AZ</div><div class="d">要重连，连接地址/主机名不用改（终端节点名称不变，DNS 指向新主库）。</div></div>
+<div class="row"><div class="t">NAT ↔ IGW</div><div class="d">私有子网只出不进用 NAT 网关；IGW 是有公网 IP 的子网双向进出，不是默认只出不进。</div></div>
+<div class="row"><div class="t">WAF ↔ Shield</div><div class="d">WAF 过滤 SQL 注入和 XSS；Shield 挡大规模流量型 DDoS。</div></div>
+
+<h2>先自测（先别往后翻）</h2>
+<div class="card"><div><span class="qnum">Q2</span>奶茶店进货时要同时更新「采购单」和「库存」两张表，必须一起成功或一起回滚，平时还常做多表关联查询。应优先选择哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon DynamoDB</li><li>B. Amazon S3</li><li>C. Amazon RDS</li><li>D. Amazon EFS</li></ol></div>
+<div class="card"><div><span class="qnum">Q4</span>一台只跑数据库的 EC2 需要一块低延迟磁盘来放数据文件，而且只有这一台实例会用这块盘。应优先选择哪个？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon EBS</li><li>B. Amazon S3</li><li>C. Amazon EFS</li><li>D. Amazon SQS</li></ol></div>
+<div class="card"><div><span class="qnum">Q6</span>一个内部菜单桶的策略里不小心允许了公开读取。打开「阻止公共访问」（Block Public Access）之后，外网通常为什么仍然读不到这些对象？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 这项设置会自动关闭 CloudTrail，所以外面就看不到文件</li><li>B. 这项设置会盖过允许公开访问的策略和 ACL</li><li>C. 这项设置其实不起作用，必须再改安全组才能挡住对 S3 的访问</li><li>D. 这项设置只会改对象的文件名，不会影响权限</li></ol></div>
+<div class="card"><div><span class="qnum">Q7</span>要规定哪些身份可以读取某个 S3 桶里的财务报表对象，主要应使用什么？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. IAM 策略或存储桶策略</li><li>B. 安全组规则</li><li>C. 只给桶所在 VPC 打开 443 端口</li><li>D. 只使用 Amazon CloudFront，因为它会自动决定谁能读源站对象</li></ol></div>
+<div class="card"><div><span class="qnum">Q9</span>冷柜温度过高时，希望一次发布消息，同时用邮件和短信通知店长和值班员。应优先使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon CloudWatch</li><li>B. Amazon SQS</li><li>C. Amazon SNS</li><li>D. AWS Artifact</li></ol></div>
+<div class="card"><div><span class="qnum">Q10</span>现有一套 MySQL 应用，希望迁到 AWS 后尽量少改代码，并使用兼容 MySQL 的托管关系型数据库。应优先考虑哪个？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon DynamoDB</li><li>B. Amazon Aurora</li><li>C. Amazon Redshift</li><li>D. Amazon ElastiCache</li></ol></div>
+<div class="card"><div><span class="qnum">Q11</span>关于 Amazon Aurora，下面哪一句是正确的？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 它是键值型 NoSQL，不能跑 SQL</li><li>B. 它是对象存储服务，用来存放图片和备份文件</li><li>C. 它只能安装在客户自己的 EC2 上，AWS 不负责修补数据库引擎</li><li>D. 它兼容 MySQL 和 PostgreSQL，并且是 Amazon RDS 提供的一种托管关系型数据库</li></ol></div>
+<div class="card"><div><span class="qnum">Q12</span>三台 Linux EC2 需要同时读写同一份菜单和脚本目录，希望用托管的共享文件系统，不必自己搭文件服务器。应优先选择哪个？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon EBS</li><li>B. Amazon S3 Glacier</li><li>C. Amazon EFS</li><li>D. Amazon SQS</li></ol></div>
+<div class="card"><div><span class="qnum">Q13</span>办公室有一套 Windows 应用，必须用 SMB 协议访问共享文件夹，并希望在 AWS 上用托管的 Windows 文件服务器来接。应优先选择哪个？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon EFS</li><li>B. Amazon EBS</li><li>C. Amazon FSx for Windows File Server</li><li>D. Amazon S3</li></ol></div>
+<div class="card"><div><span class="qnum">Q14</span>几台 Linux 服务器要用 NFS 协议共享同一目录。和「给 Windows 应用提供 SMB 文件共享」相比，前者通常应选哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon EFS</li><li>B. Amazon FSx for Windows File Server</li><li>C. 普通的单机 Amazon EBS 卷</li><li>D. Amazon DynamoDB</li></ol></div>
+<div class="card"><div><span class="qnum">Q15</span>某台 EC2 使用实例存储（Instance Store）存放临时缓存。这台实例被停止或终止后，这些数据通常会怎样？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 会自动备份到 S3，下次开机还能用</li><li>B. 会像 EBS 一样保留，可以再挂到新实例上</li><li>C. 数据会丢失</li><li>D. 会自动复制到 DynamoDB</li></ol></div>
+<div class="card"><div><span class="qnum">Q17</span>RDS 开启了多可用区。主库所在可用区发生故障、自动切换到备用实例后，应用程序通常要怎么连新的主库？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 必须改成新的终端节点地址</li><li>B. 继续使用原来的终端节点，DNS 会指向新的主库</li><li>C. 只能等人工把旧地址写进配置文件</li><li>D. 必须改用 DynamoDB，因为 RDS 切换后旧连接会永久失效</li></ol></div>
+<div class="card"><div><span class="qnum">Q21</span>私有子网里的实例需要下载补丁，但不能让互联网主动连进来。应使用什么？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 只要有 Internet Gateway 就够了，因为它默认只出不进</li><li>B. Amazon CloudFront</li><li>C. Amazon S3 Transfer Acceleration</li><li>D. NAT 网关（NAT Gateway）</li></ol></div>
+<div class="card"><div><span class="qnum">Q30</span>要过滤网页请求里的 SQL 注入和跨站脚本，应优先使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS Shield</li><li>B. AWS WAF</li><li>C. Amazon GuardDuty</li><li>D. AWS Artifact</li></ol></div>
+
+<h2>对答案</h2>
+<div class="card">
+  <div><span class="qnum">Q2</span>奶茶店进货时要同时更新「采购单」和「库存」两张表，必须一起成功或一起回滚，平时还常做多表关联查询。应优先选择哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>机制说到一起成功或一起回滚，但字母选成了 DynamoDB。</p>
+  <p><strong>下次看什么：</strong>需要多表关联查询，并且几步更新必须一起成功或一起回滚，这是关系型数据库和事务的典型场景，应选 Amazon RDS。DynamoDB 适合按主键做毫秒级读写，不是做复杂关联和跨表事务的首选。S3 是对象存储，EFS 是共享文件系统。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q4</span>一台只跑数据库的 EC2 需要一块低延迟磁盘来放数据文件，而且只有这一台实例会用这块盘。应优先选择哪个？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>机制说对了（低延迟磁盘、只有一台实例使用），但字母选成了 S3。</p>
+  <p><strong>下次看什么：</strong>单台 EC2 需要一块低延迟的块存储当数据盘，应选 Amazon EBS。S3 是对象存储，不能当普通磁盘挂上去。EFS 是可被多台实例同时挂载的共享文件系统。SQS 是队列。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q6</span>一个内部菜单桶的策略里不小心允许了公开读取。打开「阻止公共访问」（Block Public Access）之后，外网通常为什么仍然读不到这些对象？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把阻止公共访问理解成了会自动关闭 CloudTrail。</p>
+  <p><strong>下次看什么：</strong>S3 的阻止公共访问会盖过那些允许公开访问的存储桶策略或 ACL，所以即使策略里写了公开读，打开它后外网通常仍然读不到。它不会靠改文件名或关闭 CloudTrail 来生效，安全组也不负责给 S3 对象做这项控制。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q7</span>要规定哪些身份可以读取某个 S3 桶里的财务报表对象，主要应使用什么？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>字母对但机制没讲清。把「谁能读对象」说成了财务报表是临时访问，按猜对不给分记错。</p>
+  <p><strong>下次看什么：</strong>规定哪些身份可以读取或删除某个 S3 桶里的对象，应使用 IAM 策略或存储桶策略。安全组管的是实例或网卡的网络端口，不管 S3 对象权限。只给 VPC 打开 443，或只用 CloudFront，都不能代替这条权限规定。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q9</span>冷柜温度过高时，希望一次发布消息，同时用邮件和短信通知店长和值班员。应优先使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>把一次发布、同时用邮件和短信通知多人，理解成了 CloudWatch 检测指标并通知异常。</p>
+  <p><strong>下次看什么：</strong>一次发布，同时用邮件和短信通知多人，这是发布/订阅服务 Amazon SNS 的典型用法。CloudWatch 负责监控和告警，可以把告警送到 SNS，但把消息扇出给多人仍应走 SNS。SQS 是队列，让消费者按自己的速度取消息。Artifact 用来获取合规报告。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q10</span>现有一套 MySQL 应用，希望迁到 AWS 后尽量少改代码，并使用兼容 MySQL 的托管关系型数据库。应优先考虑哪个？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>字母对但机制没讲清。说不知道，按猜对不给分记错。</p>
+  <p><strong>下次看什么：</strong>Amazon Aurora 是兼容 MySQL 和 PostgreSQL 的托管关系型数据库，现有 MySQL 应用通常可以少改代码就迁过去。DynamoDB 是 NoSQL，Redshift 是数据仓库，ElastiCache 是内存缓存，三者都不是「兼容 MySQL 的托管关系库」这个选择。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q11</span>关于 Amazon Aurora，下面哪一句是正确的？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">D</span>。</p>
+  <p><strong>错在哪：</strong>字母对但机制没讲清。只说到托管，其余解释不清，按猜对不给分记错。</p>
+  <p><strong>下次看什么：</strong>Aurora 兼容 MySQL 和 PostgreSQL，并且是 Amazon RDS 提供的一种托管关系型数据库。它不是 NoSQL，也不是对象存储。数据库引擎的修补由 AWS 负责，不是只能自己装在 EC2 上。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q12</span>三台 Linux EC2 需要同时读写同一份菜单和脚本目录，希望用托管的共享文件系统，不必自己搭文件服务器。应优先选择哪个？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>机制说到托管的共享文件、不必自己搭服务器，但字母选成了 EBS。</p>
+  <p><strong>下次看什么：</strong>多台 Linux 实例需要同时读写同一目录，又希望用托管的共享文件系统，应选 Amazon EFS。EBS 通常是单机块盘。Glacier 是长期冷归档，不是给多台服务器同时挂目录用的。SQS 是队列。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q13</span>办公室有一套 Windows 应用，必须用 SMB 协议访问共享文件夹，并希望在 AWS 上用托管的 Windows 文件服务器来接。应优先选择哪个？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>把 Windows 应用要用 SMB 共享，选成了 EFS；理由也没说到 SMB / Windows 文件服务器。</p>
+  <p><strong>下次看什么：</strong>Windows 应用需要用 SMB 协议访问共享文件夹时，应选 Amazon FSx for Windows File Server，这是托管的 Windows 文件服务器。EFS 主要面向 Linux，常用 NFS。EBS 是块存储，S3 是对象存储，两者都不是原生的 Windows SMB 文件共享服务。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q14</span>几台 Linux 服务器要用 NFS 协议共享同一目录。和「给 Windows 应用提供 SMB 文件共享」相比，前者通常应选哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>把 Linux 用 NFS 共享目录，选成了给 Windows 提供 SMB 的 FSx。</p>
+  <p><strong>下次看什么：</strong>多台 Linux 服务器用 NFS 共享同一目录，通常选 Amazon EFS。给 Windows 应用提供 SMB 文件共享，才是 Amazon FSx for Windows File Server 的典型场景。普通 EBS 卷主要挂给单台实例。DynamoDB 是数据库，不是文件系统。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q15</span>某台 EC2 使用实例存储（Instance Store）存放临时缓存。这台实例被停止或终止后，这些数据通常会怎样？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>把实例存储当成了会像 EBS 一样保留，还说成有 EBS 缓存。</p>
+  <p><strong>下次看什么：</strong>实例存储（Instance Store）是临时磁盘，实例停止或终止后，上面的数据通常会丢失。需要停机后还保留的数据，应放在 EBS 这类持久块存储上。它不会自动备份到 S3，也不会自动复制到 DynamoDB。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q17</span>RDS 开启了多可用区。主库所在可用区发生故障、自动切换到备用实例后，应用程序通常要怎么连新的主库？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把要重新连接理解成了必须改成新的终端节点地址。这是回潮。</p>
+  <p><strong>下次看什么：</strong>RDS 多可用区故障切换时，终端节点名称不变，DNS 会改指向新的主库，应用程序通常不必改连接地址。已有连接可能断开，需要重新连接，但不是去改一个新的终端节点，更不必为此改用 DynamoDB。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q21</span>私有子网里的实例需要下载补丁，但不能让互联网主动连进来。应使用什么？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">D</span>。</p>
+  <p><strong>错在哪：</strong>字母对但机制没讲清。当时说忘了，按猜对不给分记错。</p>
+  <p><strong>下次看什么：</strong>私有子网里的实例需要出网下载补丁，但不能让互联网主动连进来，应使用 NAT 网关。Internet Gateway 是给公有子网做双向进出公网的门，不能单独承担「只出不进」。CloudFront 和 S3 Transfer Acceleration 都不是这个出网场景的答案。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q30</span>要过滤网页请求里的 SQL 注入和跨站脚本，应优先使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>机制说到挡住 SQL 注入和跨站脚本，但字母选成了 Shield。这是回潮。</p>
+  <p><strong>下次看什么：</strong>要过滤网页请求里的 SQL 注入和跨站脚本，应使用 AWS WAF。AWS Shield 主要用于抵御 DDoS 这类流量型攻击。GuardDuty 做威胁检测，Artifact 用来获取合规报告。</p>
+</div>
+
+
+<h2>情境通路（对照今晚未过的题）</h2>
+<p>用奶茶店里每天会发生的事，把容易混的服务画成通路图。先看图，再用自己的话把机制说一遍。</p>
+<div class="scenario"><div class="cap">第 2 题 · RDS 和 DynamoDB：进货要同时改两张表、还要多表关联，走 RDS；会员号毫秒查余额，走 DynamoDB。</div><img src="img/scenarios/01-rds-dynamodb.jpg" alt="同一家奶茶店，两种记账方式：RDS 负责事务和多表关联，DynamoDB 按主键毫秒读写"/></div>
+<div class="scenario"><div class="cap">第 4 题 · EBS 和 S3：只有一台数据库机要用的低延迟磁盘，是 EBS。S3 是对象存储，不能当普通磁盘挂上去。</div><img src="img/scenarios/02-ebs-s3.jpg" alt="一台数据库机要一块低延迟磁盘，应使用 Amazon EBS，不能把 S3 当磁盘挂载"/></div>
+<div class="scenario"><div class="cap">第 6 题 · 阻止公共访问：会盖过允许公开读的策略和 ACL，外网仍读不到。它不关 CloudTrail，安全组也不管 S3 对象权限。</div><img src="img/scenarios/03-block-public-access.jpg" alt="打开阻止公共访问后，即使得策略写了公开读，外网通常仍读不到"/></div>
+<div class="scenario"><div class="cap">第 7 题 · 谁能读财务报表：靠 IAM 策略或存储桶策略。安全组只管门口的端口，不管文件柜里谁能抽文件。</div><img src="img/scenarios/04-iam-vs-sg.jpg" alt="规定谁能读 S3 对象用 IAM 或存储桶策略，不是安全组"/></div>
+<div class="scenario"><div class="cap">第 9 题 · SNS 和 CloudWatch：冷柜超温，CloudWatch 负责监控；一次发布、同时用邮件和短信通知多人，走 SNS。</div><img src="img/scenarios/05-sns-cloudwatch.jpg" alt="冷柜超温时 CloudWatch 监控，SNS 把消息扇出给店长和值班员"/></div>
+<div class="scenario"><div class="cap">第 10、11 题 · Aurora：现有 MySQL 应用要少改代码，迁到兼容 MySQL 和 PostgreSQL 的托管关系库，就是 Aurora。它是 RDS 提供的一种，引擎补丁主要由 AWS 负责。</div><img src="img/scenarios/06-aurora.jpg" alt="现有 MySQL 应用少改代码迁到 Amazon Aurora"/></div>
+<div class="scenario"><div class="cap">第 12、13、14 题 · EBS、EFS、FSx：单机盘是 EBS；多台 Linux 用 NFS 共享同一目录是 EFS；Windows 应用用 SMB 访问共享文件夹是 FSx for Windows File Server。</div><img src="img/scenarios/07-ebs-efs-fsx.jpg" alt="三种盘三种用法：EBS、EFS、FSx for Windows File Server"/></div>
+<div class="scenario"><div class="cap">第 15 题 · 实例存储：停止或终止后，临时盘上的数据通常会丢失。要停机后还留着，应放在 EBS 上。</div><img src="img/scenarios/08-instance-store.jpg" alt="实例存储在关机或终止后数据会丢失，持久数据应放在 EBS"/></div>
+<div class="scenario"><div class="cap">第 17 题 · RDS 多可用区：故障切换后，原来的终端节点名称不变，DNS 会指向新的主库。已有连接可能断开，需要重连，但不用改地址。</div><img src="img/scenarios/09-rds-multiaz.jpg" alt="RDS 多可用区切换后终端节点名称不变，DNS 解析到新主库"/></div>
+<div class="scenario"><div class="cap">第 21 题 · NAT 和 IGW：私有子网要出网下载补丁、又不能让外网主动进来，用 NAT 网关（只出不进）。IGW 是有公网 IP 的子网双向进出公网的门。</div><img src="img/scenarios/10-nat-igw.jpg" alt="私有子网只出不进用 NAT 网关，公有子网双向进出用 Internet Gateway"/></div>
+<div class="scenario"><div class="cap">第 30 题 · WAF 和 Shield：过滤网页里的 SQL 注入和跨站脚本，用 WAF。大规模流量型 DDoS，用 Shield。</div><img src="img/scenarios/11-waf-shield.jpg" alt="AWS WAF 过滤 SQL 注入和 XSS，AWS Shield 抵御大规模 DDoS"/></div>
+
+<div class="callout ok">
+  <div class="lead">今天选对、并且机制说过关的点</div>
+  Q1 Site-to-Site VPN、Q3 DynamoDB 毫秒读写、Q5 合并账单、Q8 KMS、Q16 RDS 自动备份最长 35 天、Q18 SQS、Q19 Reliability、Q20 Spot、Q22 EC2 上的操作系统补丁由客户负责、Q23 CloudFront、Q24 Route 53 域名解析、Q25 Cost Explorer、Q26 Developer（Basic 没有技术工单；Developer 是工作时间邮件技术支持）、Q27 GuardDuty、Q28 Lambda、Q29 IAM 角色拿临时凭证。这些隔几天再换问法抽一次即可。
+</div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

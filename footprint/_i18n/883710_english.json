@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "appid": 883710,
+    "language": "english",
+    "count": 44,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_1",
+      "name": "Welcome to the City of the Dead",
+      "description": "Make it to the police station.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_2",
+      "name": "Path to the Goddess",
+      "description": "Solve the Goddess Statue puzzle.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_3",
+      "name": "Never-Ending Rain",
+      "description": "Escape the police station.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_4",
+      "name": "Hack Complete",
+      "description": "Complete Ada's segment.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_5",
+      "name": "Hide and Seek",
+      "description": "Complete Sherry's segment.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_6",
+      "name": "A Great Need for a Shower",
+      "description": "Escape from the sewers.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_7",
+      "name": "A Hero Emerges",
+      "description": "Complete Leon's story.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_8",
+      "name": "A Heroine Emerges",
+      "description": "Complete Claire's story.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_9",
+      "name": "Broken Umbrella",
+      "description": "Witness the true ending.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_10",
+      "name": "The Basics of Survival",
+      "description": "Combine two items together.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_11",
+      "name": "Hip to Add Squares",
+      "description": "Increase your inventory slots.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_12",
+      "name": "Customizer",
+      "description": "Customize a weapon.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_13",
+      "name": "Don't Need No Stinkin' Gun",
+      "description": "Defeat an enemy with a knife.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_14",
+      "name": "Eat This!",
+      "description": "Counterattack with a sub-weapon.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_15",
+      "name": "That'll Hold 'Em",
+      "description": "Use Wooden Boards to board up a window.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_16",
+      "name": "Vermin Extermination",
+      "description": "Destroy a Mr. Raccoon.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_17",
+      "name": "A Vault-like Mind",
+      "description": "Open a portable safe.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_18",
+      "name": "First Break-In",
+      "description": "Open a dial safe.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_19",
+      "name": "Bon Appétit",
+      "description": "Shoot the grenade you fed to an enemy.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_20",
+      "name": "Zombie Roundup",
+      "description": "Kill 3 enemies at once with a sub-weapon.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_21",
+      "name": "Like Skeet Shooting",
+      "description": "Shoot a zombie dog or a licker out of the air.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_22",
+      "name": "Keep Their Heads Ringin'",
+      "description": "Paralyze a licker's sense of hearing.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_23",
+      "name": "Hats Off!",
+      "description": "Shoot Tyrant's hat off his head.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_24",
+      "name": "Gotcha!",
+      "description": "Defeat Stage 2 G using the crane only once.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_25",
+      "name": "Treasure Hunter",
+      "description": "Using the photo hints, find 2 hidden items.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_26",
+      "name": "A Waist of Space",
+      "description": "Expand inventory slots to max.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_27",
+      "name": "One Slick Super-spy",
+      "description": "Use only the EMF Visualizer to complete Ada's gameplay segment.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_28",
+      "name": "Young Escapee",
+      "description": "Escape the bedroom within 60 seconds during Sherry's segment.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_29",
+      "name": "With Time to Spare",
+      "description": "Defeat Stage 4 G with 4+ minutes left until detonation.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_30",
+      "name": "In the Blink of an Eye",
+      "description": "Defeat Super Tyrant with 5+ minutes left until detonation.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_31",
+      "name": "Lore Explorer",
+      "description": "Read all of the files.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_32",
+      "name": "Complete Vermin Extermination",
+      "description": "Destroy all Mr. Raccoons.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_33",
+      "name": "Master of Unlocking",
+      "description": "Open all of the safes and locks in the game.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_34",
+      "name": "Leon \"S.\" Kennedy",
+      "description": "Complete Leon's story on \"Standard\" or \"Hardcore\" with an S rank.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_35",
+      "name": "Sizzling Scarlet Hero",
+      "description": "Complete Claire's story on \"Standard\" or \"Hardcore\" with an S rank.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_36",
+      "name": "Hardcore Rookie",
+      "description": "Complete Leon's story on \"Hardcore\" game mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_37",
+      "name": "Hardcore College Student",
+      "description": "Complete Claire's story on \"Hardcore\" game mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_38",
+      "name": "Frugalist",
+      "description": "Complete the game without using a recovery item.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_39",
+      "name": "Minimalist",
+      "description": "Clear the game without opening the item box.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_40",
+      "name": "A Small Carbon Footprint",
+      "description": "Take 14000 steps or fewer in one playthrough.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_41",
+      "name": "Grim Reaper",
+      "description": "Complete \"The 4th Survivor\" extra mode.",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_42",
+      "name": "Hell of a Sheriff",
+      "description": "Complete the No Way Out scenario. (No training mode)",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_43",
+      "name": "Got 'Em",
+      "description": "Destroy all Mr. Raccoons hidden in The Ghost Survivors mode.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_44",
+      "name": "Chasing Jill",
+      "description": "Read a letter left behind by Jill.",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

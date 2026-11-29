@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "appid": 447040,
+    "language": "english",
+    "count": 55,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "WatchDogs2_Ach_1",
+      "name": "Who Am I",
+      "description": "Erase your past identity in the Blume servers",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_2",
+      "name": "Put Your Damn Pants On",
+      "description": "Buy some pants after the party",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_3",
+      "name": "Menace",
+      "description": "Buy a two handed weapon at the 3D printer",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_4",
+      "name": "In Style",
+      "description": "Buy the Gatorfeet Whine Country footwear",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_5",
+      "name": "DedSec-A-Roni",
+      "description": "Ride a cable car",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_6",
+      "name": "Only God Can Judge Me",
+      "description": "Buy a shirt in the Nudle vending machine",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_7",
+      "name": "Doggyland",
+      "description": "Pet 10 dogs",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_8",
+      "name": "Photobombed!",
+      "description": "Get photobombed in a selfie",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_9",
+      "name": "A Ride to Remember",
+      "description": "Drive one of the Unique Vehicles",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_10",
+      "name": "Bad Boys",
+      "description": "Hijack a boat",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_11",
+      "name": "Something To Ride",
+      "description": "Hijack a bus",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_12",
+      "name": "Researcher",
+      "description": "Collect all the Key Data hidden in the world",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_13",
+      "name": "Smooth Felon",
+      "description": "Escape a Level 5 felony",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_14",
+      "name": "Miniroadtrip!",
+      "description": "Drive 4 km in the world while driving the Merengue from Elek Motors",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_15",
+      "name": "Knock You Out",
+      "description": "Do a stealth takedown on 30 enemies",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_16",
+      "name": "Jump Around",
+      "description": "Do a 140 meters long jump while driving a vehicle",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_17",
+      "name": "Earn your Sea Legs",
+      "description": "Do a sailboat race",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_18",
+      "name": "Roboteer",
+      "description": "Hack a robot",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_19",
+      "name": "Third Time's the Charm",
+      "description": "Make 3 jumps in a row aboard a vehicle",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_20",
+      "name": "Hold My Hair",
+      "description": "Take a picture of someone vomiting",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_21",
+      "name": "Let Me Ride",
+      "description": "Travel 200 meters on top of a car by hacking it",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_22",
+      "name": "One of the Gang",
+      "description": "Complete 5 DedSec Events",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_23",
+      "name": "Natural Born Killer",
+      "description": "Neutralize 1 Hunter in Bounty Hunter mode",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_24",
+      "name": "Please Marcus, Don't Hurt Them",
+      "description": "Successfully neutralize 5 fugitives in Bounty Hunter",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_25",
+      "name": "Hold My Hand",
+      "description": "Successfully complete an online Co-op Operation",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_26",
+      "name": "Feeding Frenzy",
+      "description": "Use the \"Call the cops\" hack on the donut-disguised man in Haight-Ashbury",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_27",
+      "name": "Troll'r",
+      "description": "Successfully invade another hacker",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_28",
+      "name": "Got The Shutterbug",
+      "description": "Take 25 ScoutX location pictures",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_29",
+      "name": "One-Man Garage",
+      "description": "Buy 25 cars in car dealerships",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_30",
+      "name": "Pimp My eKart",
+      "description": "Get all the eKart upgrades",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_31",
+      "name": "App'ing Around",
+      "description": "Buy all the apps in the App Shop",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_32",
+      "name": "I Get Around",
+      "description": "Do a drone race",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_33",
+      "name": "Ain't No Stopping",
+      "description": "Do a bike race",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_34",
+      "name": "The Fox",
+      "description": "Finish Operation: Shadow",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_35",
+      "name": "Joined the Mile High Club",
+      "description": "Finish Operation: Hack teh World",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_36",
+      "name": "Picking Up the Pieces",
+      "description": "Finish Operation: Looking Glass",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_37",
+      "name": "Baby, I Got Your Money",
+      "description": "Finish Operation: False Profits",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_38",
+      "name": "Knight Ridden",
+      "description": "Finish Operation: Cyber Driver",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_39",
+      "name": "No Place Like Haum",
+      "description": "Finish Operation: Haum Sweet Haum",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_41",
+      "name": "Informer",
+      "description": "Finish Operation: Limp Nudle",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_42",
+      "name": "100% Legit",
+      "description": "Finish Operation: $911",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_43",
+      "name": "Hypnotize",
+      "description": "Finish Operation: W4tched",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_44",
+      "name": "Old School Justice",
+      "description": "Finish Operation: Eye for An Eye",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_45",
+      "name": "Sabotage",
+      "description": "Finish Operation: Hacker War",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_46",
+      "name": "Make Every Voice Count",
+      "description": "Finish Operation: Power to the Sheeple",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_47",
+      "name": "The Itsy Bitsy Spider",
+      "description": "Finish Operation: Robot Wars",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_48",
+      "name": "You're On A Boat!",
+      "description": "Finish Operation: Shanghaied",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_49",
+      "name": "Leaks and Leaks",
+      "description": "Finish Operation: Ubistolen",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_50",
+      "name": "Hack the World",
+      "description": "Trigger the hack of the century",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_51",
+      "name": "Not the Pizza Guy",
+      "description": "Finish Operation: Bad Medicine",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_52",
+      "name": "The Score of Your Life",
+      "description": "Finish Operation: Automata",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_53",
+      "name": "Nanotriumph",
+      "description": "Finish Operation: Caustic Progress",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_54",
+      "name": "Prize Catch",
+      "description": "Finish Operation: Off the Hook",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_55",
+      "name": "That Escalated Quickly",
+      "description": "Finish Operation: Moscow Gambit",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_56",
+      "name": "It's the Final Showd0wn",
+      "description": "Reach the maximum win streak bonus in Showd0wn",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

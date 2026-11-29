@@ -1,0 +1,1410 @@
+{
+  "meta": {
+    "appid": 1938090,
+    "language": "english",
+    "count": 175,
+    "groups": 13
+  },
+  "achievements": [
+    {
+      "api_name": "rex_sp_noharmdone",
+      "name": "No Harm Done",
+      "description": "Obtain the defector's location in 'Following Orders' without hurting any civilians.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_holdtheline",
+      "name": "Hold the line",
+      "description": "Complete the game on any Difficulty.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_worthit",
+      "name": "Was it Worth it?",
+      "description": "Complete the game on Realism difficulty.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_deaddrop",
+      "name": "Skeet Shooting",
+      "description": "Kill 10 paratroopers in 'Mayhem' before they hit the ground.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_onlygunneed",
+      "name": "Safety's On",
+      "description": "Defeat all enemies in the kitchen of 'Out in the Cold' without firing your gun on Hardened or harder",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_canttouchthis",
+      "name": "Can't Touch This",
+      "description": "Defeat Makarov on Veteran difficulty or higher without getting hit in the alley.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_nostoneunturned",
+      "name": "No Stone Unturned",
+      "description": "Confiscate all of the contraband and read all of the notes in 'Following Orders'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_bullettrain",
+      "name": "Bullet Train",
+      "description": "Kill 50 enemies while standing on train cars in 'Hired Gun'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_rainingthunder",
+      "name": "Raining Thunder",
+      "description": "Kill 15 enemies with 3 mortar rounds in a row in 'Losing Ground'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_revenge",
+      "name": "Revenge",
+      "description": "Kill everyone after Shin dies in 'Assassins' on Hardened or harder difficulty.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_pacifist",
+      "name": "Pacifist",
+      "description": "Complete 'Assassins' by only killing one enemy.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_timetocrate",
+      "name": "Time to Crate",
+      "description": "Open every Yellow Supply Crate in 'Stranded'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_scavenger",
+      "name": "Scavenger",
+      "description": "Repair everything in Base Camp.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_incoming",
+      "name": "Incoming!",
+      "description": "Destroy every vehicle reinforcement at the SAM Site before they unload in 'Stranded'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_longshot",
+      "name": "Long Shot",
+      "description": "Snipe all 4 enemies firing the mortars in 'Counter Attack'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_neverforgotten",
+      "name": "Never Forgotten",
+      "description": "Recover the Dog Tags in 'Escape'.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_trenchbroom",
+      "name": "Trench Broom",
+      "description": "In Entrenched, kill 15 enemies with a shotgun before securing the Target Building.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "rex_sp_noteworthy",
+      "name": "Noteworthy",
+      "description": "Read 50 different Notes.",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "Call of Duty®: Modern Warfare® 4 - Campaign"
+    },
+    {
+      "api_name": "sat_global_newdynasty",
+      "name": "New Dynasty",
+      "description": "Enter Prestige in Black Ops 7",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "Call of Duty®: Black Ops 7"
+    },
+    {
+      "api_name": "sat_global_myrifle",
+      "name": "This is My Rifle",
+      "description": "Earn any Arclight, Moonstone, or Bloodstone Camo",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "Call of Duty®: Black Ops 7"
+    },
+    {
+      "api_name": "sat_global_masterofarms",
+      "name": "Master of Arms",
+      "description": "Enter Weapon Prestige with any Weapon",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "Call of Duty®: Black Ops 7"
+    },
+    {
+      "api_name": "sat_global_drippedout",
+      "name": "Dripped Out",
+      "description": "Earn Diamond Badges for any category of Mastery Badges",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "Call of Duty®: Black Ops 7"
+    },
+    {
+      "api_name": "sat_global_decoratedveteran",
+      "name": "Decorated Veteran",
+      "description": "Earn 100 unique Medals across Multiplayer or Zombies",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "Call of Duty®: Black Ops 7"
+    },
+    {
+      "api_name": "sat_wc_completecampaign",
+      "name": "Nightmares To Dreams",
+      "description": "Complete the Black Ops 7 Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_turbocharged",
+      "name": "Turbocharged",
+      "description": "Upgrade an Operator to max Combat Rating Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_loremaster",
+      "name": "Loremaster",
+      "description": "Collect all Intel in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_purveyoroffinegoods",
+      "name": "Purveyor Of Fine Goods",
+      "description": "Get 250 Kills with Exotic Weapons in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_mission1",
+      "name": "A Familiar Face",
+      "description": "Complete Exposure in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_mission2and3",
+      "name": "Heart of Darkness",
+      "description": "Complete Inside and Distortion in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_mission4and5",
+      "name": "We Didn't Need a Bigger Boat",
+      "description": "Complete Escalation and Disruption in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_mission6and7",
+      "name": "The Bigger They Are…",
+      "description": "Complete Collapse and Fracture in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_mission8and9",
+      "name": "Prison Break",
+      "description": "Complete Quarantine and Suppression in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_mission10and11",
+      "name": "Under Pressure",
+      "description": "Complete Breakpoint and Containment in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_dontdieonme",
+      "name": "Don't You Die On Me",
+      "description": "Revive a teammate in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_glide800m",
+      "name": "I Believe I Can Glide",
+      "description": "Glide 800m continuously with the wingsuit in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_capricorn_stealth",
+      "name": "Spectral",
+      "description": "Successfully Sneak Across the Yacht's Deck in Disruption",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_wc_complete10assignments",
+      "name": "Checking Boxes",
+      "description": "Complete 10 Assignments in Zone IV in Co-Op Campaign",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "Call of Duty®: Black Ops 7 - Co-op Campaign"
+    },
+    {
+      "api_name": "sat_mp_maximumoverdrive",
+      "name": "Maximum Overdrive",
+      "description": "Equip an Overclock on a Lethal, Tactical, Field Upgrade and 3 Scorestreaks at once",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_frontlineoffensive",
+      "name": "Frontline Offensive",
+      "description": "Win 25 Multiplayer Matches",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_destroyer",
+      "name": "Destroyer",
+      "description": "Get 1000 Eliminations in Multiplayer",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_glamorshot",
+      "name": "Glamor Shot",
+      "description": "Get featured in the Best Play 3 times",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_takingnames",
+      "name": "Taking Names",
+      "description": "Complete all 6 Calling Card Challenges in any Multiplayer Category",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_archenemy",
+      "name": "Archenemy",
+      "description": "Kill your Nemesis 10 times",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_perfected",
+      "name": "Perfected",
+      "description": "Get 100 Eliminations while having an active Combat Hybrid Perk in Multiplayer",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_callingforbackup",
+      "name": "Calling For Backup",
+      "description": "Call in 50 Scorestreaks in Multiplayer",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_notinmyhouse",
+      "name": "Not In My House",
+      "description": "Destroy 5 items with the Hunter Bot in a single match",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_legitimatestrategy",
+      "name": "Legitimate Strategy",
+      "description": "Get 3 Kills while defending an Objective Zone without leaving it",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_readyforaction",
+      "name": "Ready For Action",
+      "description": "Complete the Black Ops 7 Training Course",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_pathfinder",
+      "name": "Pathfinder",
+      "description": "Get a Direct Hit Kill from at least 30 meters away with the Needle Drone.",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_farsight",
+      "name": "Farsight",
+      "description": "Get 3 Kills with a single use of the Gravemaker Scorestreak",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_mp_freshmoves",
+      "name": "Fresh Moves",
+      "description": "Get a Kill while airborne from a wallhop",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "Call of Duty®: Black Ops 7 - Multiplayer"
+    },
+    {
+      "api_name": "sat_zm_dusttodust",
+      "name": "Dust To Dust",
+      "description": "Complete the Main Quest in Ashes Of The Damned",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_corpseaplenty",
+      "name": "Corpse Aplenty",
+      "description": "Eliminate 10,000 Zombies",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_survivalfittest",
+      "name": "Survival Of The Fittest",
+      "description": "Reach Round 30 on a Survival Map",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_expertcurator",
+      "name": "Expert Curator",
+      "description": "Unlock 3 Relics in Ashes of the Damned",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_hoarder",
+      "name": "Hoarder",
+      "description": "Complete all 6 Calling Card Challenges in any Zombies Category",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_mixologist",
+      "name": "Mixologist",
+      "description": "Drink 4 different well prepared drinks",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_chewonthis",
+      "name": "Chew On This",
+      "description": "Consume 15 GobbleGums in a single match",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_intesitea",
+      "name": "Builder's Brew",
+      "description": "Kill an Elite Zombie with the final hit coming from a Wisp",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_youlikeupgrades",
+      "name": "I Heard You Like Upgrades",
+      "description": "Fully upgrade Ol' Tessie",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_goodsoldiers",
+      "name": "Good Soldiers",
+      "description": "Discover the secrets of a war hero",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_poisonparadise",
+      "name": "Poison Paradise",
+      "description": "Get 50 Critical Kills on Zombies slowed by Toxic Growth",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_yoursoulismine",
+      "name": "Soul Stealer",
+      "description": "Kill 50 Zombies with the Life Drain from a Disciple Injection",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_scientificbreakthrough",
+      "name": "Scientific Breakthrough",
+      "description": "Equip 2 Minor Augments each on a Field Upgrade, Perk, and Ammo Mod",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_zm_enforcedfreedom",
+      "name": "Enforced Freedom",
+      "description": "Kill 100 Zombies with explosions from Fire Works",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_doa_reunited",
+      "name": "Reunited with Fidolina",
+      "description": "Defeat the Papaback and save your dear friend in Dead Ops Arcade",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_doa_foreverfated",
+      "name": "Forever Fated",
+      "description": "Find your destiny in the Room of Fate in Dead Ops Arcade",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "sat_doa_fowlfivepiece",
+      "name": "Fowl Five Piece",
+      "description": "Get a Chain of 5 chickens strung together in Dead Ops Arcade",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "Call of Duty®: Black Ops 7 - Zombies"
+    },
+    {
+      "api_name": "t10_global_return_king",
+      "name": "Return of the King",
+      "description": "Enter Prestige 1",
+      "hidden": false,
+      "group_id": 11,
+      "group_name": "Call of Duty®: Black Ops 6"
+    },
+    {
+      "api_name": "t10_global_showoff",
+      "name": "Show Off",
+      "description": "Earn a Mastery Badge for any weapon",
+      "hidden": false,
+      "group_id": 11,
+      "group_name": "Call of Duty®: Black Ops 6"
+    },
+    {
+      "api_name": "t10_global_camosforever",
+      "name": "Camos Are Forever",
+      "description": "Unlock any Diamond or Opal Camo",
+      "hidden": false,
+      "group_id": 11,
+      "group_name": "Call of Duty®: Black Ops 6"
+    },
+    {
+      "api_name": "t10_sp_complete_any",
+      "name": "Case Closed",
+      "description": "Complete the Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_complete_veteran",
+      "name": "Case in Point",
+      "description": "Complete the Campaign on Veteran difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_intro",
+      "name": "Unexpected Move",
+      "description": "Complete Bishop Takes Rook in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_contract",
+      "name": "Talent Acquisition",
+      "description": "Complete Blood Feud in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_union",
+      "name": "Breaking News",
+      "description": "Complete Most Wanted in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_sandbox",
+      "name": "Bunker Busters",
+      "description": "Complete Hunting Season and The Cradle in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_redacted",
+      "name": "Head Games",
+      "description": "Complete Emergence in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_heist",
+      "name": "Jackpot",
+      "description": "Complete High Rollers in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_storm",
+      "name": "Grounded",
+      "description": "Complete Ground Control in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_sabotage",
+      "name": "Consolation Prize",
+      "description": "Complete Under the Radar in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_interrogation",
+      "name": "Capitol Punishment",
+      "description": "Complete Separation Anxiety in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_mission_safehouse",
+      "name": "Buried at Sea",
+      "description": "Complete Checkmate in Campaign on any difficulty",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_contract_covert",
+      "name": "Covert Agent",
+      "description": "In Blood Feud, reach the Guild meeting without ever breaking stealth",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_union_takedowns",
+      "name": "Party's Over",
+      "description": "In Most Wanted, perform 5 takedowns on guards in the gala without being spotted",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_sandbox_full",
+      "name": "Full Clear",
+      "description": "In Hunting Season, complete every POI on the Tac Map",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_sabotage_target",
+      "name": "Skewer the Winged Beast",
+      "description": "In Under the Radar, have the SAM target itself and the helicopter",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_storm_crush",
+      "name": "Bulldozed",
+      "description": "In Ground Control, crush 25 enemies while driving the tank",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_safehouse_apc",
+      "name": "David vs Goliath",
+      "description": "In Checkmate, destroy the APC using an RC-XD",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_safehouse_purchase",
+      "name": "Dipped in Gold",
+      "description": "Purchase all Safehouse and Player Upgrades in Campaign",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_safehouse_puzzles",
+      "name": "The Puzzles, Mason",
+      "description": "Complete all Safehouse Puzzles in Campaign",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_remote_knife",
+      "name": "Seek & Destroy",
+      "description": "Get 2 Kills with a single remote controlled Throwing Knife from at least 50 meters away in Campaign",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_adrenaline",
+      "name": "Rapid Reflexes",
+      "description": "Get 5 Headshot Kills during a single use of the Adrenaline Stim in Campaign",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_takedowns",
+      "name": "Close Combat Specialist",
+      "description": "Perform 10 takedowns in Campaign",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_sp_killstreak",
+      "name": "Destructive Wake",
+      "description": "Get 5 or more Kills with a single Scorestreak in Campaign",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "Call of Duty®: Black Ops 6 - Campaign"
+    },
+    {
+      "api_name": "t10_mp_palehorse",
+      "name": "The Pale Horse Arrives",
+      "description": "Get 500 Eliminations in Multiplayer",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_podiumfinish",
+      "name": "Podium Finish",
+      "description": "Win 25 Multiplayer Matches",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_rushhour",
+      "name": "Rush Hour",
+      "description": "Get a Double Kill with the RC-XD in Multiplayer",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_redcarpet",
+      "name": "Red Carpet",
+      "description": "Get featured in the Best Play 3 times in Multiplayer",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_doingyourpart",
+      "name": "Doing Your Part",
+      "description": "Complete the Training Course in Multiplayer",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_betrayal",
+      "name": "Betrayal",
+      "description": "Kill an enemy from behind at close range while disguised by the Sleeper Agent",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_heavyordinance",
+      "name": "Heavy Ordinance Specialist",
+      "description": "Destroy 50 Aerial Scorestreaks with Launchers in Multiplayer",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_mp_stylishkill",
+      "name": "Stylish Kill",
+      "description": "Get 75 Eliminations while having an active Combat Speciality Perk in Multiplayer",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "Call of Duty®: Black Ops 6 - Multiplayer"
+    },
+    {
+      "api_name": "t10_zm_complete_quartz_mq",
+      "name": "No Mo' Modi",
+      "description": "Get out of jail, but not for free",
+      "hidden": true,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_culinary_delight",
+      "name": "Culinary Delight",
+      "description": "In Terminus, consume a fish cooked with a special ingredient",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_treasure_hunter",
+      "name": "Treasure Hunter",
+      "description": "In Terminus, find the final Talisman",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_complete_garnet_mq",
+      "name": "Bye-Bye, Dark Aether",
+      "description": "Help the lost scientist complete his experiment",
+      "hidden": true,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_world_domination",
+      "name": "World Domination",
+      "description": "In Liberty Falls, tap into your Supervillain side",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_deadwood",
+      "name": "Deadwood",
+      "description": "In Liberty Falls, achieve a sporting high score",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_knowyourenemy",
+      "name": "To Know Your Enemy...",
+      "description": "Get 100 Kills while using Mutant Injections in Zombies",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_cyberized",
+      "name": "Cyberized",
+      "description": "Research all Augments for 10 Items in Zombies",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "t10_zm_annihilation",
+      "name": "Annihilation",
+      "description": "Get 100 Elite Zombie Eliminations in Zombies",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "Call of Duty®: Black Ops 6 - Zombies"
+    },
+    {
+      "api_name": "jup_sp_boundandmagged",
+      "name": "No Such Thing as Too Many",
+      "description": "Find and use all Armaments in Open Combat Missions",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_timeforanewplan",
+      "name": "Dialed In",
+      "description": "Customize your loadout in every Open Combat Mission",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_professionalhoarder",
+      "name": "Gearhead",
+      "description": "Collect all Weapons and Field Upgrades from Supply Boxes in Open Combat Missions",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_partyfavors",
+      "name": "Sample Platter",
+      "description": "Use 5 different Armaments in Open Combat Missions",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_engineeringdegree",
+      "name": "I Call Shotgun!",
+      "description": "Drive a vehicle with a Sentry Gun on the back and have it kill 5 enemies",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_iliketopretendihaveaplan",
+      "name": "Tag, You're it!",
+      "description": "Use the Spotter Scope to tag 60 enemies or items in Open Combat Missions",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_suit_up",
+      "name": "Bulletproof",
+      "description": "Find all Plate Carrier Upgrades in Open Combat Missions",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_haveyoutriedturningitoff",
+      "name": "Have You Tried Turning it Off and On?",
+      "description": "Use a Shock Stick to disable an enemy Sentry Gun",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_thatsonewaytodoit",
+      "name": "That's One Way to Do It...",
+      "description": "Destroy an airborne enemy helicopter with a Mortar Strike",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_heycatch",
+      "name": "Hey, Catch!",
+      "description": "Throw and hit an enemy directly with a Flammable Cannister then blow them up with it",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_frequentflier",
+      "name": "Frequent Flyer",
+      "description": "BASE jump and travel more than 150 m with your parachute",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_driveby",
+      "name": "High Wire Act",
+      "description": "Kill 10 enemies while using a zipline",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_whatthehellkindofnameis",
+      "name": "Never Bury Your Enemies Alive",
+      "description": "Complete the campaign",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_141ready",
+      "name": "141 Ready",
+      "description": "Complete the campaign on Veteran",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_deathpenalty",
+      "name": "Death Row",
+      "description": "Kill 12 enemies while descending in the panopticon in 'Operation 627'",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_fightorflight",
+      "name": "Floater",
+      "description": "Parachute off a Gantry Crane onto the roof of the Harbormaster's Building in 'Precious Cargo'",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_jackofallweapons",
+      "name": "Helo Hat Trick",
+      "description": "Destroy each objective helicopter in 'Reactor' with a different Armament",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_cccollateral",
+      "name": "2-fer",
+      "description": "Using the EBR-14, kill 2 enemies with 1 bullet 5 times in 'Payload' without sounding the alarm",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_oldhabitsdiehard",
+      "name": "Back in the Field",
+      "description": "Acquire the Major's keycard in 'Deep Cover' within 90 seconds without being detected",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_shotblocked",
+      "name": "Shot Blocked",
+      "description": "Shoot the gun out of the air in 'Flashpoint' before a terrorist catches it",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_enjoythelittlethings",
+      "name": "Think She'll Notice?",
+      "description": "Destroy all of the cars in the mansion garage in 'Oligarch'",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_fullsweep",
+      "name": "Elevator Out of Order",
+      "description": "Reach the roof in 'Highrise' under 45 seconds",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_hushhush",
+      "name": "Snow Angel",
+      "description": "Execute the forest sniper in 'Frozen Tundra' with a takedown",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_hitchhiker",
+      "name": "Hitchhiker",
+      "description": "Defuse the bomb on the truck in 'Gora Dam' while it is in motion",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_sp_yourtaxdollarsatwork",
+      "name": "Your tax dollars at work",
+      "description": "Use a missile to take out a single enemy in 'Danger Close'",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "Call of Duty®: Modern Warfare® III - Campaign"
+    },
+    {
+      "api_name": "jup_mp_thefirststep",
+      "name": "The First Step",
+      "description": "Reach Level 55",
+      "hidden": false,
+      "group_id": 13,
+      "group_name": "Call of Duty®: Modern Warfare® III - Multiplayer"
+    },
+    {
+      "api_name": "jup_ob_andsoitbegins",
+      "name": "And So It Begins",
+      "description": "Successfully Exfil in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_writeoff",
+      "name": "Write Off",
+      "description": "Kill 500 Enemies using an Insured Weapon in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_perkaholic",
+      "name": "Perkaholic",
+      "description": "Have 9 perks active at the same time in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_gravestone",
+      "name": "Gravestone",
+      "description": "Kill 100 Zombies with a vehicle in a single deployment in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_backfromthedead",
+      "name": "Back From The Dead",
+      "description": "Reclaim your gear from a Tombstone in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_helpfulstranger",
+      "name": "Helpful Stranger",
+      "description": "Revive a player from a different Squad in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_youcanpetthedog",
+      "name": "You Can Pet The Dog",
+      "description": "Pet a Hellhound in MWZ",
+      "hidden": true,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_hiredgun",
+      "name": "Hired Gun",
+      "description": "Complete 20 Contracts in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_seeingred",
+      "name": "Seeing Red",
+      "description": "Complete 5 Contracts in the High Threat Zone in a single deployment in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_theend",
+      "name": "The End?",
+      "description": "Complete Act III in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_slaughterhouse",
+      "name": "Slaughterhouse",
+      "description": "Kill 50,000 total Enemies in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_conqueror",
+      "name": "Conqueror",
+      "description": "Defeat a Warlord in MWZ",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "jup_ob_oneagainstall",
+      "name": "One Against All",
+      "description": "Kill Orcus while in a 6 person squad in MWZ",
+      "hidden": true,
+      "group_id": 12,
+      "group_name": "Call of Duty®: Modern Warfare® III - Zombies"
+    },
+    {
+      "api_name": "acrappywaytodie",
+      "name": "A Crappy Way to Die",
+      "description": "Kill the enemy in the porta-potty.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "backpackguy",
+      "name": "Backpack Guy",
+      "description": "Kill gassed or blinded enemies using a Molotov, Semtex and Frag in 'Prison Break'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "crocodile",
+      "name": "Crocodile",
+      "description": "Shoot three enemies while underwater in 'Wetwork'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "daredevil",
+      "name": "Daredevil",
+      "description": "While affected by one Flashbang, kill two enemies in the Campaign or in Co-op.\t",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "gentlemanthief",
+      "name": "Gentleman Thief",
+      "description": "Open three safes in the Campaign.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "ghostintraining",
+      "name": "Ghost-in-Training",
+      "description": "Reach the penthouse in 'El Sin Nombre' without killing anyone or triggering the alarm.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "mustbewind",
+      "name": "Must be Wind",
+      "description": "Rescue the hostages in 'Countdown' without the enemies firing their weapons.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "nessy",
+      "name": "Nessie",
+      "description": "Reach the barge without being seen in 'Wetwork'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "nobodywasthere",
+      "name": "Nobody was There",
+      "description": "Never trigger the alarm in 'Recon by Fire'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "noshootwounded",
+      "name": "Gunless",
+      "description": "Finish 'Alone' without firing a gun.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "notimetolose",
+      "name": "No time to lose",
+      "description": "Complete the CCTV sequence in four minutes.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "onehijack",
+      "name": "Keeping this One",
+      "description": "Reach Price using the first vehicle you hijack.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "practicemakesperfect",
+      "name": "Practice makes Perfect",
+      "description": "Shoot all the targets in the training area in 'Ghost Team'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "spfinish",
+      "name": "Time for Pints",
+      "description": "Finish the Campaign on any difficulty.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "testdrive",
+      "name": "Test Drive",
+      "description": "Drive five vehicle types in 'Violence and Timing'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "thefloorislava",
+      "name": "Don’t touch the deck!",
+      "description": "In 'Dark Water' advance 90 meters towards the front of the ship without touching the deck.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "vetfinish",
+      "name": "Cutting heads off Snakes",
+      "description": "Finish all Campaign missions on Veteran or Realism difficulty.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "wallofduty",
+      "name": "Wall of Duty",
+      "description": "Kill three Enemies with the Riot Shield in the Campaign or in Co-op.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "fullsse",
+      "name": "Full SSE",
+      "description": "Find 20 intel fragments in Co-op.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "noalarmbadsit",
+      "name": "Going Dark",
+      "description": "Complete 'Low Profile' without triggering any Alarms.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "onestarcp",
+      "name": "Only the Beginning",
+      "description": "Earn at least one Star in Co-op.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "threestarbadsit",
+      "name": "Night Fight",
+      "description": "Earn three Stars in 'Low Profile'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "threestarobservatory",
+      "name": "Kings of the Mountain",
+      "description": "Earn three Stars in 'Defender: Mt. Zaya'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    },
+    {
+      "api_name": "threestarvehesc",
+      "name": "Hellride",
+      "description": "Earn three Stars in 'Denied Area'.",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "Call of Duty®: Modern Warfare® II - Campaign & Co-op"
+    }
+  ]
+}

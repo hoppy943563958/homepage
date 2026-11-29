@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 11/15 复习归档</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/15）</h1>
+  <p>滚动 30 题成绩 21/30。先不要往下翻「对答案」，把这 9 道错题再口答一遍，再说出为什么。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">今日成绩</div><div class="v">21/30</div></div>
+  <div class="metric"><div class="k">要过的错题</div><div class="v">9 道</div></div>
+  <div class="metric"><div class="k">建议用时</div><div class="v">15–20 分钟</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 9 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">怎么过这 9 道</div>
+  只点对字母还不够，要能说出机制。选对但只写「记忆」的题，也要用自己的话讲一遍。过完就停，不必再做晚间复盘。
+</div>
+<p><a href="today.html" style="color:var(--accent)">查看 11/16 今日复习（27/30）</a> · <a href="today-1114.html" style="color:var(--accent)">查看 11/14 复习归档（13/20）</a></p>
+<h2>先自测（先别往后翻）</h2>
+<div class="card"><div><span class="qnum">Q1</span>订单库存用了 Amazon RDS 的 Multi-AZ 部署。主实例所在可用区突然故障，RDS 完成自动故障转移后，应用还要不要把连接地址改成一个新的终端节点？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 必须改成备用实例的全新终端节点</li><li>B. 不用改地址，同一个终端节点会指向新的主实例</li><li>C. 必须先在 Amazon Route 53 里手工添加一条新记录</li><li>D. 必须先恢复快照，再用快照给出的新地址连接</li></ol></div><div class="card"><div><span class="qnum">Q5</span>要把一个域名解析到网站的公网 IP，应使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS Direct Connect</li><li>B. Amazon CloudFront</li><li>C. Amazon Route 53</li><li>D. AWS Transit Gateway</li></ol></div><div class="card"><div><span class="qnum">Q8</span>私有子网里的 EC2 需要访问互联网下载补丁，但不允许互联网主动连进来。应使用什么？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 只附加互联网网关（Internet Gateway）就够了</li><li>B. NAT 网关（NAT Gateway）</li><li>C. Amazon CloudFront</li><li>D. AWS Direct Connect</li></ol></div><div class="card"><div><span class="qnum">Q9</span>同一区域里、跨多个可用区的多台 EC2，需要同时挂载同一个共享文件系统。应选择哪个？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon EBS</li><li>B. Amazon EFS</li><li>C. Amazon S3 Glacier</li><li>D. AWS Snowball</li></ol></div><div class="card"><div><span class="qnum">Q10</span>下单高峰时，网站接单的速度比后厨处理快，希望先把请求排起来再处理。应使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon SQS</li><li>B. Amazon Route 53</li><li>C. AWS Artifact</li><li>D. Amazon Macie</li></ol></div><div class="card"><div><span class="qnum">Q18</span>审计需要你提供 AWS 的合规报告（例如 SOC、PCI）。应到哪个服务下载？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS Artifact</li><li>B. Amazon Inspector</li><li>C. AWS Shield</li><li>D. Amazon QuickSight</li></ol></div><div class="card"><div><span class="qnum">Q23</span>要查看 EC2 的 CPU 利用率，并在过高时发出报警。应使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS CloudTrail</li><li>B. Amazon CloudWatch</li><li>C. AWS Config</li><li>D. AWS Artifact</li></ol></div><div class="card"><div><span class="qnum">Q26</span>要把几十 TB 数据从本地机房迁到 Amazon S3，但网络带宽不够。常用哪类服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS Snow 系列（例如 Snowball）</li><li>B. Amazon ElastiCache</li><li>C. Amazon SNS</li><li>D. AWS WAF</li></ol></div><div class="card"><div><span class="qnum">Q28</span>希望用模板重复创建同样的 VPC、安全组和 EC2，减少手工点击。应使用哪个服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. AWS CloudFormation</li><li>B. Amazon Macie</li><li>C. AWS Artifact</li><li>D. Amazon Rekognition</li></ol></div>
+<h2>对答案</h2>
+<div class="card">
+  <div><span class="qnum">Q1</span>订单库存用了 Amazon RDS 的 Multi-AZ 部署。主实例所在可用区突然故障，RDS 完成自动故障转移后，应用还要不要把连接地址改成一个新的终端节点？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>错把「重连」当成「改终端节点」。</p>
+  <p><strong>下次看什么：</strong>下次记住：Multi-AZ 故障转移时，同一个终端节点的名称记录会指向新主实例。已有连接需要重连，但地址不用改。</p>
+</div><div class="card">
+  <div><span class="qnum">Q5</span>要把一个域名解析到网站的公网 IP，应使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">C</span>。</p>
+  <p><strong>错在哪：</strong>把 Direct Connect 当成了域名解析。</p>
+  <p><strong>下次看什么：</strong>下次记住：域名翻译成 IP 是 Route 53；Direct Connect 是专线。</p>
+</div><div class="card">
+  <div><span class="qnum">Q8</span>私有子网里的 EC2 需要访问互联网下载补丁，但不允许互联网主动连进来。应使用什么？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>以为只加互联网网关，私有子网就能出网且外面进不来。</p>
+  <p><strong>下次看什么：</strong>下次记住：这种「只出不进」用 NAT 网关。互联网网关是给有公网 IP 的公有子网做双向连通。</p>
+</div><div class="card">
+  <div><span class="qnum">Q9</span>同一区域里、跨多个可用区的多台 EC2，需要同时挂载同一个共享文件系统。应选择哪个？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把 EBS 当成了共享文件系统。</p>
+  <p><strong>下次看什么：</strong>下次记住：多台 EC2 跨可用区同时挂载，用 EFS；EBS 主要给单台实例。</p>
+</div><div class="card">
+  <div><span class="qnum">Q10</span>下单高峰时，网站接单的速度比后厨处理快，希望先把请求排起来再处理。应使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>把 Artifact 当成了排队。</p>
+  <p><strong>下次看什么：</strong>下次记住：先排再处理是 SQS；Artifact 是下载合规报告。</p>
+</div><div class="card">
+  <div><span class="qnum">Q18</span>审计需要你提供 AWS 的合规报告（例如 SOC、PCI）。应到哪个服务下载？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>把 Inspector 当成了合规报告入口。</p>
+  <p><strong>下次看什么：</strong>下次记住：SOC、PCI 报告去 Artifact 下载；Inspector 做漏洞评估。</p>
+</div><div class="card">
+  <div><span class="qnum">Q23</span>要查看 EC2 的 CPU 利用率，并在过高时发出报警。应使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>错在哪：</strong>把 CloudTrail 当成了看 CPU 和报警。</p>
+  <p><strong>下次看什么：</strong>下次记住：指标和报警是 CloudWatch；CloudTrail 记录 API 调用。</p>
+</div><div class="card">
+  <div><span class="qnum">Q26</span>要把几十 TB 数据从本地机房迁到 Amazon S3，但网络带宽不够。常用哪类服务？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>把 ElastiCache 当成了搬家工具。</p>
+  <p><strong>下次看什么：</strong>下次记住：带宽不够搬几十 TB，用 Snow 系列；ElastiCache 是内存缓存。</p>
+</div><div class="card">
+  <div><span class="qnum">Q28</span>希望用模板重复创建同样的 VPC、安全组和 EC2，减少手工点击。应使用哪个服务？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>错在哪：</strong>把 Rekognition 当成了基础设施模板。</p>
+  <p><strong>下次看什么：</strong>下次记住：用模板重复创建 VPC、安全组和 EC2，是 CloudFormation。</p>
+</div>
+<div class="callout ok">
+  <div class="lead">今天选对、但理由还不稳的点</div>
+  S3 阻止公共访问、合并计费、Lambda 计价、安全组、IAM 角色、有状态、Secrets Manager、SCP 等，有的只写了「记忆」。下次不仅要选对，还要能说出那一句话机制。
+</div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

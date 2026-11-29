@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/14）</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html" class="active">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/14）</h1>
+  <p>今天混合卷 20 题对 13。下午只过这 7 道错题：先自己说出正确答案和一句理由，再揭答案。15 到 20 分钟过完就停。</p>
+</header>
+<div class="meta"><div class="metric"><div class="k">今日成绩</div><div class="v">13/20</div></div><div class="metric"><div class="k">下午要过</div><div class="v">7 道错题</div></div><div class="metric"><div class="k">建议用时</div><div class="v">15–20 分钟</div></div><div class="metric"><div class="k">距考试</div><div class="v">约 10 天</div></div></div>
+
+<div class="callout">
+  <div class="lead">今天下午怎么用（15–20 分钟）</div>
+  先只看「先自测」那 7 道，自己说出正确答案和一句为什么。再说下去看「对答案」。说不出来的，把「下次看什么」读两遍。不要再开新题，过完就停，晚上不用再复盘。
+</div>
+<h2>怎么过这 7 道</h2>
+<ol class="howto">
+  <li>先自测：看题干，遮住后面的答案页。</li>
+  <li>再对答案：核对你刚才说的，重点看图和「下次看什么」。</li>
+  <li>说不清的读两遍。7 道过完就收工。</li>
+</ol>
+
+
+<h2>先自测（先别往后翻）</h2>
+<div class="card"><span class="qnum">1</span><b>RDS 多可用区故障后，应用怎么连新主库？</b>
+<p>主数据库所在的可用区挂了。连接地址要不要改？为什么？</p></div>
+<div class="card"><span class="qnum">2</span><b>把静态网站分发到全球，让用户走就近节点，用什么？</b>
+<p>是 VPC，还是别的服务？为什么？</p></div>
+<div class="card"><span class="qnum">3</span><b>谁给 EC2 实例的操作系统打补丁？</b>
+<p>是 AWS，还是客户？Lambda、RDS 呢？</p></div>
+<div class="card"><span class="qnum">4</span><b>S3 存储桶默认怎么处理公共访问？</b>
+<p>桶名公开会不会自动放行？安全组管不管 S3？正确做法是什么？</p></div>
+<div class="card"><span class="qnum">5</span><b>Amazon Route 53 主要做什么？</b>
+<p>它是存对象、租服务器，还是别的？说一句它到底干嘛。</p></div>
+<div class="card"><span class="qnum">6</span><b>多个账户合并计费，最主要的好处是什么？</b>
+<p>是再签一份承诺拿折扣，还是用量加在一起？为什么？</p></div>
+<div class="card"><span class="qnum">7</span><b>跑代码却不想管服务器，按调用计费，空闲几乎不花钱，用什么？</b>
+<p>是 EC2 按需实例，还是别的？两者计费方式有什么不同？</p></div>
+
+
+<h2>对答案</h2>
+
+<div class="card">
+<h3><span class="qnum">1</span>RDS 多可用区：继续用原来的终端节点</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>改成新的终端节点。错在哪：把「主库换了机器」理解成「地址也换了」。</div>
+<div class="flow">
+  <div class="box">应用</div><div class="arrow">→</div>
+  <div class="box main">原终端节点（不变）</div><div class="arrow">→</div>
+  <div class="box">DNS 改指向</div><div class="arrow">→</div>
+  <div class="box">新主库</div>
+</div>
+<p>下次看什么：切换时地址不变，DNS 会指到新的主库，应用不用改连接串。</p>
+<p class="kou">口诀：店还是那个门牌，货架换了，导航自己改路。</p>
+</div>
+
+<div class="card">
+<h3><span class="qnum">2</span>全球就近分发：CloudFront，不是 VPC</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>Amazon VPC。错在哪：把「网络」想成了 VPC。</div>
+<div class="flow">
+  <div class="box">全球用户</div><div class="arrow">→</div>
+  <div class="box main">CloudFront 边缘小卖部</div><div class="arrow">→</div>
+  <div class="box">网站内容</div>
+</div>
+<p>VPC 是你的后厨，不负责把内容送到世界各地。</p>
+<p>下次看什么：VPC 是账户里的私有网络；全球就近分发用的是 CloudFront。</p>
+<p class="kou">口诀：边缘小卖部就近取货，后厨不对外开店。</p>
+</div>
+
+<div class="card">
+<h3><span class="qnum">3</span>EC2 操作系统补丁：由客户打</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>AWS。错在哪：把 EC2 当成了全托管服务。</div>
+<div class="flow">
+  <div class="box">EC2 操作系统</div><div class="arrow">→</div>
+  <div class="box main">客户打补丁</div>
+  <span style="width:12px"></span>
+  <div class="box">Lambda / RDS 底层</div><div class="arrow">→</div>
+  <div class="box main">AWS 负责</div>
+</div>
+<p>下次看什么：EC2 的操作系统在客户这边，补丁由你来打；Lambda、RDS 的底层才由 AWS 负责。</p>
+<p class="kou">口诀：你租的店，店里的系统你来养。</p>
+</div>
+
+<div class="card">
+<h3><span class="qnum">4</span>S3 默认挡住公共访问</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>桶名公开就自动允许公共访问。错在哪：把桶名和「是否公开」绑在一起了。</div>
+<div class="row"><div class="t">桶名</div><div class="d">只是标识，不会因此公开</div></div>
+<div class="row"><div class="t">默认</div><div class="d">挡住公共访问</div></div>
+<div class="row"><div class="t">要放行</div><div class="d">用桶策略或 IAM 按身份放行</div></div>
+<div class="row"><div class="t">安全组</div><div class="d">管不了 S3；Principal * 等于对外公开</div></div>
+<p class="kou">口诀：柜子默认上锁，名字公开不等于门开着。</p>
+</div>
+
+<div class="card">
+<h3><span class="qnum">5</span>Route 53 是 DNS，不是货架也不是服务器</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>存储对象和静态网站文件。错在哪：和 S3、EC2 的职责混了。</div>
+<div class="flow">
+  <div class="box main">Route 53 = 门牌 / DNS</div>
+  <div class="box">S3 = 对象柜</div>
+  <div class="box">EC2 = 租服务器</div>
+</div>
+<p>下次看什么：存对象的是 S3，租服务器的是 EC2，解析域名的是 Route 53，也可做健康检查和流量路由。</p>
+<p class="kou">口诀：门牌查询，不是货架，也不是厨房。</p>
+</div>
+
+<div class="card">
+<h3><span class="qnum">6</span>合并计费：用量合并拿更低单价</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>再签一份额外承诺，拿到更多折扣。错在哪：把「合并账单」理解成「再签承诺」。</div>
+<div class="row"><div class="t">对的理解</div><div class="d">几个账户用量加在一起，更容易跨过更低单价的阶梯，还可共享部分预留或折扣</div></div>
+<div class="row"><div class="t">不是这个</div><div class="d">不是再去多签一份长期承诺，也不会自动升到 Enterprise 支持</div></div>
+<p class="kou">口诀：几家店用量加在一起拿批发价，不是再签一张新合同。</p>
+</div>
+
+<div class="card">
+<h3><span class="qnum">7</span>不想管服务器、按调用计费：用 Lambda</h3>
+<div class="callout danger"><div class="lead">你今天选了</div>EC2 按需实例。错在哪：按需实例开着就在计费，还要自己管系统。</div>
+<div class="flow">
+  <div class="box">请求来了</div><div class="arrow">→</div>
+  <div class="box main">Lambda 跑完计费</div><div class="arrow">→</div>
+  <div class="box">空闲几乎不花钱</div>
+</div>
+<p>EC2 是店开着就烧租金。</p>
+<p>下次看什么：不想管服务器、按调用计费，用的是 Lambda。</p>
+<p class="kou">口诀：客人来了再做一杯再收费；店开着就烧租金的是 EC2。</p>
+</div>
+
+
+<h2>今天选对了，但理由还不稳</h2>
+<p>下午不用重做这些题。先记一句，明天滚动卷里可能会再遇到。</p>
+<div class="row"><div class="t">Developer ≠ Basic</div><div class="d">要工作时间工单和聊天，选 Developer。Basic 没有人工工单。</div></div>
+<div class="row"><div class="t">看账单不能改资源</div><div class="d">开只能看账单的 IAM 权限，不要共享根用户，也不要把账单公开。</div></div>
+<div class="row"><div class="t">根用户</div><div class="d">只做开户级任务，日常用 IAM。开了 MFA 也不能当日常账号。</div></div>
+<div class="row"><div class="t">安全组默认</div><div class="d">默认拒绝入站、允许出站；要放行入站就自己加规则。</div></div>
+<div class="row"><div class="t">ElastiCache</div><div class="d">把常用数据放在内存里，减轻数据库压力并加快读取。</div></div>
+
+<h2>从明天到考试</h2>
+<p>每天 30 题混合卷，大约 60 到 80 分钟。按权重出题（Domain 3 最多），新题为主，错过的隔一两天插回来，滚动训练，不是单独刷错题本。隔两三天回一次「对照」，用建站那页把考点连到实操。考前三天做一套接近 65 题的限时卷，按 90 分钟做，只补错的。</p>
+
+
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

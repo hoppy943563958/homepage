@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/19）</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html" class="active">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+<header class="hero">
+  <h1>CCP 今日复习（11/19）</h1>
+  <p>滚动 30 题成绩 20/30。10 道未过题（含字母对但机制没讲清的）。先看今天的错误分类和反复弱项，再自测这 10 道。对完后看情境通路图，最后用「30 题全部选项讲解」把今天每道题的 A–D 过一遍。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">今日成绩</div><div class="v">20/30</div></div>
+  <div class="metric"><div class="k">要过的错题</div><div class="v">10 道</div></div>
+  <div class="metric"><div class="k">建议用时</div><div class="v">稍长</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 5 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">怎么过这 10 道</div>
+  只点对字母还不够，要能说出机制。选对但先说不出、说错、或只写「不知道 / 忘了 / 解释不清」的，也记错，要用自己的话再讲一遍。
+</div>
+<p><a href="today-1118.html" style="color:var(--accent)">查看 11/18 复习归档（16/30）</a> · <a href="today-1117.html" style="color:var(--accent)">查看 11/17 复习归档（21/30）</a> · <a href="today-1116.html" style="color:var(--accent)">查看 11/16 复习归档（27/30）</a> · <a href="today-1115.html" style="color:var(--accent)">查看 11/15 复习归档（21/30）</a> · <a href="today-1114.html" style="color:var(--accent)">查看 11/14 复习归档（13/20）</a></p>
+<h2>今天的三类错误</h2>
+<p>按「字母对且机制说清才算过」计，今天是 20/30。下面按类型汇总，题干和原话按实记录。</p>
+<div class="callout danger">
+  <div class="lead">选项错（4 题）</div>
+  <p><strong>Q1</strong> 要查明「谁在什么时间调用了哪些 AWS API」。你选了 A Amazon CloudWatch，正解是 B AWS CloudTrail。你说：「这个是看什么时候发生了什么行为的」。</p>
+  <p><strong>Q2</strong> S3 责任共担，哪一项是客户的责任。你选了 D 为 S3 服务软件打补丁，正解是 B 管理存储数据的加密和访问权限。你说：「软件打补丁属于客户的责任」。把 EC2 客户操作系统补丁套到了 S3。</p>
+  <p><strong>Q23</strong> 全年无休支持，业务关键宕机要 15 分钟响应。你选了 C Business，正解是 D Enterprise。你说：「15分钟落在business enterprise可以全天候」。</p>
+  <p><strong>Q30</strong> 登录还要输入身份验证器上的一次性验证码。你选了 D 安全组，正解是 A 多因素认证（MFA）。你说：「解释不了」。</p>
+</div>
+<div class="callout danger">
+  <div class="lead">选项对但解释不清或说错（6 题）</div>
+  <p><strong>Q4</strong> 根用户最佳实践，你选对了 B，但说：「IAM策略用于临时访问 根目录则用于少数」。根用户那半句对，IAM 策略不是临时访问（临时凭证是角色 + STS）。</p>
+  <p><strong>Q14</strong> 多账户统一账单并集中限制能用的服务，你选对了 A Organizations，先说组织起来可以统一支付并获得更低单价，后补「IAM只是个临时协议」。统一账单对，但没说清 SCP，且把 IAM 说错。</p>
+  <p><strong>Q15</strong> 单机低延迟磁盘做操作系统盘，你选对了 B EBS，后说「S3是物理存储 EFS是快闪存储」。选项对、解释错。</p>
+  <p><strong>Q16</strong> 多台 EC2 同时读写同一套文件共享，你选对了 C EFS，后说「EBS是操作系统盘 实例存储是对象存储不能作为系统盘」。选项对、解释错（把上一题套过来，实例存储不是对象存储）。</p>
+  <p><strong>Q18</strong> 毫秒级键值库并按请求自动扩展，你选对了 B DynamoDB，说「毫秒级读写就是DynamoDB」，被要求对比 RDS 和 Redshift 后回「不知道」。</p>
+  <p><strong>Q22</strong> 带宽有限、用离线设备搬几十 TB，你选对了 A Snowball，但说「snapshot快闪搬运数据 都需要物理专线进行数据直连」。选项对、解释错。</p>
+</div>
+<div class="callout ok">
+  <div class="lead">理由对但选项错</div>
+  今天没有这类题。
+</div>
+<h2>和前几天对照：反复错的点</h2>
+<p>只对照现有备考页和 11/14–11/18 的记录，不另作推测。</p>
+<div class="row"><div class="t">CloudWatch ↔ CloudTrail · 今日回潮</div><div class="d">11/15 把看 CPU 利用率和报警选成了 CloudTrail。今天 Q1 方向反了：把「谁在何时调用了哪些 API」选成了 CloudWatch。同一对服务，两边都容易认反。</div></div>
+<div class="row"><div class="t">EBS ↔ EFS ↔ S3 ↔ 实例存储 · 今日仍错（机制）</div><div class="d">11/15 把多机共享文件选成 EBS；11/17 把单机盘选成 S3，还有一道把共享文件选成 EFS 却说不知道；11/18 连续多道把 EBS、EFS、FSx 互认错，并把实例存储当成会像 EBS 一样保留。今天 Q15、Q16 字母对了，但把 S3 说成物理存储、EFS 说成快闪存储、实例存储说成对象存储。</div></div>
+<div class="row"><div class="t">RDS ↔ DynamoDB ↔ Redshift · 今日机制没讲清</div><div class="d">11/17 连续两道把 RDS 相关题选成 DynamoDB；11/18 多表关联+事务机制说到一起回滚，字母仍选成 DynamoDB。今天 Q17 托管关系库选对了 RDS；Q18 毫秒级键值字母对了，但对不上 RDS，也说不清 Redshift 是数据仓库。</div></div>
+<div class="row"><div class="t">IAM 被说成临时访问 / 临时协议 · 今日仍错</div><div class="d">11/18 规定谁能读 S3 财务报表，字母选对了 IAM 策略或存储桶策略，却说成「财务报表是临时访问」。今天 Q4 把 IAM 策略说成临时访问，Q14 把 IAM 说成「临时协议」。临时凭证来自角色 + STS，不是 IAM 策略本身。</div></div>
+<div class="row"><div class="t">Organizations / 合并账单 / SCP · 今日机制没讲清</div><div class="d">11/14 把合并账单当成再签一份承诺；11/16 先说错后改，11/17 字母对但说不知道；11/18 合并账单已对。今天 Q14 统一账单说对了，但没说清用来限制账户能用哪些服务的是 SCP，还把 IAM 说错。</div></div>
+<div class="row"><div class="t">责任共担：S3 补丁 ≠ EC2 补丁 · 今日仍错</div><div class="d">11/9、11/14 都错过「EC2 操作系统补丁由客户打」；11/18 这点已经选对。今天 Q2 把那套「软件打补丁属于客户」套到了 S3。S3 服务软件补丁由 AWS 负责，客户管加密和访问权限。</div></div>
+<div class="row"><div class="t">Snowball 离线搬运 · 今日机制没讲清</div><div class="d">11/15 把带宽不够搬几十 TB 选成了 ElastiCache。今天 Q22 字母选对了 Snowball，却说成 snapshot 快闪搬运，还以为要走物理专线。Snowball 是寄物理设备，不是快照，也不是 Direct Connect。</div></div>
+<div class="row"><div class="t">支持计划响应时间 · 今日仍错</div><div class="d">更早的四域短测里，曾把 Developer 选成 Basic；11/18 已能分清 Basic 没有技术工单、Developer 是工作时间邮件技术支持。今天 Q23 把 15 分钟业务关键响应选成了 Business。Business 是 7×24、生产宕机约 1 小时；15 分钟是 Enterprise。</div></div>
+<div class="row"><div class="t">MFA ≠ 安全组 · 今日仍错</div><div class="d">11/14 混合卷里根用户、安全组本身是过关的。11/17、11/18 多次把「谁能读 / 删 S3」说成靠安全组。今天 Q30 是登录还要一次性验证码，选成了安全组，并且解释不了。安全组管端口和流量，不管登录验证码。</div></div>
+
+<div class="callout ok">
+  <div class="lead">今天对上、以前弱的（防回潮）</div>
+  <p><strong>WAF / Shield：</strong>11/16 先说不出，11/18 机制说对却把 SQL 注入和 XSS 选成 Shield。今天 Q11、Q12 都过了：过滤注入和 XSS 用 WAF，默认的网络层/传输层 DDoS 保护是 Shield Standard。</p>
+  <p><strong>SQS / SNS：</strong>11/15 排队选错，11/16 把 SQS 当成缓存，11/17 一次通知多人没分清。今天 Q26 过了：排队用 SQS，SNS 做广播通知。</p>
+  <p><strong>CloudFront：</strong>11/14 把全球就近分发选成 VPC，后来对过，11/18 也对。今天 Q8 过了。</p>
+  <p><strong>Route 53：</strong>11/14、11/15 都把它和存对象、连公网或租服务器搞混，11/18 已对。今天 Q25 过了：域名解析加健康检查故障转移用 Route 53。后三个选项（Direct Connect、CloudFront、ELB）不是检测工具。</p>
+  <p><strong>CloudFormation：</strong>11/15 把用模板重复建资源选成了 Rekognition。今天 Q24 过了。</p>
+  <p><strong>KMS：</strong>11/17 字母对但解释不了，11/18 已对。今天 Q21 过了。注意：WAF 不是检测设备。</p>
+  <p><strong>Lambda vs EC2：</strong>11/9、11/14 把按调用跑代码选成一直开着的 EC2 按需，11/18 已对。今天 Q20 过了。</p>
+  <p><strong>另外今天也站稳的：</strong>Q3 Spot（11/16 回潮选成按需，11/18 已对）、Q5 给实例附加 IAM 角色、Q6 多可用区提高可用性、Q10 Artifact、Q13 Budgets（Cost Explorer 也能看趋势和预测，但超过设定金额就通知是 Budgets）。</p>
+</div>
+<h2>今晚对照里钉住的句子</h2>
+<div class="row"><div class="t">CloudWatch ↔ CloudTrail</div><div class="d">看指标、日志和告警用 CloudWatch；查谁在何时调了哪个 API 用 CloudTrail。</div></div>
+<div class="row"><div class="t">S3 责任共担</div><div class="d">S3 服务软件补丁、底层硬件和机房制冷由 AWS 负责；客户管数据加密和访问权限。不要把 EC2 的系统补丁责任套到 S3。</div></div>
+<div class="row"><div class="t">根用户 ↔ IAM 策略 ↔ 角色 + STS</div><div class="d">日常用 IAM 用户或角色，根用户只做少数账户级任务并开 MFA。IAM 策略是权限文档，不是临时访问；临时凭证来自角色 + STS。</div></div>
+<div class="row"><div class="t">Organizations ↔ IAM</div><div class="d">统一账单，再用 SCP 限制账户能用哪些服务，是 Organizations。IAM 管的是单个账户内部权限，不是临时协议。</div></div>
+<div class="row"><div class="t">EBS ↔ EFS ↔ S3 ↔ 实例存储</div><div class="d">EBS 是单机块存储，可做系统盘；EFS 是多机共享文件；S3 是对象存储，不是物理盘，也不能当普通磁盘挂上去；实例存储是宿主机上的临时磁盘，不是对象存储。</div></div>
+<div class="row"><div class="t">DynamoDB ↔ RDS ↔ Redshift</div><div class="d">托管键值、毫秒级、按请求扩展用 DynamoDB；关系型用 RDS；数据仓库用 Redshift。</div></div>
+<div class="row"><div class="t">Snowball</div><div class="d">寄物理设备离线搬数据。不是快照，也不是专线。Direct Connect 是专线，S3 Transfer Acceleration 仍走公网加速上传。</div></div>
+<div class="row"><div class="t">支持计划</div><div class="d">15 分钟业务关键响应是 Enterprise；Business 是 7×24，生产宕机约 1 小时。Basic 没有技术工单；Developer 是工作时间支持。</div></div>
+<div class="row"><div class="t">MFA ↔ 安全组</div><div class="d">密码 + 一次性验证码是 MFA。安全组是实例的网络防火墙，管端口和流量，不管登录验证码。</div></div>
+<h2>先自测（先别往后翻）</h2>
+<div class="card"><div><span class="qnum">Q1</span>安全团队需要查明「谁在什么时间调用了哪些 AWS API」。应使用哪项服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Amazon CloudWatch</li><li>B. AWS CloudTrail</li><li>C. AWS Config</li><li>D. Amazon Inspector</li></ol></div><div class="card"><div><span class="qnum">Q2</span>某公司使用 Amazon S3 存储数据。根据 AWS 责任共担模型，下列哪一项是客户的责任？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 维护底层存储设备的硬件</li><li>B. 管理存储数据的加密和访问权限</li><li>C. 维修数据中心的制冷系统</li><li>D. 为 S3 服务软件打补丁</li></ol></div><div class="card"><div><span class="qnum">Q4</span>某公司刚创建 AWS 账户。关于根用户（root user）的最佳实践，下列哪项正确？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 日常运维都用根用户登录，因为权限最全</li><li>B. 启用 MFA，日常操作用 IAM 用户，根用户只用于少数账户级任务</li><li>C. 删除根用户，只保留 IAM 用户</li><li>D. 把根用户访问密钥分享给所有管理员</li></ol></div><div class="card"><div><span class="qnum">Q14</span>某公司有多个 AWS 账户，希望统一支付账单，并集中限制这些账户能使用哪些服务。应使用哪项服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Organizations</li><li>B. IAM</li><li>C. Artifact</li><li>D. CloudFront</li></ol></div><div class="card"><div><span class="qnum">Q15</span>某应用需要一块低延迟的磁盘，挂在一台 Amazon EC2 实例上，用作操作系统盘。应选择哪项存储？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. S3</li><li>B. EBS</li><li>C. EFS</li><li>D. Storage Gateway</li></ol></div><div class="card"><div><span class="qnum">Q16</span>多台 Amazon EC2 实例需要同时读写同一套文件共享。应使用哪项存储？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. S3</li><li>B. EBS</li><li>C. EFS</li><li>D. EC2 实例存储（instance store）</li></ol></div><div class="card"><div><span class="qnum">Q18</span>某应用需要毫秒级响应的键值数据库，并且希望按请求自动扩展、不必自己管理服务器。应使用哪项服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. RDS</li><li>B. DynamoDB</li><li>C. Redshift</li><li>D. S3</li></ol></div><div class="card"><div><span class="qnum">Q22</span>某公司要把几十 TB 数据从本地数据中心迁到 AWS，网络带宽有限，希望用离线设备搬运。应使用哪项服务？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Snowball</li><li>B. CloudFront</li><li>C. Direct Connect</li><li>D. S3 Transfer Acceleration</li></ol></div><div class="card"><div><span class="qnum">Q23</span>某公司需要全年无休的 AWS 技术支持，并且业务关键（business-critical）系统宕机时要在 15 分钟内得到响应。应选择哪一档支持计划？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. Basic</li><li>B. Developer</li><li>C. Business</li><li>D. Enterprise</li></ol></div><div class="card"><div><span class="qnum">Q30</span>登录 AWS 时，除了用户名和密码，还要输入身份验证器上的一次性验证码。这使用的是哪项安全措施？</div><ol class="opts" style="list-style:none;padding-left:0"><li>A. 多因素认证（MFA）</li><li>B. 最小权限原则</li><li>C. 服务控制策略（SCP）</li><li>D. 安全组</li></ol></div>
+<h2>对答案</h2>
+<div class="card">
+  <div><span class="qnum">Q1</span>安全团队需要查明「谁在什么时间调用了哪些 AWS API」。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>你当时说：</strong>这个是看什么时候发生了什么行为的</p>
+  <p><strong>错在哪：</strong>把「谁在何时调用了哪些 API」理解成 CloudWatch 在看「什么时候发生了什么行为」。查 API 调用要用 CloudTrail；CloudWatch 看的是指标、日志和告警。</p>
+  <p><strong>下次看什么：</strong>要查明「谁在什么时间调用了哪些 AWS API」，应使用 AWS CloudTrail。它记录账户中的 API 调用。Amazon CloudWatch 看的是指标、日志和告警，不是查谁调用了哪个 API。AWS Config 跟踪资源配置变化，Amazon Inspector 做漏洞评估。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q2</span>某公司使用 Amazon S3 存储数据。根据 AWS 责任共担模型，下列哪一项是客户的责任？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>你当时说：</strong>软件打补丁属于客户的责任</p>
+  <p><strong>错在哪：</strong>把「软件打补丁属于客户的责任」套到了 S3。那是 EC2 操作系统补丁的责任划分。S3 服务软件补丁由 AWS 负责，客户管的是数据加密和访问权限。</p>
+  <p><strong>下次看什么：</strong>在责任共担模型里，Amazon S3 是托管服务：底层硬件、数据中心制冷、以及 S3 服务软件补丁由 AWS 负责。客户的责任是管理存储数据的加密和访问权限。不要把 EC2 上「客户给操作系统打补丁」那套责任套到 S3。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q4</span>某公司刚创建 AWS 账户。关于根用户（root user）的最佳实践，下列哪项正确？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。字母对，但机制没过关，按规则不算分。</p>
+  <p><strong>你当时说：</strong>IAM策略用于临时访问 根目录则用于少数</p>
+  <p><strong>错在哪：</strong>字母选对了，但把 IAM 策略说成临时访问。根用户只用于少数账户级任务那半句是对的。IAM 策略是权限文档；临时凭证来自 IAM 角色 + STS。</p>
+  <p><strong>下次看什么：</strong>根用户应启用 MFA，日常操作用 IAM 用户或角色，根用户只用于少数账户级任务。根用户不能删除，访问密钥也不能分享。IAM 策略是权限文档，不是临时访问；临时凭证来自 IAM 角色和 STS。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q14</span>某公司有多个 AWS 账户，希望统一支付账单，并集中限制这些账户能使用哪些服务。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">A</span>。字母对，但机制没过关，按规则不算分。</p>
+  <p><strong>你当时说：</strong>组织起来可以统一支付并获得更低单价；IAM只是个临时协议</p>
+  <p><strong>错在哪：</strong>统一账单说对了，但没说清 SCP，还把 IAM 说成「临时协议」。集中限制账户能用哪些服务，靠的是 Organizations 的 SCP。IAM 管的是单个账户内部权限。</p>
+  <p><strong>下次看什么：</strong>多个账户要统一支付账单，并集中限制这些账户能使用哪些服务，应使用 AWS Organizations：合并账单由管理账户统一付，服务控制策略（SCP）用来限制成员账户能用哪些服务。IAM 管的是单个账户内部的用户、组和权限，不是「临时协议」，也不能当多账户总闸。Artifact 是合规报告，CloudFront 是内容分发。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q15</span>某应用需要一块低延迟的磁盘，挂在一台 Amazon EC2 实例上，用作操作系统盘。应选择哪项存储？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。字母对，但机制没过关，按规则不算分。</p>
+  <p><strong>你当时说：</strong>S3是物理存储 EFS是快闪存储</p>
+  <p><strong>错在哪：</strong>字母选对了，但把 S3 说成物理存储、把 EFS 说成快闪存储。S3 是对象存储，不能当系统盘挂上去；EFS 是多机共享文件系统；EBS 才是单机块存储，可做系统盘。</p>
+  <p><strong>下次看什么：</strong>需要一块低延迟磁盘，挂在一台 EC2 上用作操作系统盘，应选 Amazon EBS。它是单机块存储，可以做系统盘。S3 是对象存储，不是物理盘，也不能当普通磁盘挂上去。EFS 是多机共享文件系统，通常不当系统盘，更不是「快闪存储」。Storage Gateway 是混合存储网关。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q16</span>多台 Amazon EC2 实例需要同时读写同一套文件共享。应使用哪项存储？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">C</span>。字母对，但机制没过关，按规则不算分。</p>
+  <p><strong>你当时说：</strong>EBS是操作系统盘 实例存储是对象存储不能作为系统盘</p>
+  <p><strong>错在哪：</strong>字母选对了，但把上一题的系统盘套过来，还把实例存储说成对象存储。EFS 是多机共享文件；EBS 通常是单机块盘；实例存储是宿主机上的临时磁盘，不是对象存储。</p>
+  <p><strong>下次看什么：</strong>多台 EC2 需要同时读写同一套文件共享，应使用 Amazon EFS。EBS 通常是单机块存储，可做系统盘，但不是给多台实例同时挂同一份文件共享的首选。S3 是对象存储。实例存储（instance store）是宿主机上的临时磁盘，不是对象存储，也不能当多机共享文件。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q18</span>某应用需要毫秒级响应的键值数据库，并且希望按请求自动扩展、不必自己管理服务器。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。字母对，但机制没过关，按规则不算分。</p>
+  <p><strong>你当时说：</strong>毫秒级读写就是DynamoDB；对比 RDS 和 Redshift 后回不知道</p>
+  <p><strong>错在哪：</strong>字母选对了，也知道毫秒级读写是 DynamoDB，但对不上 RDS 和 Redshift。RDS 是关系型，Redshift 是数据仓库，都不是本题要的托管键值库。</p>
+  <p><strong>下次看什么：</strong>需要毫秒级响应的键值数据库，并且按请求自动扩展、不必自己管理服务器，应使用 Amazon DynamoDB。RDS 是托管关系型数据库，适合多表关联和事务，通常要选实例规格。Redshift 是数据仓库，适合大量分析查询，不是毫秒级在线键值库。S3 是对象存储。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q22</span>某公司要把几十 TB 数据从本地数据中心迁到 AWS，网络带宽有限，希望用离线设备搬运。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">A</span>。字母对，但机制没过关，按规则不算分。</p>
+  <p><strong>你当时说：</strong>snapshot快闪搬运数据 都需要物理专线进行数据直连</p>
+  <p><strong>错在哪：</strong>字母选对了，但把 Snowball 说成 snapshot 快闪搬运，还以为都要走物理专线。Snowball 是寄物理设备离线搬数据，不是快照，也不需要 Direct Connect。</p>
+  <p><strong>下次看什么：</strong>要把几十 TB 数据从本地迁到 AWS，网络带宽有限，希望用离线设备搬运，应使用 AWS Snowball：把物理设备寄过来拷数据再寄回。它不是快照，也不需要物理专线。CloudFront 是内容分发；Direct Connect 是专线，走的是网络不是邮寄设备；S3 Transfer Acceleration 经边缘节点加速上网传到 S3，仍走公网。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q23</span>某公司需要全年无休的 AWS 技术支持，并且业务关键（business-critical）系统宕机时要在 15 分钟内得到响应。应选择哪一档支持计划？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">D</span>。</p>
+  <p><strong>你当时说：</strong>15分钟落在business enterprise可以全天候</p>
+  <p><strong>错在哪：</strong>把 15 分钟业务关键响应算到了 Business。Business 是 7×24，生产宕机大约 1 小时；15 分钟是 Enterprise。</p>
+  <p><strong>下次看什么：</strong>需要全年无休的技术支持，并且业务关键系统宕机时要在 15 分钟内得到响应，应选择 Enterprise。Basic 没有技术工单；Developer 是工作时间技术支持；Business 是 7×24，生产宕机约 1 小时响应。另外还有 Enterprise On-Ramp，业务关键约 30 分钟，本题选项里没有。Enterprise 还常配有 TAM。</p>
+</div>
+<div class="card">
+  <div><span class="qnum">Q30</span>登录 AWS 时，除了用户名和密码，还要输入身份验证器上的一次性验证码。这使用的是哪项安全措施？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>你当时说：</strong>解释不了</p>
+  <p><strong>错在哪：</strong>选成了安全组，并且解释不了。一次性验证码是 MFA，不是安全组。安全组只管实例的端口和流量。</p>
+  <p><strong>下次看什么：</strong>登录时除了用户名和密码，还要输入身份验证器上的一次性验证码，这是多因素认证（MFA）：密码是「你知道的」，一次性验证码是「你拥有的」，两样一起才让登录。安全组是实例的网络防火墙，管端口和流量，不管登录验证码。最小权限是只给完成工作所需的权限；SCP 是 Organizations 用来限制账户能用哪些服务。</p>
+</div>
+<h2>情境通路（对照今晚未过的题）</h2>
+<p>先看图，再用自己的话把机制说一遍。能复用的沿用已有图，缺口补了新图。</p>
+<div class="scenario"><div class="cap">第 1 题 · CloudWatch 和 CloudTrail：看 CPU 忙不忙、指标和告警，走 CloudWatch；查谁在什么时间调用了哪些 API，走 CloudTrail。11/15 认错过一次，今天方向反了，还是这一对。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail"/></div>
+<div class="scenario"><div class="cap">第 2 题 · S3 的责任共担和 EC2 补丁不是同一套：S3 服务软件补丁、硬件和机房由 AWS 负责，客户管数据加密和访问权限。EC2 的操作系统补丁才由客户打。不要把 EC2 那套套到 S3。</div><img src="img/scenarios/26-s3-shared-responsibility.jpg" alt="S3 服务软件补丁由 AWS 负责，不要把 EC2 系统补丁责任套到 S3"/><img src="img/scenarios/16-ec2-patches.jpg" alt="EC2 操作系统补丁由客户打，RDS 和 Lambda 底层由 AWS 负责" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">第 4 题 · 根用户、IAM 策略、角色和 STS：日常不要用根用户；IAM 策略是权限文档，不是临时访问；临时凭证来自 IAM 角色和 STS。</div><img src="img/scenarios/27-iam-policy-sts-root.jpg" alt="IAM 策略不是临时访问，临时凭证来自角色和 STS"/></div>
+<div class="scenario"><div class="cap">第 14 题 · Organizations 和 IAM：统一账单，再用 SCP 限制账户能用哪些服务，是 Organizations。IAM 只管单个账户内部权限，不是临时协议。合并账单那张旧图仍可对照：不是把账户合成一个，也不是再签一份承诺。</div><img src="img/scenarios/28-organizations-scp-iam.jpg" alt="统一账单和 SCP 用 Organizations，IAM 只管一个账户内部"/><img src="img/scenarios/13-consolidated-billing.jpg" alt="Organizations 合并账单是用量加在一起统一付一张账单" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">第 15、16 题 · EBS、EFS、S3、实例存储：单机低延迟块盘、可做系统盘，是 EBS；多台实例同时读写同一套文件共享，是 EFS。S3 是对象存储，不是物理盘，也不能当普通磁盘挂上去。实例存储是宿主机上的临时磁盘，不是对象存储。</div><img src="img/scenarios/02-ebs-s3.jpg" alt="一台数据库机要一块低延迟磁盘，应使用 Amazon EBS，不能把 S3 当磁盘挂载"/><img src="img/scenarios/07-ebs-efs-fsx.jpg" alt="三种盘三种用法：EBS、EFS、FSx for Windows File Server" style="margin-top:0.8rem"/><img src="img/scenarios/08-instance-store.jpg" alt="实例存储在关机或终止后数据会丢失，持久数据应放在 EBS" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">第 18 题 · DynamoDB、RDS、Redshift：毫秒级键值、按请求自动扩展、不必管服务器，走 DynamoDB。RDS 是关系型；Redshift 是数据仓库，面向大量分析查询，不是毫秒级在线键值库。</div><img src="img/scenarios/29-dynamodb-rds-redshift.jpg" alt="毫秒级键值选 DynamoDB，RDS 是关系型，Redshift 是数据仓库"/><img src="img/scenarios/01-rds-dynamodb.jpg" alt="RDS 负责事务和多表关联，DynamoDB 按主键毫秒读写" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">第 22 题 · Snowball 不是专线，也不是快照：带宽不够、要离线设备，把物理设备寄过来拷数据再寄回，是 Snowball。Direct Connect 是专线，S3 Transfer Acceleration 仍走公网加速上传。11/15 那次是把它和 ElastiCache 搞混，旧图也可对照。</div><img src="img/scenarios/30-snowball-dx-transfer.jpg" alt="带宽不够要离线设备用 Snowball，不是专线，也不是快照"/><img src="img/scenarios/20-snow-elasticache.jpg" alt="带宽不够搬几十 TB 用 Snow 系列，不是 ElastiCache" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">第 23 题 · 支持计划：15 分钟业务关键响应是 Enterprise，不是 Business。Business 是 7×24，生产宕机约 1 小时。Basic 没有技术工单，Developer 是工作时间支持。</div><img src="img/scenarios/31-support-plans.jpg" alt="15 分钟业务关键响应是 Enterprise，不是 Business"/></div>
+<div class="scenario"><div class="cap">第 30 题 · MFA 和安全组：密码加一次性验证码是多因素认证。安全组是实例的网络防火墙，管端口和流量，不管登录验证码。最小权限和 SCP 也不是这层防护。</div><img src="img/scenarios/32-mfa-vs-sg.jpg" alt="一次性验证码是 MFA，不是安全组"/></div>
+<h2>30 题全部选项讲解</h2>
+<p>下面按今天的题号，把每题 A–D 都讲一遍。已过和未过都标清，并记下你选了什么、错在哪、正确机制是什么。适合整页扫一遍复习。</p>
+<div class="card">
+  <div><span class="qnum">Q1</span><span class="tag danger">未过</span> 安全团队需要查明「谁在什么时间调用了哪些 AWS API」。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>你当时说：</strong>这个是看什么时候发生了什么行为的</p>
+  <p><strong>错在哪：</strong>把「谁在何时调用了哪些 API」理解成 CloudWatch 在看「什么时候发生了什么行为」。查 API 调用要用 CloudTrail；CloudWatch 看的是指标、日志和告警。</p>
+  <p><strong>正确机制：</strong>要查明「谁在什么时间调用了哪些 AWS API」，应使用 AWS CloudTrail。它记录账户中的 API 调用。Amazon CloudWatch 看的是指标、日志和告警，不是查谁调用了哪个 API。AWS Config 跟踪资源配置变化，Amazon Inspector 做漏洞评估。</p>
+  <ol class="opts"><li><strong>A. Amazon CloudWatch</strong> （你选的）—— 看指标、日志和告警。不是用来查「谁调用了哪个 API」。</li><li><strong>B. AWS CloudTrail</strong> —— 正解。 记录账户里的 API 调用：谁在什么时间调用了哪些 API。这是本题正解。</li><li><strong>C. AWS Config</strong> —— 跟踪资源配置变化与合规，不是 API 调用审计日志。</li><li><strong>D. Amazon Inspector</strong> —— 做漏洞评估，不是查 API 调用记录。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q2</span><span class="tag danger">未过</span> 某公司使用 Amazon S3 存储数据。根据 AWS 责任共担模型，下列哪一项是客户的责任？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">B</span>。</p>
+  <p><strong>你当时说：</strong>软件打补丁属于客户的责任</p>
+  <p><strong>错在哪：</strong>把「软件打补丁属于客户的责任」套到了 S3。那是 EC2 操作系统补丁的责任划分。S3 服务软件补丁由 AWS 负责，客户管的是数据加密和访问权限。</p>
+  <p><strong>正确机制：</strong>在责任共担模型里，Amazon S3 是托管服务：底层硬件、数据中心制冷、以及 S3 服务软件补丁由 AWS 负责。客户的责任是管理存储数据的加密和访问权限。不要把 EC2 上「客户给操作系统打补丁」那套责任套到 S3。</p>
+  <ol class="opts"><li><strong>A. 维护底层存储设备的硬件</strong> —— 维护底层存储硬件是 AWS 的责任。</li><li><strong>B. 管理存储数据的加密和访问权限</strong> —— 正解。 客户负责管理存储数据的加密和访问权限。这是本题正解。</li><li><strong>C. 维修数据中心的制冷系统</strong> —— 维修数据中心制冷是 AWS 的责任。</li><li><strong>D. 为 S3 服务软件打补丁</strong> （你选的）—— 为 S3 服务软件打补丁是 AWS 的责任。不要把 EC2「客户给操作系统打补丁」套到 S3。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q3</span><span class="tag ok">已过</span> 某公司有一批可以中断的批处理任务，希望用最低价格使用 Amazon EC2 的空闲容量。应选择哪种实例定价？</div>
+  <p class="answer">你选了 <span class="correct">C</span>，正解 <span class="correct">C</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>能中断、压成本选 Spot</p>
+  
+  <p><strong>正确机制：</strong>可以中断的批处理任务、要用最低价格使用 EC2 空闲容量，应选竞价实例（Spot）。按需更贵且不为「用空闲容量换低价」设计；预留实例是承诺使用换折扣，不是用可中断换最低价；专属实例是单租户硬件，通常更贵。</p>
+  <ol class="opts"><li><strong>A. 按需实例</strong> —— 按需实例随时开、价格更高，不是用空闲容量换最低价。</li><li><strong>B. 预留实例</strong> —— 预留实例靠承诺使用换折扣，不是为「可中断、用空闲容量」设计的。</li><li><strong>C. 竞价实例</strong> （你选的）—— 正解。 竞价实例使用 EC2 空闲容量，价格最低，但可能被中断。这是本题正解。</li><li><strong>D. 专属实例</strong> —— 专属实例是单租户硬件，通常更贵，不是最低价方案。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q4</span><span class="tag danger">未过</span> 某公司刚创建 AWS 账户。关于根用户（root user）的最佳实践，下列哪项正确？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。字母对，但机制没过关。</p>
+  <p><strong>你当时说：</strong>IAM策略用于临时访问 根目录则用于少数</p>
+  <p><strong>错在哪：</strong>字母选对了，但把 IAM 策略说成临时访问。根用户只用于少数账户级任务那半句是对的。IAM 策略是权限文档；临时凭证来自 IAM 角色 + STS。</p>
+  <p><strong>正确机制：</strong>根用户应启用 MFA，日常操作用 IAM 用户或角色，根用户只用于少数账户级任务。根用户不能删除，访问密钥也不能分享。IAM 策略是权限文档，不是临时访问；临时凭证来自 IAM 角色和 STS。</p>
+  <ol class="opts"><li><strong>A. 日常运维都用根用户登录，因为权限最全</strong> —— 日常不要用根用户，即使它权限最全。</li><li><strong>B. 启用 MFA，日常操作用 IAM 用户，根用户只用于少数账户级任务</strong> （你选的）—— 正解。 启用 MFA，日常用 IAM 用户（或角色），根用户只做少数账户级任务。这是本题正解。注意：IAM 策略是权限文档，不是临时访问；临时凭证来自角色 + STS。</li><li><strong>C. 删除根用户，只保留 IAM 用户</strong> —— 根用户不能删除。</li><li><strong>D. 把根用户访问密钥分享给所有管理员</strong> —— 根用户访问密钥绝不能分享给管理员。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q5</span><span class="tag ok">已过</span> 某公司希望 Amazon EC2 实例访问 Amazon S3 时，不在实例里存放长期访问密钥。应怎么做？</div>
+  <p class="answer">你选了 <span class="correct">B</span>，正解 <span class="correct">B</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>不存长期密钥所以有临时凭证所以是 IAM</p>
+  
+  <p><strong>正确机制：</strong>要让 EC2 访问 S3 又不在实例里存放长期访问密钥，应给实例附加 IAM 角色。实例会通过实例配置文件拿到临时凭证。不要在实例上保存 IAM 用户或根用户的访问密钥，也不要把密钥明文写进用户数据。</p>
+  <ol class="opts"><li><strong>A. 在实例上保存 IAM 用户的访问密钥</strong> —— 在实例上保存 IAM 用户访问密钥，就是存放长期密钥，正是题目要避免的。</li><li><strong>B. 给实例附加 IAM 角色</strong> （你选的）—— 正解。 给实例附加 IAM 角色，实例会拿到临时凭证去访问 S3。这是本题正解。</li><li><strong>C. 使用根用户的访问密钥</strong> —— 根用户访问密钥更不该出现在实例里。</li><li><strong>D. 把密钥明文写进用户数据</strong> —— 把密钥明文写进用户数据，仍然是长期密钥，而且容易泄露。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q6</span><span class="tag ok">已过</span> 某应用要在单个 AWS 区域内提高可用性，避免一座数据中心故障就停机。最合适的做法是？</div>
+  <p class="answer">你选了 <span class="correct">B</span>，正解 <span class="correct">B</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>理由清楚</p>
+  
+  <p><strong>正确机制：</strong>要在单个区域内提高可用性、避免一座数据中心故障就停机，应把应用部署到该区域内的多个可用区。全部放在同一个可用区、只用一台更大规格的 EC2，或关闭自动扩展，都挡不住单座数据中心故障。</p>
+  <ol class="opts"><li><strong>A. 把多台 EC2 都放在同一个可用区</strong> —— 多台机器仍在同一可用区，一座数据中心故障还是会一起停。</li><li><strong>B. 把应用部署到该区域内的多个可用区</strong> （你选的）—— 正解。 部署到同一区域内的多个可用区，才能避免单座数据中心故障导致停机。这是本题正解。</li><li><strong>C. 只用一台更大规格的 EC2</strong> —— 一台更大规格的 EC2 仍是单点。</li><li><strong>D. 关闭自动扩展以保持稳定</strong> —— 关闭自动扩展不能提高可用区层面的容错。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q7</span><span class="tag ok">已过</span> 某公司希望把用户请求自动分发到多个可用区中的 Amazon EC2 实例，并在实例不健康时停止把流量打过去。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">B</span>，正解 <span class="correct">B</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>平衡健康实例和停止不健康实例</p>
+  
+  <p><strong>正确机制：</strong>要把用户请求自动分发到多个可用区中的 EC2，并在实例不健康时停止把流量打过去，应使用 Elastic Load Balancing（ELB）。CloudFront 是把内容缓存在边缘；Direct Connect 是专线接入；Route 53 是 DNS，可以做域名级健康检查和故障转移，但不负责把已经到达的请求分到实例。</p>
+  <ol class="opts"><li><strong>A. CloudFront</strong> —— CloudFront 把内容缓存在边缘，不负责把请求分到多 AZ 的 EC2 并摘除不健康实例。</li><li><strong>B. ELB</strong> （你选的）—— 正解。 ELB 把请求分发到多个可用区中的实例，并在实例不健康时停止转发。这是本题正解。</li><li><strong>C. Direct Connect</strong> —— Direct Connect 是专线接入，不做这种请求分发。</li><li><strong>D. Route 53</strong> —— Route 53 是 DNS，可以做域名级健康检查和故障转移，但不负责把已经到达的请求分到实例。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q8</span><span class="tag ok">已过</span> 某公司希望全球用户更快下载同一份静态图片和视频，把内容缓存在离用户更近的位置。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>负责匹配最近的物理节点</p>
+  
+  <p><strong>正确机制：</strong>要让全球用户更快下载同一份静态图片和视频，把内容缓存在离用户更近的位置，应使用 Amazon CloudFront。ELB 是把请求分到实例；Direct Connect 是专线；EBS 是块存储磁盘。</p>
+  <ol class="opts"><li><strong>A. CloudFront</strong> （你选的）—— 正解。 CloudFront 把内容缓存在离用户更近的边缘节点。这是本题正解。</li><li><strong>B. ELB</strong> —— ELB 是把请求分到实例，不是把静态内容缓存在全球边缘。</li><li><strong>C. Direct Connect</strong> —— Direct Connect 是专线，不是 CDN。</li><li><strong>D. EBS</strong> —— EBS 是块存储磁盘，不是给全球用户加速下载的缓存。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q9</span><span class="tag ok">已过</span> 某公司希望流量升高时自动增加 EC2 数量，流量下降时自动减少以节省成本。应使用哪项功能？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>可以弹性调整 EC2 使用量</p>
+  
+  <p><strong>正确机制：</strong>流量升高时自动增加 EC2 数量，流量下降时自动减少以节省成本，这是 EC2 Auto Scaling。CloudTrail 记 API 调用，Config 跟踪配置变化，Artifact 用来下载合规报告。</p>
+  <ol class="opts"><li><strong>A. EC2 Auto Scaling</strong> （你选的）—— 正解。 EC2 Auto Scaling 按负载自动增减实例数量。这是本题正解。</li><li><strong>B. CloudTrail</strong> —— CloudTrail 记录 API 调用，不负责增减实例。</li><li><strong>C. Config</strong> —— Config 跟踪配置变化，不负责自动扩缩。</li><li><strong>D. Artifact</strong> —— Artifact 用来下载合规报告。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q10</span><span class="tag ok">已过</span> 某公司需要下载 AWS 的合规报告（例如 SOC、ISO）提供给审计人员。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>其他三个都是要重新找的而不是已经有的</p>
+  
+  <p><strong>正确机制：</strong>要下载 AWS 已出具的合规报告（例如 SOC、ISO）提供给审计人员，应使用 AWS Artifact。Inspector 扫描漏洞，CloudTrail 记录 API 调用，Trusted Advisor 检查账户现状并给出优化建议。</p>
+  <ol class="opts"><li><strong>A. Artifact</strong> （你选的）—— 正解。 Artifact 用来下载 AWS 已经出具的合规报告（如 SOC、ISO）。这是本题正解。</li><li><strong>B. Inspector</strong> —— Inspector 扫描漏洞，不是去下载现成的合规报告。</li><li><strong>C. CloudTrail</strong> —— CloudTrail 记录 API 调用。</li><li><strong>D. Trusted Advisor</strong> —— Trusted Advisor 检查账户现状并给优化建议，不是出具 SOC/ISO 报告的地方。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q11</span><span class="tag ok">已过</span> 某网站要过滤常见的 SQL 注入、跨站脚本（XSS）这类 Web 攻击请求。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>不是 Shield，要挡 SQL 注入和 XSS 所以是 WAF</p>
+  
+  <p><strong>正确机制：</strong>要过滤常见的 SQL 注入、跨站脚本（XSS）这类 Web 攻击请求，应使用 AWS WAF。Shield Standard 针对常见网络层和传输层 DDoS；CloudWatch 是监控；GuardDuty 做威胁检测。</p>
+  <ol class="opts"><li><strong>A. WAF</strong> （你选的）—— 正解。 WAF 过滤 SQL 注入、XSS 这类 Web 攻击请求。这是本题正解。</li><li><strong>B. Shield Standard</strong> —— Shield Standard 针对常见网络层和传输层 DDoS，不是用来过滤注入和 XSS。</li><li><strong>C. CloudWatch</strong> —— CloudWatch 是监控，不是 Web 应用防火墙。</li><li><strong>D. GuardDuty</strong> —— GuardDuty 做威胁检测，不在请求入口过滤注入和 XSS。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q12</span><span class="tag ok">已过</span> 所有 AWS 客户默认就能获得的、针对常见网络层和传输层 DDoS 攻击的保护是哪一项？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>默认获得免受 DDoS 的功能</p>
+  
+  <p><strong>正确机制：</strong>所有 AWS 客户默认就能获得的、针对常见网络层和传输层 DDoS 攻击的保护，是 AWS Shield Standard。Shield Advanced 是付费增强；WAF 过滤 Web 攻击；Firewall Manager 用来集中管理防火墙策略。</p>
+  <ol class="opts"><li><strong>A. Shield Standard</strong> （你选的）—— 正解。 Shield Standard 是所有客户默认就能获得的、针对常见网络层和传输层 DDoS 的保护。这是本题正解。</li><li><strong>B. Shield Advanced</strong> —— Shield Advanced 是付费增强，不是默认就有的。</li><li><strong>C. WAF</strong> —— WAF 过滤 Web 攻击，不是默认附带的网络层/传输层 DDoS 保护。</li><li><strong>D. Firewall Manager</strong> —— Firewall Manager 用来集中管理防火墙策略，不是默认 DDoS 保护本身。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q13</span><span class="tag ok">已过</span> 某公司希望在预计账单超过自己设定的金额时收到通知。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>对未来费用的预计，Cost Explorer 是看过去花费</p>
+  
+  <p><strong>正确机制：</strong>希望在预计账单超过自己设定的金额时收到通知，应使用 AWS Budgets。Cost Explorer 用来回看支出、看趋势，也能看预测，但「超过设定金额就通知」是 Budgets 的工作。Artifact 是合规报告，CloudTrail 记 API。</p>
+  <ol class="opts"><li><strong>A. Budgets</strong> （你选的）—— 正解。 Budgets 可以在预计账单超过你设定的金额时发出通知。这是本题正解。</li><li><strong>B. Cost Explorer</strong> —— Cost Explorer 用来回看支出、看趋势，也能看预测，但「超过设定金额就通知」是 Budgets。</li><li><strong>C. Artifact</strong> —— Artifact 是合规报告。</li><li><strong>D. CloudTrail</strong> —— CloudTrail 记录 API 调用。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q14</span><span class="tag danger">未过</span> 某公司有多个 AWS 账户，希望统一支付账单，并集中限制这些账户能使用哪些服务。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">A</span>。字母对，但机制没过关。</p>
+  <p><strong>你当时说：</strong>组织起来可以统一支付并获得更低单价；IAM只是个临时协议</p>
+  <p><strong>错在哪：</strong>统一账单说对了，但没说清 SCP，还把 IAM 说成「临时协议」。集中限制账户能用哪些服务，靠的是 Organizations 的 SCP。IAM 管的是单个账户内部权限。</p>
+  <p><strong>正确机制：</strong>多个账户要统一支付账单，并集中限制这些账户能使用哪些服务，应使用 AWS Organizations：合并账单由管理账户统一付，服务控制策略（SCP）用来限制成员账户能用哪些服务。IAM 管的是单个账户内部的用户、组和权限，不是「临时协议」，也不能当多账户总闸。Artifact 是合规报告，CloudFront 是内容分发。</p>
+  <ol class="opts"><li><strong>A. Organizations</strong> （你选的）—— 正解。 Organizations 可以合并账单统一支付，并用 SCP 集中限制成员账户能用哪些服务。这是本题正解。</li><li><strong>B. IAM</strong> —— IAM 管的是单个账户内部的用户、组和权限，不是「临时协议」，也不能当多账户总闸。</li><li><strong>C. Artifact</strong> —— Artifact 是下载合规报告。</li><li><strong>D. CloudFront</strong> —— CloudFront 是内容分发，不管账单和账户限制。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q15</span><span class="tag danger">未过</span> 某应用需要一块低延迟的磁盘，挂在一台 Amazon EC2 实例上，用作操作系统盘。应选择哪项存储？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。字母对，但机制没过关。</p>
+  <p><strong>你当时说：</strong>S3是物理存储 EFS是快闪存储</p>
+  <p><strong>错在哪：</strong>字母选对了，但把 S3 说成物理存储、把 EFS 说成快闪存储。S3 是对象存储，不能当系统盘挂上去；EFS 是多机共享文件系统；EBS 才是单机块存储，可做系统盘。</p>
+  <p><strong>正确机制：</strong>需要一块低延迟磁盘，挂在一台 EC2 上用作操作系统盘，应选 Amazon EBS。它是单机块存储，可以做系统盘。S3 是对象存储，不是物理盘，也不能当普通磁盘挂上去。EFS 是多机共享文件系统，通常不当系统盘，更不是「快闪存储」。Storage Gateway 是混合存储网关。</p>
+  <ol class="opts"><li><strong>A. S3</strong> —— S3 是对象存储，不是「物理存储盘」，也不能当普通磁盘挂上去做系统盘。</li><li><strong>B. EBS</strong> （你选的）—— 正解。 EBS 是单机块存储，低延迟，可以挂在一台 EC2 上用作操作系统盘。这是本题正解。</li><li><strong>C. EFS</strong> —— EFS 是多机共享文件系统，通常不当系统盘，更不是「快闪存储」。</li><li><strong>D. Storage Gateway</strong> —— Storage Gateway 是混合存储网关，不是给单台 EC2 做系统盘的块存储。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q16</span><span class="tag danger">未过</span> 多台 Amazon EC2 实例需要同时读写同一套文件共享。应使用哪项存储？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">C</span>。字母对，但机制没过关。</p>
+  <p><strong>你当时说：</strong>EBS是操作系统盘 实例存储是对象存储不能作为系统盘</p>
+  <p><strong>错在哪：</strong>字母选对了，但把上一题的系统盘套过来，还把实例存储说成对象存储。EFS 是多机共享文件；EBS 通常是单机块盘；实例存储是宿主机上的临时磁盘，不是对象存储。</p>
+  <p><strong>正确机制：</strong>多台 EC2 需要同时读写同一套文件共享，应使用 Amazon EFS。EBS 通常是单机块存储，可做系统盘，但不是给多台实例同时挂同一份文件共享的首选。S3 是对象存储。实例存储（instance store）是宿主机上的临时磁盘，不是对象存储，也不能当多机共享文件。</p>
+  <ol class="opts"><li><strong>A. S3</strong> —— S3 是对象存储，不是给多台 EC2 同时挂的传统文件共享。</li><li><strong>B. EBS</strong> —— EBS 通常是单机块存储，可做系统盘，但不是多机同时读写同一套文件共享的首选。</li><li><strong>C. EFS</strong> （你选的）—— 正解。 EFS 是托管的共享文件系统，多台 EC2 可以同时读写同一套文件。这是本题正解。</li><li><strong>D. EC2 实例存储（instance store）</strong> —— 实例存储是宿主机上的临时磁盘，不是对象存储，也不能当多机共享文件。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q17</span><span class="tag ok">已过</span> 某应用需要托管关系型数据库，希望由 AWS 负责补丁、备份，以及多可用区故障转移。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>自己装数据库的话要自己来管</p>
+  
+  <p><strong>正确机制：</strong>要托管关系型数据库，并由 AWS 负责补丁、备份以及多可用区故障转移，应使用 Amazon RDS。在 EC2 上自行安装数据库，补丁和备份要自己管。S3 是对象存储，CloudFront 是内容分发。</p>
+  <ol class="opts"><li><strong>A. RDS</strong> （你选的）—— 正解。 RDS 是托管关系型数据库，AWS 可负责补丁、备份和多可用区故障转移。这是本题正解。</li><li><strong>B. 在 EC2 上自行安装数据库</strong> —— 在 EC2 上自行安装数据库，补丁、备份和故障转移都要自己管。</li><li><strong>C. S3</strong> —— S3 是对象存储，不是关系型数据库。</li><li><strong>D. CloudFront</strong> —— CloudFront 是内容分发，不是数据库。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q18</span><span class="tag danger">未过</span> 某应用需要毫秒级响应的键值数据库，并且希望按请求自动扩展、不必自己管理服务器。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">B</span>，正解是 <span class="correct">B</span>。字母对，但机制没过关。</p>
+  <p><strong>你当时说：</strong>毫秒级读写就是DynamoDB；对比 RDS 和 Redshift 后回不知道</p>
+  <p><strong>错在哪：</strong>字母选对了，也知道毫秒级读写是 DynamoDB，但对不上 RDS 和 Redshift。RDS 是关系型，Redshift 是数据仓库，都不是本题要的托管键值库。</p>
+  <p><strong>正确机制：</strong>需要毫秒级响应的键值数据库，并且按请求自动扩展、不必自己管理服务器，应使用 Amazon DynamoDB。RDS 是托管关系型数据库，适合多表关联和事务，通常要选实例规格。Redshift 是数据仓库，适合大量分析查询，不是毫秒级在线键值库。S3 是对象存储。</p>
+  <ol class="opts"><li><strong>A. RDS</strong> —— RDS 是托管关系型数据库，适合多表关联和事务，通常要选实例规格，不是本题要的毫秒级键值库。</li><li><strong>B. DynamoDB</strong> （你选的）—— 正解。 DynamoDB 是托管键值数据库，毫秒级响应，可按请求自动扩展，不必自己管理服务器。这是本题正解。</li><li><strong>C. Redshift</strong> —— Redshift 是数据仓库，适合大量分析查询，不是毫秒级在线键值库。</li><li><strong>D. S3</strong> —— S3 是对象存储，不是键值数据库。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q19</span><span class="tag ok">已过</span> 某安全组（security group）规则允许入站 443 端口。关于安全组，下列哪项正确？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>安全组默认有状态，默认允许出站拒绝入站</p>
+  
+  <p><strong>正确机制：</strong>安全组是有状态的，允许入站后，对应的出站回复会自动被允许。无状态、出站必须再单独写规则的是网络 ACL。安全组作用在网卡/实例，不是在子网级别生效。安全组只能设置允许规则，不能设置拒绝规则。</p>
+  <ol class="opts"><li><strong>A. 有状态，允许入站后对应的出站回复会自动被允许</strong> （你选的）—— 正解。 安全组是有状态的：允许入站后，对应的出站回复会自动被允许。这是本题正解。</li><li><strong>B. 无状态，出站必须再单独写规则</strong> —— 无状态、出站必须再单独写规则的是网络 ACL，不是安全组。</li><li><strong>C. 在子网级别生效</strong> —— 在子网级别生效的是网络 ACL；安全组作用在网卡/实例。</li><li><strong>D. 只能设置拒绝规则，不能设置允许规则</strong> —— 安全组只能设置允许规则，不能设置拒绝规则。说反了。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q20</span><span class="tag ok">已过</span> 某短时任务只在有事件时运行几秒代码，希望按实际运行时间计费，不必预留服务器。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">B</span>，正解 <span class="correct">B</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>短期编程，EC2 要构建操作系统</p>
+  
+  <p><strong>正确机制：</strong>短时任务只在有事件时运行几秒代码，按实际运行时间计费、不必预留服务器，应使用 AWS Lambda。EC2 需要启动并管理实例；RDS 是数据库；Snowball 是离线搬数据的设备。</p>
+  <ol class="opts"><li><strong>A. EC2</strong> —— EC2 需要启动并管理实例，不是「有事件才跑几秒、按实际运行时间计费」。</li><li><strong>B. Lambda</strong> （你选的）—— 正解。 Lambda 只在有事件时运行代码，按实际运行时间计费，不必预留服务器。这是本题正解。</li><li><strong>C. RDS</strong> —— RDS 是数据库，不是跑短时事件代码的计算服务。</li><li><strong>D. Snowball</strong> —— Snowball 是离线搬数据的设备。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q21</span><span class="tag ok">已过</span> 某公司需要创建并管理加密密钥，用于给 Amazon S3、Amazon EBS 等服务做加密。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>要加密，其他都是检测设备以及出具合规报告的</p>
+  
+  <p><strong>正确机制：</strong>要创建并管理加密密钥，给 S3、EBS 等服务做加密，应使用 AWS KMS。WAF 是 Web 应用防火墙，用来过滤 SQL 注入和 XSS，不是检测设备。Inspector 做漏洞评估，Artifact 用来下载合规报告。</p>
+  <ol class="opts"><li><strong>A. KMS</strong> （你选的）—— 正解。 KMS 用来创建并管理加密密钥，可给 S3、EBS 等服务做加密。这是本题正解。</li><li><strong>B. WAF</strong> —— WAF 是 Web 应用防火墙，过滤 SQL 注入和 XSS，不是检测设备，也不管密钥。</li><li><strong>C. Inspector</strong> —— Inspector 做漏洞评估。</li><li><strong>D. Artifact</strong> —— Artifact 用来下载合规报告。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q22</span><span class="tag danger">未过</span> 某公司要把几十 TB 数据从本地数据中心迁到 AWS，网络带宽有限，希望用离线设备搬运。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="wrong">A</span>，正解是 <span class="correct">A</span>。字母对，但机制没过关。</p>
+  <p><strong>你当时说：</strong>snapshot快闪搬运数据 都需要物理专线进行数据直连</p>
+  <p><strong>错在哪：</strong>字母选对了，但把 Snowball 说成 snapshot 快闪搬运，还以为都要走物理专线。Snowball 是寄物理设备离线搬数据，不是快照，也不需要 Direct Connect。</p>
+  <p><strong>正确机制：</strong>要把几十 TB 数据从本地迁到 AWS，网络带宽有限，希望用离线设备搬运，应使用 AWS Snowball：把物理设备寄过来拷数据再寄回。它不是快照，也不需要物理专线。CloudFront 是内容分发；Direct Connect 是专线，走的是网络不是邮寄设备；S3 Transfer Acceleration 经边缘节点加速上网传到 S3，仍走公网。</p>
+  <ol class="opts"><li><strong>A. Snowball</strong> （你选的）—— 正解。 Snowball 是把物理设备寄到本地，拷入数据再寄回 AWS 的离线搬运。不是快照，也不需要专线。这是本题正解。</li><li><strong>B. CloudFront</strong> —— CloudFront 是内容分发，不是搬几十 TB 进云的离线设备。</li><li><strong>C. Direct Connect</strong> —— Direct Connect 是本地到 AWS 的物理专线，走的是网络，不是邮寄设备。</li><li><strong>D. S3 Transfer Acceleration</strong> —— S3 Transfer Acceleration 经边缘节点加速上网传到 S3，仍然走公网，不是离线设备。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q23</span><span class="tag danger">未过</span> 某公司需要全年无休的 AWS 技术支持，并且业务关键（business-critical）系统宕机时要在 15 分钟内得到响应。应选择哪一档支持计划？</div>
+  <p class="answer">你选了 <span class="wrong">C</span>，正解是 <span class="correct">D</span>。</p>
+  <p><strong>你当时说：</strong>15分钟落在business enterprise可以全天候</p>
+  <p><strong>错在哪：</strong>把 15 分钟业务关键响应算到了 Business。Business 是 7×24，生产宕机大约 1 小时；15 分钟是 Enterprise。</p>
+  <p><strong>正确机制：</strong>需要全年无休的技术支持，并且业务关键系统宕机时要在 15 分钟内得到响应，应选择 Enterprise。Basic 没有技术工单；Developer 是工作时间技术支持；Business 是 7×24，生产宕机约 1 小时响应。另外还有 Enterprise On-Ramp，业务关键约 30 分钟，本题选项里没有。Enterprise 还常配有 TAM。</p>
+  <ol class="opts"><li><strong>A. Basic</strong> —— Basic 没有技术工单。</li><li><strong>B. Developer</strong> —— Developer 是工作时间提供技术支持，不是 15 分钟业务关键响应。</li><li><strong>C. Business</strong> （你选的）—— Business 是 7×24 支持，生产宕机大约 1 小时响应，不是 15 分钟。</li><li><strong>D. Enterprise</strong> —— 正解。 Enterprise 在业务关键系统宕机时 15 分钟响应，常有 TAM。这是本题正解。另外还有 Enterprise On-Ramp，业务关键约 30 分钟，本题选项里没有。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q24</span><span class="tag ok">已过</span> 某团队希望用模板文件自动创建 VPC、EC2、安全组等资源，保证环境可以重复部署。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>用模板重复部署，其余是记录或检测无法参与部署</p>
+  
+  <p><strong>正确机制：</strong>用模板文件自动创建 VPC、EC2、安全组等资源，保证环境可以重复部署，应使用 AWS CloudFormation。CloudTrail 记录 API 调用，Config 跟踪资源配置变化，CloudWatch 看指标、日志和告警，它们都不负责按模板部署资源。</p>
+  <ol class="opts"><li><strong>A. CloudFormation</strong> （你选的）—— 正解。 CloudFormation 用模板定义资源，再按同一份模板把环境一遍遍创建出来。这是本题正解。</li><li><strong>B. CloudTrail</strong> —— CloudTrail 记录 API 调用，不负责按模板部署。</li><li><strong>C. Config</strong> —— Config 跟踪资源配置变化，不负责按模板部署。</li><li><strong>D. CloudWatch</strong> —— CloudWatch 看指标、日志和告警，不负责按模板部署。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q25</span><span class="tag ok">已过</span> 某公司要把域名解析到 AWS 上的应用，并按健康检查做故障转移。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>解析域名转移故障，其他的负责检测</p>
+  
+  <p><strong>正确机制：</strong>要把域名解析到 AWS 上的应用，并按健康检查做故障转移，应使用 Amazon Route 53。ELB 是把已经到达的请求分到实例，不做域名托管；CloudFront 是把内容缓存在边缘；Direct Connect 是专线接入。这三者都不是「检测工具」，也不是本题的 DNS 与故障转移服务。</p>
+  <ol class="opts"><li><strong>A. Route 53</strong> （你选的）—— 正解。 Route 53 是 DNS 服务，可以把域名解析到目标，并结合健康检查做故障转移。这是本题正解。</li><li><strong>B. Direct Connect</strong> —— Direct Connect 是专线接入，不是域名解析服务，也不是检测工具。</li><li><strong>C. CloudFront</strong> —— CloudFront 把内容缓存在边缘，不是域名托管服务，也不是检测工具。</li><li><strong>D. ELB</strong> —— ELB 把已经到达的请求分到实例，不做域名托管，也不是检测工具。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q26</span><span class="tag ok">已过</span> 某应用希望把任务放进队列，让后台工作者按自己的速度取走处理，避免高峰把服务压垮。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>排队使用SQS；SNS做广播通知</p>
+  
+  <p><strong>正确机制：</strong>把任务放进队列，让后台工作者按自己的速度取走处理，避免高峰把服务压垮，应使用 Amazon SQS。SNS 是发布/订阅，一条消息可以同时推给多个订阅者，做的是广播通知，不负责这种「排队慢慢消化」。CloudTrail 记 API，Route 53 做 DNS。</p>
+  <ol class="opts"><li><strong>A. SQS</strong> （你选的）—— 正解。 SQS 是消息队列：任务放进去，工作者按自己的节奏取走，高峰会被队列挡住。这是本题正解。</li><li><strong>B. SNS</strong> —— SNS 是发布/订阅，做广播通知，不负责「排队慢慢消化」。</li><li><strong>C. CloudTrail</strong> —— CloudTrail 记录 API 调用，不是队列。</li><li><strong>D. Route 53</strong> —— Route 53 是 DNS，不是队列。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q27</span><span class="tag ok">已过</span> 某公司希望 AWS 自动检查账户里是否有过于开放的安全组、闲置资源或接近服务限额，并给出优化建议。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>检测；出具合规报告；匹配最近物理节点</p>
+  
+  <p><strong>正确机制：</strong>希望 AWS 自动检查账户里是否有过于开放的安全组、闲置资源或接近服务限额，并给出优化建议，应使用 AWS Trusted Advisor。它按成本、安全、性能、容错、服务限额等类别检查账户。Basic 计划只能看部分核心检查，Business 及以上才能看全部。CloudTrail 记录 API 调用；Artifact 是下载 AWS 出具的合规报告；CloudFront 把内容缓存在边缘节点。</p>
+  <ol class="opts"><li><strong>A. Trusted Advisor</strong> （你选的）—— 正解。 Trusted Advisor 自动检查过于开放的安全组、闲置资源和接近服务限额等，并给出优化建议。Basic 只能看部分核心检查，Business 及以上才能看全部。这是本题正解。</li><li><strong>B. CloudTrail</strong> —— CloudTrail 记录 API 调用，不是用来检查账户现状并给优化建议的。</li><li><strong>C. Artifact</strong> —— Artifact 是下载 AWS 出具的合规报告。</li><li><strong>D. CloudFront</strong> —— CloudFront 把内容缓存在边缘节点。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q28</span><span class="tag ok">已过</span> 在 AWS Well-Architected Framework 中，哪一项支柱主要关注控制支出，只为真正需要的资源付费？</div>
+  <p class="answer">你选了 <span class="correct">B</span>，正解 <span class="correct">B</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>数据安全 可用性在不同条件下可以正常使用 计算效率</p>
+  
+  <p><strong>正确机制：</strong>Well-Architected Framework 中，主要关注控制支出、只为真正需要的资源付费的是成本优化（Cost Optimization）。安全性管保护数据、系统和身份；可靠性管故障时还能恢复并继续提供服务；性能效率管选用合适的计算资源来达到所需性能。现在一共六根支柱，另外还有卓越运营（Operational Excellence）和可持续性（Sustainability）。</p>
+  <ol class="opts"><li><strong>A. 安全性 Security</strong> —— 安全性关注保护数据、系统和身份，不是控制支出。</li><li><strong>B. 成本优化 Cost Optimization</strong> （你选的）—— 正解。 成本优化关注控制支出，只为真正需要的资源付费。这是本题正解。</li><li><strong>C. 可靠性 Reliability</strong> —— 可靠性关注故障时还能恢复并继续提供服务。</li><li><strong>D. 性能效率 Performance Efficiency</strong> —— 性能效率关注选用合适的计算资源来达到所需性能。Well-Architected 现在一共六根支柱，另外还有卓越运营和可持续性。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q29</span><span class="tag ok">已过</span> 某公司希望在 AWS 云中划出一块逻辑隔离的网络，自己定义 IP 网段、子网和路由。应使用哪项服务？</div>
+  <p class="answer">你选了 <span class="correct">A</span>，正解 <span class="correct">A</span>，机制过关。</p>
+  <p><strong>你当时说：</strong>划分云中私有的部分 物理专线直连更稳定 匹配最近物理节点 解析域名+故障转移</p>
+  
+  <p><strong>正确机制：</strong>要在 AWS 云中划出一块逻辑隔离的网络，自己定义 IP 网段、子网和路由，应使用 Amazon VPC。CloudFront 把内容缓存在最近的边缘节点；Direct Connect 是本地到 AWS 的专线；Route 53 做域名解析和故障转移。它们都不负责在云里划这块私有网络。</p>
+  <ol class="opts"><li><strong>A. VPC</strong> （你选的）—— 正解。 VPC 是云里一块逻辑隔离的网络，自己定义 IP 网段、子网和路由。这是本题正解。</li><li><strong>B. CloudFront</strong> —— CloudFront 把内容缓存在最近的边缘节点，不负责划这块私有网络。</li><li><strong>C. Direct Connect</strong> —— Direct Connect 是本地到 AWS 的专线，更稳定，但不在云里划隔离网络。</li><li><strong>D. Route 53</strong> —— Route 53 做域名解析和故障转移，不负责划隔离网络。</li></ol>
+</div>
+<div class="card">
+  <div><span class="qnum">Q30</span><span class="tag danger">未过</span> 登录 AWS 时，除了用户名和密码，还要输入身份验证器上的一次性验证码。这使用的是哪项安全措施？</div>
+  <p class="answer">你选了 <span class="wrong">D</span>，正解是 <span class="correct">A</span>。</p>
+  <p><strong>你当时说：</strong>解释不了</p>
+  <p><strong>错在哪：</strong>选成了安全组，并且解释不了。一次性验证码是 MFA，不是安全组。安全组只管实例的端口和流量。</p>
+  <p><strong>正确机制：</strong>登录时除了用户名和密码，还要输入身份验证器上的一次性验证码，这是多因素认证（MFA）：密码是「你知道的」，一次性验证码是「你拥有的」，两样一起才让登录。安全组是实例的网络防火墙，管端口和流量，不管登录验证码。最小权限是只给完成工作所需的权限；SCP 是 Organizations 用来限制账户能用哪些服务。</p>
+  <ol class="opts"><li><strong>A. 多因素认证（MFA）</strong> —— 正解。 多因素认证（MFA）：密码是「你知道的」，一次性验证码是「你拥有的」，两样一起才让登录。这是本题正解。</li><li><strong>B. 最小权限原则</strong> —— 最小权限是只给完成工作所需的权限，不是登录时再输入验证码。</li><li><strong>C. 服务控制策略（SCP）</strong> —— SCP 是 Organizations 用来限制账户能用哪些服务，不管登录验证码。</li><li><strong>D. 安全组</strong> （你选的）—— 安全组是实例的网络防火墙，管端口和流量，不管登录验证码。</li></ol>
+</div>
+<div class="callout ok">
+  <div class="lead">今天选对、并且机制说过关的点</div>
+  Q3 竞价实例、Q5 给实例附加 IAM 角色、Q6 多可用区提高可用性、Q7 ELB、Q8 CloudFront、Q9 Auto Scaling、Q10 Artifact、Q11 WAF、Q12 Shield Standard、Q13 Budgets、Q17 RDS、Q19 安全组有状态、Q20 Lambda、Q21 KMS、Q24 CloudFormation、Q25 Route 53、Q26 SQS / SNS、Q27 Trusted Advisor、Q28 成本优化、Q29 VPC。这些隔几天再换问法抽一次即可，尤其是以前错过的 WAF/Shield、SQS/SNS、CloudFront、Route 53、CloudFormation、KMS、Lambda。
+</div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

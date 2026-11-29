@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/24）</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/24）</h1>
+  <p>今天按考试形态做了 65 题自编模拟，63 对 2 错。这是个人诊断练习分，不是官方试题，也不能换算成官方 100–1000 的量表分。用它预测官方分数的参考价值是 0%；诊断价值大约九成七。考试日期按本人说明为 11 月 26 日。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">模拟计分</div><div class="v">63/65</div></div>
+  <div class="metric"><div class="k">模拟错误</div><div class="v">2 题</div></div>
+  <div class="metric"><div class="k">分域</div><div class="v">15/16 · 19/19 · 21/22 · 8/8</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 2 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">先看结论</div>
+  安全与合规、账单与支持两域全对。安全组与网络 ACL、可用区与边缘位置这轮都过了。没过关的仍是存储对调，外加多选漏掉官方六项优势里的 CapEx→OpEx。63/65 不能换算成官方 700 分，也不能证明已经到了官方及格线。
+</div>
+<p><a href="today-1123.html" style="color:var(--accent)">11/23 模拟 60/65</a> · <a href="today-1122.html" style="color:var(--accent)">11/22 模拟 52/65</a> · <a href="today-1121.html" style="color:var(--accent)">11/21 模拟 56/64</a> · <a href="today-1120-mock.html" style="color:var(--accent)">11/20 模拟 56/65</a> · <a href="mistakes.html" style="color:var(--accent)">错题归档</a> · <a href="bank.html" style="color:var(--accent)">总错题库</a> · <a href="today.html" style="color:var(--accent)">11/19 滚动 30 题</a></p>
+
+<h2>和真实考试差在哪</h2>
+<p>官方说明来自 <a href="https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html" style="color:var(--accent)">CLF-C02 考试指南</a> 和 <a href="https://aws.amazon.com/certification/policies/after-testing/" style="color:var(--accent)">考后政策</a>：65 题、90 分钟；其中 50 题计分、15 题不计分且不作标记；题型包括单选和多选，多选会标明要选几个；成绩是 100–1000 的量表分，及格 700，换算公式不公开；四个域按计分题加权，不必每个域都单独及格。未答的计分题按错计，猜错没有额外扣分。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>项目</th><th>真实考试</th><th>今天这套</th><th>差距</th></tr></thead>
+<tbody>
+<tr><td>题量</td><td>65 题（50 计分 + 15 不计分且不作标记）</td><td>65 题全部计分</td><td>无法知道真考哪 15 题不计分，63/65 不能换算成 700 分</td></tr>
+<tr><td>题型</td><td>单选 + 多选，并标明要选几个</td><td>含多选，且标明数量</td><td>不能复刻官方原题和量表难度</td></tr>
+<tr><td>计分</td><td>量表分 100–1000，及格 700，换算公式不公开</td><td>等权练习分</td><td>只能用来查漏洞，不能报一个官方分。预测官方分数的参考价值是 0%</td></tr>
+<tr><td>施测方式</td><td>提交前可以返回、标记和改答案；限时 90 分钟</td><td>对话逐题推进，未严格卡 90 分钟</td><td>节奏和可回看体验不同</td></tr>
+<tr><td>题目来源</td><td>官方保密试题</td><td>自编情境，依据 AWS 官方文档</td><td>不代表真考难度或比重</td></tr>
+</tbody>
+</table></div>
+
+<h2>分域（本套全部计分）</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>域</th><th>今日得分</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>云概念</td><td>15/16</td><td>第 35 题多选漏掉 CapEx→OpEx</td></tr>
+<tr><td>安全与合规</td><td>19/19</td><td>全对，含安全组与网络 ACL</td></tr>
+<tr><td>技术</td><td>21/22</td><td>第 7 题把 EBS 选成了 EFS</td></tr>
+<tr><td>账单与支持</td><td>8/8</td><td>全对</td></tr>
+</tbody>
+</table></div>
+
+<h2>模拟错的 2 题</h2>
+<div class="card"><div><span class="qnum">Q7</span> 你选 B，正解 C　<span class="tag danger">回潮</span> <span class="tag focus">重点题型</span></div>
+<p>要低延迟块存储、只挂到一台 EC2，并且快照与卷的生命周期分开，应选 Amazon EBS。</p>
+<p>你选了 Amazon EFS。EFS 是多台实例共享的 NFS 文件系统，不是「只挂一台的本地盘」，也不会生成 EBS 快照。这和 11/23 模拟 Q37 是同一刀：一台用 EBS，多台共享用 EFS。</p>
+<p><a href="https://docs.aws.amazon.com/ebs/latest/userguide/what-is-ebs.html" style="color:var(--accent)">Amazon EBS 文档</a></p></div>
+<div class="card"><div><span class="qnum">Q35</span> 你选 B、D，正解 A、D　<span class="tag danger">多选回潮</span> <span class="tag focus">重点题型</span></div>
+<p>官方六项优势里，D（几分钟内走向全球）是对的；漏掉的 A 就是第 1 题刚做过的：用随用量变化的支出替代预先投入的固定支出（CapEx→OpEx）。</p>
+<p>B（AWS 代写全部业务代码）不是官方六项优势。多选须全对才得分：先划掉「必须预付三年」「AWS 代写代码」这类假干扰项，再对官方清单。</p>
+<p><a href="https://docs.aws.amazon.com/whitepapers/latest/aws-overview/six-advantages-of-cloud-computing.html" style="color:var(--accent)">云计算的六项优势</a></p></div>
+
+<h2>机制图</h2>
+<div class="scenario"><div class="cap">EBS ≠ EFS · 11/24 回潮。模拟 Q7 再次把单机块存储选成了 EFS。题干还要求与卷生命周期分开的快照：那是 EBS 快照，EFS 不会生成。复用 11/23 的对照图。</div><img src="img/scenarios/45-ebs-vs-efs.jpg" alt="单块磁盘挂到一台 EC2 选 EBS，不是 EFS"/></div>
+<div class="scenario"><div class="cap">六项优势多选 · 11/24 新错点。模拟 Q35 抓住了「几分钟内走向全球」，却配上了「AWS 代写全部业务代码」，漏掉了第 1 题刚选对的 CapEx→OpEx。</div><img src="img/scenarios/48-six-advantages.jpg" alt="官方六项优势里包含 CapEx 转 OpEx 和几分钟内走向全球，AWS 代写代码和必须预付三年都不是官方优势"/></div>
+<div class="scenario"><div class="cap">CapEx → OpEx · 第 1 题单选题已对，多选时却漏掉同一条。上云是把一次性买设备转成按用付费，不是必须先预付三年，也不是把运营费用变回买断。</div><img src="img/scenarios/36-capex-opex.jpg" alt="上云把资本支出转成运营支出"/></div>
+
+<h2>考前重点题型</h2>
+<p>不是新课，只标出考前仍要盯的题型。错的两条放最前；今天已经选对的，标成「今日已过」，但还是重点，防回潮。</p>
+
+<div class="row">
+  <div class="badges"><span class="tag danger">今日仍错</span> <span class="tag focus">重点题型</span></div>
+  <div class="t">存储三元组：块、文件、对象</div>
+  <div class="d">先问是块还是文件还是对象，再问一台还是多台，以及快照是否与卷分开。单机低延迟块存储、独立快照用 Amazon EBS；多机 NFS 共享用 Amazon EFS；对象和生命周期用 Amazon S3。11/23 连错过，今天 Q7 又把 EBS 选成 EFS。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag danger">今日仍错</span> <span class="tag focus">重点题型</span></div>
+  <div class="t">多选对官方清单：先划掉假干扰项</div>
+  <div class="d">多选全对才得分。先划掉一眼假的项，例如「必须预付三年才能用 AWS」「AWS 代写全部业务代码」，再去对官方六项优势等清单。今天 Q35 抓住了对的 D，却配上了假的 B，漏掉了刚做过的 A。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t">安全组 ↔ 网络 ACL</div>
+  <div class="d">Q18、Q33。安全组有状态、作用在弹性网卡、只允许，没有拒绝规则，回程自动放行。网络 ACL 无状态、作用在子网，允许和拒绝都要写，回程和临时端口也要另写。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t">可用区 ↔ 边缘位置</div>
+  <div class="d">Q51。同一区域内互不共享单点故障的隔离位置是可用区；边缘位置做就近缓存，不能把权威数据放到边缘站点来代替多 AZ。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t">托管 RDS ↔ 自管 EC2 ↔ DynamoDB</div>
+  <div class="d">Q19、Q50、Q62。要 AWS 负责底层补丁和多可用区故障转移、又要兼容 MySQL 或 PostgreSQL，用 Amazon RDS 或 Amazon Aurora；毫秒级键值、不要 SQL JOIN，用 Amazon DynamoDB。不要在 EC2 上自管库。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t">S3 生命周期 / Deep Archive ↔ RDS 备份 35 天上限</div>
+  <div class="d">Q41、Q64。对象按生命周期降成本、或很少访问且可等数小时取回，是 Amazon S3（含 Glacier Deep Archive）。RDS 自动备份保留期最长 35 天，不能只靠自动备份做 90 天时间点恢复；更长要另留手动 DB snapshot。</div>
+</div>
+<div class="row">
+  <div class="badges"><span class="tag ok">今日已过</span> <span class="tag focus">仍为重点</span></div>
+  <div class="t">Instance Store：重启保留，停止丢失</div>
+  <div class="d">Q34。实例存储在操作系统重启后数据还在，但实例被停止、休眠或终止后不会保留。它不会在停止时自动备份到 S3。要持久保留用 EBS。</div>
+</div>
+
+<h2>今天稳住的点</h2>
+<p>安全组只能写允许、子网拒绝用网络 ACL、可用区与边缘位置、托管 Aurora / RDS 与 DynamoDB、Deep Archive、RDS 自动备份 35 天上限、Instance Store 重启与停止、合并账单、IAM 角色临时凭证，今天都选对了。这些对照考前再换情境看一眼，防回潮。</p>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

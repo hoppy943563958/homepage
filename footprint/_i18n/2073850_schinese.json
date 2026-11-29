@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "appid": 2073850,
+    "language": "schinese",
+    "count": 50,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "FTUE01",
+      "name": "参与奖",
+      "description": "创建一名选手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE02",
+      "name": "首笔存款",
+      "description": "将钱箱插入提现站",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE03",
+      "name": "医学新秀",
+      "description": "复活一名队友",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE04",
+      "name": "回归选手",
+      "description": "游玩[3]局快速提现模式",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE05",
+      "name": "轻装上阵",
+      "description": "使用轻型配备游玩[10]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE06",
+      "name": "中坚力量",
+      "description": "使用中型配备游玩[10]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE07",
+      "name": "重型火力",
+      "description": "使用重型配备游玩[10]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE08",
+      "name": "闪亮新星",
+      "description": "游玩[3]局锦标赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE09",
+      "name": "团队之魂",
+      "description": "组队游玩[10]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE10",
+      "name": "储蓄专家",
+      "description": "获得总共[100,000]现金",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FTUE11",
+      "name": "一回生，二回熟",
+      "description": "完成新手教程",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG01",
+      "name": "住院医生",
+      "description": "复活队友[50]次",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG02",
+      "name": "拆迁大师",
+      "description": "对竞技场造成[1,000,000]点环境伤害",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG03",
+      "name": "百里封喉",
+      "description": "使用远程武器淘汰[300]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG04",
+      "name": "近身高手",
+      "description": "使用近战武器淘汰[150]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG05",
+      "name": "道具大师",
+      "description": "使用道具淘汰[150]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG06",
+      "name": "防御之盾",
+      "description": "抵挡总共[25,000]点伤害",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG07",
+      "name": "主治医师",
+      "description": "总共为队友治疗[25,000]点生命值",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG08",
+      "name": "轻松拿下",
+      "description": "使用轻型配备赢下[150]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG09",
+      "name": "中流砥柱",
+      "description": "使用中型配备赢下[150]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG10",
+      "name": "重装出击",
+      "description": "使用重型配备赢下[150]局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PROG11",
+      "name": "土豪",
+      "description": "获得总共[50,000,000]现金",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL01",
+      "name": "压轴好戏",
+      "description": "在锦标赛或排位锦标赛中赢下最终局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL02",
+      "name": "到账失败",
+      "description": "淘汰总共[5]名正在搬运钱箱的对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL03",
+      "name": "保护资产",
+      "description": "淘汰总共[10]名正在盗窃你提现的对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL04",
+      "name": "压哨一搏",
+      "description": "在比赛剩余时间不足[10]秒时发起一次提现",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL05",
+      "name": "终场大盗",
+      "description": "在比赛剩余时间不足[10]秒时盗取一次提现",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL06",
+      "name": "高速巡警",
+      "description": "在使用滑索时击败总共[10]名敌人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL07",
+      "name": "打的火热",
+      "description": "单局中总共[5]次在浑身着火时淘汰敌人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL08",
+      "name": "和斯科蒂一样稳",
+      "description": "在从未被淘汰的情况下赢得任意模式比赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL09",
+      "name": "弹跳炸弹",
+      "description": "使用跳板弹射手榴弹来淘汰一名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL10",
+      "name": "压力奖",
+      "description": "使用爆炸携带物击中对手头部",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL11",
+      "name": "躲避球投手",
+      "description": "在[15]秒内使用[3]种不同的携带物击中对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL12",
+      "name": "滚地杀手",
+      "description": "在滑行时爆头淘汰对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL13",
+      "name": "多面手",
+      "description": "在[10]秒内使用[3]种不同的道具或携带物淘汰[3]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL14",
+      "name": "无影冲拳",
+      "description": "在[10]秒内使用近战武器淘汰[3]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL15",
+      "name": "赛场霸主",
+      "description": "连续[3]次获得第一名",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL16",
+      "name": "纵火狂徒",
+      "description": "使用火焰击败[25]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL17",
+      "name": "剧毒战术",
+      "description": "使用毒气击败[25]名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CHAL18",
+      "name": "一弹定乾坤",
+      "description": "使用主武器弹匣中的最后一发子弹爆头淘汰对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN01",
+      "name": "致命花艺师",
+      "description": "使用花盆淘汰一名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN02",
+      "name": "为慈善捐躯",
+      "description": "使用钱箱淘汰一名对手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN03",
+      "name": "中场投球",
+      "description": "从距提现站[20]米外将钱箱扔入提现站中",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN04",
+      "name": "风骚嘲讽",
+      "description": "在淘汰一名对手后使用表情",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN05",
+      "name": "小手一滑",
+      "description": "被自己的手榴弹淘汰",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN06",
+      "name": "天空之桥破坏者",
+      "description": "摧毁首尔的天空桥",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN07",
+      "name": "表现派艺术家",
+      "description": "在使用表情时淘汰一名对手",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN08",
+      "name": "火雨跳板王",
+      "description": "在陨石雨事件中使用跳板弹射一枚陨石",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN09",
+      "name": "速通高手",
+      "description": "在打开金库后[15]秒内开始一次提现",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FUNN10",
+      "name": "爆破投手",
+      "description": "将装有爆炸地雷的携带物抛向对手并将其淘汰",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

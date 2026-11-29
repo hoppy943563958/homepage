@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "appid": 3472040,
+    "language": "schinese",
+    "count": 48,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "1",
+      "name": "梁上君子",
+      "description": "在街头之王的枢纽点中击败Sovereign of Steal。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "2",
+      "name": "弑杀男爵",
+      "description": "在街头之王的篮球花园中击败Baron Buckets。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "3",
+      "name": "硬木英雄",
+      "description": "在街头之王的硬木大厅中赢得锦标赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "4",
+      "name": "根本停不下来",
+      "description": "在街头之王的球场之王中获得15连胜。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "5",
+      "name": "合作专业户",
+      "description": "在街头之王合作中击败10名Boss。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "6",
+      "name": "恐怖试炼",
+      "description": "在街头之王中完成一次队友试炼。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "7",
+      "name": "成功开端",
+      "description": "在辉煌生涯的一场超越边界故事比赛中获得3星",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "8",
+      "name": "初生牛犊",
+      "description": "在辉煌生涯的超越边界中，赢得俱乐部冠军赛最佳球员。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "9",
+      "name": "冠军气质",
+      "description": "在辉煌生涯的超越边界中，赢得EBA冠军赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "10",
+      "name": "证明自己",
+      "description": "在辉煌生涯中试训成功并被NBA球队选中。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "11",
+      "name": "完美序曲",
+      "description": "在辉煌生涯的超越边界故事中获得27星",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "12",
+      "name": "大赚特赚",
+      "description": "在辉煌生涯中获得所有MP营销奖励。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "13",
+      "name": "潜力爆发",
+      "description": "在辉煌生涯中获得一个名人堂级G.O.A.T.技能。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "14",
+      "name": "缔造王朝",
+      "description": "在辉煌生涯中获得一枚黄金级王朝徽章。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "15",
+      "name": "FIBA之王",
+      "description": "在辉煌生涯的FIBA比赛中赢得第一名。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "16",
+      "name": "史上最强",
+      "description": "在辉煌生涯中登上G.O.A.T.排名第一。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "17",
+      "name": "终极王朝",
+      "description": "在辉煌生涯中登上王朝排名第一。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "18",
+      "name": "女之真意",
+      "description": "在女篮生涯中赢得一场WNBA比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "19",
+      "name": "秀丽表演",
+      "description": "在女篮生涯在线中赢得一场比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "20",
+      "name": "心头最爱",
+      "description": "在梦幻球队中收藏一张球员卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "21",
+      "name": "终极收割",
+      "description": "在梦幻球队中赢得突破：战帖的最终奖品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "22",
+      "name": "全明星",
+      "description": "在梦幻球队中赢得一场全明星配对比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "23",
+      "name": "黑客",
+      "description": "在梦幻球队中使用一张比赛改变者卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "24",
+      "name": "奈史密斯",
+      "description": "在梦幻球队中解锁一枚名人堂训练徽章。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "25",
+      "name": "女篮巅峰",
+      "description": "在梦幻球队中使用全WNBA阵容玩称霸赛、工资帽或决一胜负。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "26",
+      "name": "轻松拿下",
+      "description": "在梦幻球队中获得一张胜利卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "27",
+      "name": "全员登场",
+      "description": "在梦幻球队中获得一次5球员登场。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "28",
+      "name": "先手为强",
+      "description": "在梦幻球队中，上架后5分钟内赢得一次拍卖。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "29",
+      "name": "狙击中标",
+      "description": "在梦幻球队中，在剩余时间少于10秒时赢得一次拍卖。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30",
+      "name": "连胜终结者",
+      "description": "在梦幻球队的三威胁公园中终结对手连胜。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "31",
+      "name": "不留情面",
+      "description": "在梦幻球队的一场突破比赛中完成零封。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "32",
+      "name": "火漆封印",
+      "description": "在梦幻球队中锁定任意收藏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "33",
+      "name": "称王称霸",
+      "description": "在梦幻球队的称霸赛中获得一枚胸章。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "34",
+      "name": "寻宝好手",
+      "description": "在梦幻球队中获得一张隐藏宝石球员卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "35",
+      "name": "动画赋能",
+      "description": "在梦幻球队中，将动画破坏者比赛改变者应用于一张球员卡。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "36",
+      "name": "球鞋控",
+      "description": "在梦幻球队中，每个球鞋品牌的钻石球鞋各收集一双。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "37",
+      "name": "怀旧风格",
+      "description": "在梦幻球队中，使用黑白时代滤镜进行一场比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "38",
+      "name": "团队交易",
+      "description": "在梦幻球队中，完成一次基于综评的交易。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "39",
+      "name": "品尝胜果",
+      "description": "赢得一场比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "40",
+      "name": "远程轰炸",
+      "description": "在任意一场比赛中投进10个三分。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "41",
+      "name": "分散火力",
+      "description": "在一场比赛中让所有先发五人均得分上双。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "42",
+      "name": "知名老将",
+      "description": "在在线比赛中解锁1支名宿球队。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "43",
+      "name": "篮坛名宿",
+      "description": "在在线比赛中解锁3支名宿球队。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "44",
+      "name": "游历广泛",
+      "description": "在在线比赛中，用每支NBA常规球队赢得一场比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "45",
+      "name": "街机大师",
+      "description": "在学习2K中完成所有迷你游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "46",
+      "name": "集训就绪",
+      "description": "在学习2K中完成新手教程。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "47",
+      "name": "联盟认证",
+      "description": "在学习2K中完成中级教程。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "48",
+      "name": "全明星潜力",
+      "description": "在学习2K中完成高级教程。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

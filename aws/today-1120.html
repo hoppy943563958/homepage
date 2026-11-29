@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 弱项加练（11/20）</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 弱项加练（11/20）</h1>
+  <p>8 题弱项加练，成绩 4/8。今晚没有新考点。未过的 4 题都是旧点上机制没讲清，不是单纯没想起来。已过的 4 题机制讲清了，先不重复砸。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">加练成绩</div><div class="v">4/8</div></div>
+  <div class="metric"><div class="k">机制仍缺</div><div class="v">4 题</div></div>
+  <div class="metric"><div class="k">今晚已过</div><div class="v">4 题</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 4 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">怎么看</div>
+  会选字母但说不清，也算未过。下一轮只打下面 4 个机制缺口；S3 责任共担、EFS 多机共享、Snowball 寄硬盘、根用户日常用 IAM，今晚已经用自己的话说出来了。
+</div>
+<p><a href="today.html" style="color:var(--accent)">查看 11/19 滚动 30 题（20/30）</a> · <a href="mistakes.html" style="color:var(--accent)">错题归档</a></p>
+
+<h2>机制仍缺（4）</h2>
+<div class="scenario"><div class="cap">第 1 题 · CloudWatch 和 CloudTrail：把「查清谁调用了 API」派给了 CloudWatch。这是认反，和 11/15、11/19 同一对。看指标和告警用 CloudWatch；查谁在何时调了哪个 API，用 CloudTrail。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail"/></div>
+<div class="scenario"><div class="cap">第 4 题 · Organizations：字母对了，只说到多个账号合一拿到更低单价，没说到 SCP。和 11/19 同一缺口。统一账单，再用 SCP 限制成员账户能用哪些服务，都是 Organizations；IAM 只管单个账户内部。</div><img src="img/scenarios/28-organizations-scp-iam.jpg" alt="统一账单和 SCP 用 Organizations，IAM 只管一个账户内部"/></div>
+<div class="scenario"><div class="cap">第 5 题 · EBS 当系统盘：字母对了，理由是复述「低延迟磁盘」或「我记得」。EBS 是块存储，挂到一台 EC2 上当系统盘；S3 是对象存储，EFS 是多台共享的文件系统，Storage Gateway 是混合云网关。</div><img src="img/scenarios/02-ebs-s3.jpg" alt="一台机要一块低延迟磁盘并当系统盘，应使用 Amazon EBS，不能把 S3 当磁盘挂载"/></div>
+<div class="scenario"><div class="cap">第 7 题 · DynamoDB：字母对了，但说「不知道，就记得是这个」。记住「毫秒级」标签不够。DynamoDB 是完全托管的键值/文档库，按主键毫秒级读写并能自动扩容；RDS 是关系型，Redshift 是数据仓库，ElastiCache 是缓存不是主库。</div><img src="img/scenarios/29-dynamodb-rds-redshift.jpg" alt="毫秒级键值选 DynamoDB，RDS 是关系型，Redshift 是数据仓库"/></div>
+
+<h2>今晚已经讲清的（4）</h2>
+<div class="row"><div class="t">第 2 题 · S3 责任共担</div><div class="d">数据和访问权限属于顾客。S3 服务软件补丁由 AWS 负责。</div></div>
+<div class="row"><div class="t">第 3 题 · 根用户和 IAM</div><div class="d">日常操作使用 IAM 用户或角色；根用户只做少数账户级任务，并要开 MFA。</div></div>
+<div class="row"><div class="t">第 6 题 · EFS</div><div class="d">多台 EC2 同时读写同一份共享文件，用 EFS。EBS 和实例存储通常只挂一台。</div></div>
+<div class="row"><div class="t">第 8 题 · Snowball</div><div class="d">把硬盘寄到本地拷数据，再寄回 AWS 上云。专线还没开通时，不走 Direct Connect，也不靠公网加速搬几十 TB。</div></div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

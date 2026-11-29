@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "appid": 774171,
+    "language": "schinese",
+    "count": 39,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "welcome",
+      "name": "欢迎来到 Muse Dash 的世界",
+      "description": "第一次完成教学关",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "first_time",
+      "name": "第一次",
+      "description": "成功通关任意关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "the_strong_of_the_weak",
+      "name": "弱者中的强者",
+      "description": "成功通关 20 个任意难度关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "mainstay",
+      "name": "中流砥柱",
+      "description": "成功通关 20 个高手难度关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "big_shot",
+      "name": "你已经是大佬啦",
+      "description": "成功通关 10 个大触难度关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "get_s",
+      "name": "S",
+      "description": "在任意关卡中取得“S”评价",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "new_type",
+      "name": "新人类",
+      "description": "在一个 7 级或以上的关卡中取得“S”评价",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "full_combo",
+      "name": "Full Combo!!  ",
+      "description": "Full Combo!!  ",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "combo_master",
+      "name": "连击大师",
+      "description": "在 30 个不同的关卡中取得全连",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "three_hundred",
+      "name": "破三百！",
+      "description": "在一次游玩中取得 300 以上的最大连击数",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "have_a_great",
+      "name": "您有一个好",
+      "description": "成功通关一个任意关卡，且仅获得一个\"Great\"",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "close_combat",
+      "name": "贴身战斗",
+      "description": "累计击退 100 次 BOSS 近身攻击",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "precise_location",
+      "name": "精准定位",
+      "description": "通过歌曲标签或难度筛选或歌曲搜索，选择一首歌曲并游玩",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "point_to_walk",
+      "name": "刀尖行走",
+      "description": "使用小恶魔玛莉嘉完成任意一首曲目",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "genre_of_awareness",
+      "name": "意识流",
+      "description": "累计击退 300 个幽灵",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "love_fill_the_home",
+      "name": "爱可敌国",
+      "description": "累计收集 300 个红心 ",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "note_collector",
+      "name": "音符收集者",
+      "description": "累计收集 500 个音符",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "several_jobs_in_time",
+      "name": "左右开弓",
+      "description": "在演奏乐谱（长按）时累计击退   100 个敌人或 BOSS 远程攻击",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "some_shojo",
+      "name": "请问您今天要来点美少女吗？~ 关于从零开始和 14 个可爱女孩一起为了成为暮色大师不择手段的愉快异世界生活却变成夹在齿轮和摆锤间的修罗场，果然我的美少女贴贴物语搞错了这件事 ~ 为了女孩子们的美好未来，我说不定连 12 级歌都能干掉。",
+      "description": "解锁 14 款角色皮肤",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "musemon_master",
+      "name": "神奇喵斯大师",
+      "description": " 累计收集 8 只精灵",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "illustration_collection",
+      "name": "插图收集",
+      "description": "累计收集 20 个插图",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "trytry",
+      "name": "试一试？",
+      "description": "游玩一次难度 11 的关卡",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "sancheck",
+      "name": "Sancheck",
+      "description": "通关 もぺもぺ 的任意难度",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "rear_end",
+      "name": "不小心追尾了...",
+      "description": "通关 Blackest Luxury Car 的任意难度",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "found_icon",
+      "name": "应用图标发现！",
+      "description": "通关 Lights of Muse 的任意难度",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "christmas",
+      "name": "クリスマスなんて興味ないけど",
+      "description": "通关 クリスマスなんて興味ないけど 的任意难度",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "trick_or_treat",
+      "name": "不给糖的话，我就要开始捣乱咯！",
+      "description": "通关 umpopoff 的\"?\"难度",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "village",
+      "name": "血洗新手村",
+      "description": "游玩愚人节新手教程后即可解锁",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "otherworld",
+      "name": "里世界",
+      "description": "游玩任意一个里谱",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "abandoning_treatment",
+      "name": "放弃治疗",
+      "description": "在不获得任何红心的前提下成功通关一个 4 级或以上的关卡",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "gentleman",
+      "name": "绅 士",
+      "description": "主界面连续点击看板娘超过 10 次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "does_it_works",
+      "name": "这也行？",
+      "description": "在不击退任何敌人的前提下成功通关一个关卡",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "peak_of_life",
+      "name": "人生巅峰",
+      "description": "在一个 7 级或以上的关卡中取得银 S",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "just_one",
+      "name": "就差一个",
+      "description": "成功通关一个 7 级或以上的关卡，且仅“Miss”一次",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "god_finger",
+      "name": "神之手",
+      "description": "在一个 6 级或以上的关卡中取得100%准确率",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "the_new_teaching",
+      "name": "新手教学",
+      "description": "Heart-Pounding Flight 高手难度以银 S 通关",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "no_man_land",
+      "name": "無 人 区",
+      "description": "無人区-Vacuum Track#ADD8E6 高手或大触难度以 S 通关",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "muse_master",
+      "name": "暮色大师",
+      "description": "完成除隐藏成就外的所有成就",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "the_muse_master",
+      "name": "THE MUSEM@STER",
+      "description": "达成所有成就",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

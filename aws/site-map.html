@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>建站对照 CLF-C02 考点</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html" class="active">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>今晚建站 ↔ CLF-C02 考点</h1>
+  <p>ECS→宝塔→欢迎页的每一步，都挂到知识体系里的 Domain 权重与必背对照上，方便对照刷题。</p>
+</header>
+
+
+<div class="callout">
+  <div class="lead">怎么用</div>
+  今晚 ECS→宝塔→欢迎页的每一步，都挂到 CLF-C02 的 Domain 权重与必背对照上，方便对照刷题。
+</div>
+<h2>总逻辑链 × 四域</h2>
+<div class="flow">
+  <div class="box">算力 / 镜像<br><span style="font-weight:500;font-size:12px">D3 34% · Region·EC2</span></div>
+  <div class="arrow">选型 →</div>
+  <div class="box">规格 / 计费直觉<br><span style="font-weight:500;font-size:12px">D4 12% · On-Demand</span></div>
+  <div class="arrow">暴露 →</div>
+  <div class="box">公网 + 安全组<br><span style="font-weight:500;font-size:12px">D3+D2 · VPC·SG</span></div>
+  <div class="arrow">登录装栈 →</div>
+  <div class="box">装栈 / 加固<br><span style="font-weight:500;font-size:12px">D2 30% · 责任共担</span></div>
+  <div class="arrow">对外发布 →</div>
+  <div class="box main">站点上线<br><span style="font-weight:500;font-size:12px">D1+D3 · 发布服务</span></div>
+</div>
+
+<h2>逐步 ↔ 考点</h2>
+<div class="row"><div class="t">1. 选杭州 Region + e 型 2c4g</div><div class="d">考点：Region / AZ（D3 全球基建）；Instance family 选型；按量计费直觉（D4 On-Demand）。Well-Architected 里 Cost + Performance 的取舍（D1）。</div></div>
+<div class="row"><div class="t">2. 镜像 Ubuntu 22.04</div><div class="d">考点：AMI / 镜像概念（D3 计算）；客户负责选 OS 与后续补丁（D2 责任共担：OS 归你）。</div></div>
+<div class="row"><div class="t">3. 公网 IP 8.136.149.221</div><div class="d">考点：Public IP / Internet 可达性；VPC 里公有资源要能出公网（D3 网络）。对比记忆：IGW 给公有双向公网（必背 IGW vs NAT）。</div></div>
+<div class="row"><div class="t">4. 安全组：22 / 45328 / 80 / 443，源 0.0.0.0/0</div><div class="d">考点：Security Group = 有状态、只允许、规则=协议+端口+源。必背：IAM vs SG（钥匙 vs 门洞）。改端口后漏放行 → 连不上。</div></div>
+<div class="row"><div class="t">5. SSH / Workbench 登录 · 装宝塔 · 改端口密码</div><div class="d">考点：责任共担——基础设施归云，OS/应用/身份/网络配置归客户；最小权限与管理面加固。自签证书警告 = 传输可加密但身份未验证。</div></div>
+<div class="row"><div class="t">6. LNMP：Nginx · MySQL · PHP 全绿</div><div class="d">考点：在 EC2 类算力上自建 Web/DB（自管 MySQL ≈ RDS 之前自己养库）；客户负责应用与运行时。对比：RDS = 托管关系型，你今晚是自管。</div></div>
+<div class="row"><div class="t">7. 添加站点 · http://IP 欢迎页</div><div class="d">考点：EC2 上跑 Web、监听 80/443；把服务发布到公网。SSL 未部署 = 尚未做传输加密加固。</div></div>
+
+<h2>一一对应表</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>今晚操作</th><th>Domain</th><th>考纲考点</th><th>必背对照 / 易错</th></tr></thead>
+<tbody>
+<tr><td>选 Region / 规格</td><td>D3 34% · D4 12%</td><td>Region·AZ · EC2 family · On-Demand</td><td>规格=算力权衡，不是安全题</td></tr>
+<tr><td>选 Ubuntu 镜像</td><td>D3 · D2</td><td>AMI/镜像 · OS 归客户</td><td>责任共担：OS 补丁归你</td></tr>
+<tr><td>公网 IP</td><td>D3</td><td>Public IP · Internet 可达</td><td>IGW vs NAT（公有双向）</td></tr>
+<tr><td>安全组放行端口</td><td>D2 30% · D3</td><td>SG 有状态只允许</td><td>IAM vs SG；≠ NACL</td></tr>
+<tr><td>改端口后加规则</td><td>D2 · D3</td><td>配置一致才可达</td><td>漏规则 = 连不上</td></tr>
+<tr><td>装宝塔 / 改密码</td><td>D2</td><td>责任共担 · 管理面加固</td><td>云不管你的面板密码</td></tr>
+<tr><td>自签 HTTPS 警告</td><td>D2</td><td>传输中加密 · 证书信任</td><td>警告≠被黑，是身份未验证</td></tr>
+<tr><td>LNMP（含 MySQL）</td><td>D3</td><td>EC2 自建 Web/DB</td><td>自管 MySQL ≠ RDS 托管</td></tr>
+<tr><td>站点 + 80 欢迎页</td><td>D3 · D1</td><td>对外发布服务 · 快速实验</td><td>80/443 要 SG 已放行</td></tr>
+</tbody>
+</table></div>
+
+<h2>命中的必背对照</h2>
+<div class="row"><div class="t">IAM vs SG</div><div class="d">钥匙（谁能操作）vs 门洞（哪些端口开着）——你当晚只动了门洞</div></div>
+<div class="row"><div class="t">IGW vs NAT</div><div class="d">公有双向公网 vs 私有只出不进——有公网 IP + 开放端口 ≈ 公有侧思路</div></div>
+<div class="row"><div class="t">Lambda vs EC2</div><div class="d">按次跑腿 vs 自己养车——ECS/EC2 是养车这条线</div></div>
+<div class="row"><div class="t">责任共担</div><div class="d">云：机房/虚拟化；你：OS、宝塔、PHP、站点、安全组规则</div></div>
+<div class="row"><div class="t">Spot vs RI / On-Demand</div><div class="d">当晚试用按量 ≈ On-Demand 直觉；以后再碰预留/竞价</div></div>
+
+<div class="callout ok">
+  <div class="lead">刷题时怎么用</div>
+  看到 Region/EC2 → 回想选杭州与规格；看到 SG/IAM → 回想放行端口；看到 Shared Responsibility → 回想装宝塔与改密码归你。一条操作链，串起 D3 主战场 + D2 安全边界 + D4 计费直觉。
+</div>
+
+
+<h2>「游戏足迹」上线后多出来的对照</h2>
+<p>11 月 10 日到 11 日是在这台已有机器上换内容、加登录钥匙、用 IP 发布静态页。考试里这是同一条链路的后半段，主要落在 Domain 3 的计算与网络、Domain 2 的责任共担和边界，再对比两种托管方式。</p>
+<div class="row"><div class="t">没有新开 ECS，也没有改安全组</div><div class="d">变的是实例里面的文件。安全组管「哪些端口能进」，SSH 公钥管「谁能登录」。考试里这就是身份凭证和 Security Group 的差别：一把管身份，一把管端口，不能互相替代。</div></div>
+<div class="row"><div class="t">用 IP 就能打开网站</div><div class="d">说明 DNS 不是访问的必要条件。Route 53 是域名解析；现在没有域名，别人用公网 IP 照样能进来。</div></div>
+<div class="row"><div class="t">静态页放在 ECS + Nginx 上</div><div class="d">这是「自己养一台计算实例跑 Web」。同样这些文件放到对象存储里做静态网站托管，就不必自己维护 ECS 和 Web 软件。实例里的自管 MySQL 也还没走到 RDS 那一步。</div></div>
+<div class="row"><div class="t">图片和页面都在本地磁盘，前面没有 CDN</div><div class="d">以后若要给静态文件加速，才是 CloudFront 上场的位置。</div></div>
+<div class="row"><div class="t">443 端口开了，站点仍是 HTTP</div><div class="d">安全组放行 443，只表示门洞开了；传输中加密要等受信任的证书装好才会发生。开端口不等于已经加密。</div></div>
+<div class="row"><div class="t">给这台 Ubuntu 打补丁</div><div class="d">责任共担：云负责机房和虚拟化，操作系统补丁、面板、Nginx、网站文件、密钥和证书都归你。</div></div>
+<div class="row"><div class="t">机器一直开着、按量用</div><div class="d">对应按需实例的直觉，不是按次调用的 Lambda，也还没有用到竞价或预留。</div></div>
+<div class="callout">
+  <div class="lead">复习时按这几组记</div>
+  用 IP 打开 → 不需要 Route 53；加 SSH 钥匙 → 不是改安全组；静态页放在 ECS 上 → 对比对象存储托管；443 开了仍是 HTTP → 缺的是客户侧的证书；给这台 Ubuntu 打补丁 → 归你，不归云。
+</div>
+
+
+
+<h2>11/16 对照复习钉住的句子</h2>
+<p>今晚开刷前按站点走了一遍对照。下面这几句按当时的复述收口，用来和滚动 30 题对上看。</p>
+<div class="row"><div class="t">用 IP 打开网站</div><div class="d">不需要 Route 53。Route 53 只做域名解析；Direct Connect 是物理专线，不是解析，也不是「连最快节点」（那是 CloudFront）。</div></div>
+<div class="row"><div class="t">这台机有公网 IP，80/443 能从外面打开</div><div class="d">进出走 Internet Gateway。没有公网 IP、只想自己出去下补丁、外面进不来，才用 NAT。不是只进不出。</div></div>
+<div class="row"><div class="t">443 端口开了，站点仍是 HTTP</div><div class="d">不是备案的问题。门洞开了不等于传输已经加密，缺的是受信任证书。</div></div>
+<div class="row"><div class="t">RDS 多可用区切换</div><div class="d">要重新连，但连接地址不用改，名称记录会自己指到新的主库。</div></div>
+<div class="row"><div class="t">多台跨可用区共用文件</div><div class="d">用 EFS，不是 EBS。</div></div>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

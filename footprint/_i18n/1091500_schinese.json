@@ -1,0 +1,466 @@
+{
+  "meta": {
+    "appid": 1091500,
+    "language": "schinese",
+    "count": 57,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "TheFool",
+      "name": "愚者",
+      "description": "成为一名雇佣兵。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheLovers",
+      "name": "恋人",
+      "description": "偷走 Relic。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheHermit",
+      "name": "隐士",
+      "description": "找到奥特·坎宁安。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheWheelOfFortune",
+      "name": "命运之轮",
+      "description": "审问安德斯·赫尔曼。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheHightPriestess",
+      "name": "女祭司",
+      "description": "和荒坂华子交谈。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheWorld",
+      "name": "世界",
+      "description": "完成主线剧情。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheDevil",
+      "name": "恶魔",
+      "description": "帮助竹村为死去的荒坂三郎报仇。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheStar",
+      "name": "星星",
+      "description": "和阿德卡多离开夜之城。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheSun",
+      "name": "太阳",
+      "description": "成为来生的传奇。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Temperance",
+      "name": "节制",
+      "description": "把你的身体留给强尼·银手。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FollowingTheRiver",
+      "name": "保护市民，服务城市",
+      "description": "完成瑞弗·沃德的剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BornToBeWild",
+      "name": "敬那些馊主意！",
+      "description": "完成克里·欧罗迪恩的剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "UnderPressure",
+      "name": "欲望都市里的朱迪",
+      "description": "完成朱迪·阿尔瓦雷兹的剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "QueenOfTheHighway",
+      "name": "路上人生",
+      "description": "完成帕南·帕尔默的剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BushidoAndChill",
+      "name": "私人影院",
+      "description": "和罗格一起观看《武士道 X》。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NeverFadeAway",
+      "name": "You Are Breathtaking!",
+      "description": "收集所有曾经属于强尼·银手的物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "YipMan",
+      "name": "这是基本演绎法，沃森",
+      "description": "完成沃森区的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "IAmMaxTac",
+      "name": "特警判官",
+      "description": "完成所有目击赛博精神病事件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ThisIsPacifica",
+      "name": "欢迎来到太平洲！",
+      "description": "完成太平洲的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NoMansLand",
+      "name": "荒原",
+      "description": "完成恶土的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "LittleTokyo",
+      "name": "小东京",
+      "description": "完成威斯特布鲁克的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "LikeFatherLikeSon",
+      "name": "穷街陋巷",
+      "description": "完成海伍德的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TradeUnion",
+      "name": "丛林",
+      "description": "完成圣多明戈的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Bladerunner",
+      "name": "城市之光",
+      "description": "完成市政中心的所有委托和 NCPD 警用频道案件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Cyberjunkie",
+      "name": "全身转化",
+      "description": "在每个系统和身体部位至少安装一个植入体。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GunKata",
+      "name": "枪炮道",
+      "description": "在近距离战斗中使用左轮枪或者手枪连续快速击杀或者无害化 3 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MasterRunner",
+      "name": "圣诞树攻击",
+      "description": "至少上传 3 个魔偶完成一次入侵协议。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Specialist",
+      "name": "学有所长",
+      "description": "任意技能达到最高级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Gunslinger",
+      "name": "快枪好手",
+      "description": "用左轮手枪击中投至空中的敌方手雷。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TwoHeadsOneBullet",
+      "name": "一石二鸟",
+      "description": "使用一发狙击步枪子弹击杀或者无害化 2 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ThatIsSoHardForTheKnees",
+      "name": "膝盖受不了",
+      "description": "当“狂暴”义体激活时，使用英雄降临击杀或者无害化 2 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Roleplayer",
+      "name": "演员的自我修养",
+      "description": "使用 10 次和 V 的人物出身有关的对话选项。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Gearhead",
+      "name": "爱车如命",
+      "description": "购买所有可以购买的载具。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "HandyMan",
+      "name": "能工巧匠",
+      "description": "制作 3 件传说物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NotTheMobile",
+      "name": "攻壳魔偶",
+      "description": "通过一次快速破解：“引爆手雷”击杀或者无害化 3 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MaxPain",
+      "name": "柔情盖天",
+      "description": "在时间减慢的状态下击杀或者无害化 50 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MustBeTheRats",
+      "name": "都是耗子惹的祸",
+      "description": "使用快速破解：引开敌人 30 次，并且自己不被发现。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "VForVendetta",
+      "name": "V 字仇杀队",
+      "description": "使用副心脏复活自己后，在 5 秒内击杀或者无害化杀死你的敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TrueSoldier",
+      "name": "真正的士兵",
+      "description": "使用远程武器击杀或者无害化 300 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TrueWarrior",
+      "name": "真正的战士",
+      "description": "使用近战武器击杀或者无害化 100 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Denied",
+      "name": "吃瘪吧你",
+      "description": "击杀或者无害化一名向你投掷手雷的敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Fortuneteller",
+      "name": "流浪愚人",
+      "description": "找到任务：山丘上的愚者中的所有塔罗牌涂鸦。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GetMeThereScottie",
+      "name": "飞行常客",
+      "description": "找到所有快速移动数据终端。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "YouKnowWhoIAm",
+      "name": "来生传奇",
+      "description": "街头声望达到最高。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KingOfTheCups",
+      "name": "圣杯国王",
+      "description": "满足百灵鸟的请求。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KingOfThePentacles",
+      "name": "钱币国王",
+      "description": "拒绝百灵鸟的请求。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KingOfTheWands",
+      "name": "权杖国王",
+      "description": "带百灵鸟上太空。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KingOfTheSwords",
+      "name": "宝剑国王",
+      "description": "带百灵鸟回家。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TheTower",
+      "name": "高塔",
+      "description": "完成任务“只身打马”。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Kingmaker",
+      "name": "翻手为云覆手雨",
+      "description": "完成任务“话事”。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "AllThePresidentsMen",
+      "name": "忠勤尽责",
+      "description": "救出迈尔斯总统。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DirtyWork",
+      "name": "钱少、事多、脏累差",
+      "description": "完成狗镇的所有委托。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "HydraIsDead",
+      "name": "恶有恶报",
+      "description": "消灭三个“犯罪活动升级”分类下的首领。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EasyComeEasyGo",
+      "name": "来得容易去得快",
+      "description": "偷走荒坂医疗卡车，或者运送 10 辆车给老船长。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "IHateSpider",
+      "name": "我的妈呀，蜘蛛！",
+      "description": "击败奇美拉。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RelicMaster",
+      "name": "Relic 巨匠",
+      "description": "解锁 Relic 专长树里的所有专长。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DogtownLaw",
+      "name": "全城戒备",
+      "description": "成为狗镇的头号通缉犯。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

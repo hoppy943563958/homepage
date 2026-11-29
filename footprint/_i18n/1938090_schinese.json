@@ -1,0 +1,1410 @@
+{
+  "meta": {
+    "appid": 1938090,
+    "language": "schinese",
+    "count": 175,
+    "groups": 13
+  },
+  "achievements": [
+    {
+      "api_name": "rex_sp_noharmdone",
+      "name": "不伤无辜",
+      "description": "在“服从”中，在不伤害任何平民的情况下找到叛徒。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_holdtheline",
+      "name": "坚守防线",
+      "description": "在任意难度下完成游戏。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_worthit",
+      "name": "这值得吗？",
+      "description": "在真实难度下完成游戏。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_deaddrop",
+      "name": "活靶射击",
+      "description": "在“狂乱”任务中，击杀10个尚未落地的伞兵。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_onlygunneed",
+      "name": "枪就免了",
+      "description": "在熟练或更高难度下，在“寒冬”任务中在不开枪的情况下击败厨房中的所有敌人。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_canttouchthis",
+      "name": "碰不到我",
+      "description": "在老兵或更高难度下，在小巷中击败马卡洛夫，全程不被击中。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_nostoneunturned",
+      "name": "掘地三尺",
+      "description": "在“服从”任务中，没收所有违禁品并阅读所有笔记。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_bullettrain",
+      "name": "子弹列车",
+      "description": "在“佣兵”任务中，站在火车车厢上击杀50个敌人。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_rainingthunder",
+      "name": "雷霆万钧",
+      "description": "在“失守”任务中，用3发连续的迫击炮弹击杀15个敌人。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_revenge",
+      "name": "复仇",
+      "description": "在熟练或更高难度下，在“刺杀”任务中，在申死后击杀所有敌人。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_pacifist",
+      "name": "和平主义者",
+      "description": "在“刺杀”任务中只击杀一个敌人。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_timetocrate",
+      "name": "开箱时间",
+      "description": "在“绝境”中打开所有黄色补给箱。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_scavenger",
+      "name": "修修补补",
+      "description": "修复基地中的所有物品。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_incoming",
+      "name": "先手攻击！",
+      "description": "在“绝境”任务中，在防空导弹阵地，在所有增援车辆放下载员前将其摧毁。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_longshot",
+      "name": "远射",
+      "description": "在“反击”中用狙击步枪击杀所有4个迫击炮手。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_neverforgotten",
+      "name": "永不遗忘",
+      "description": "在“逃脱”任务中找回身份牌。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_trenchbroom",
+      "name": "战壕扫把",
+      "description": "在“攻坚”任务中，在攻占目标建筑之前用霰弹枪在战壕里击杀15个敌人。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "rex_sp_noteworthy",
+      "name": "阅记无数",
+      "description": "阅读50个不同的笔记。",
+      "hidden": false,
+      "group_id": 1,
+      "group_name": "《使命召唤®：现代战争® 4》剧情战役"
+    },
+    {
+      "api_name": "sat_global_newdynasty",
+      "name": "新的王朝",
+      "description": "在《黑色行动7》中进入巅峰",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "使命召唤®：黑色行动 7"
+    },
+    {
+      "api_name": "sat_global_myrifle",
+      "name": "我的步枪",
+      "description": "获得任意弧光、月亮石或血石迷彩",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "使命召唤®：黑色行动 7"
+    },
+    {
+      "api_name": "sat_global_masterofarms",
+      "name": "武器大师",
+      "description": "用任意武器进入武器巅峰",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "使命召唤®：黑色行动 7"
+    },
+    {
+      "api_name": "sat_global_drippedout",
+      "name": "光彩熠熠",
+      "description": "在任意大师奖章类型中获得钻石奖章",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "使命召唤®：黑色行动 7"
+    },
+    {
+      "api_name": "sat_global_decoratedveteran",
+      "name": "功勋老兵",
+      "description": "在多人游戏或丧尸模式获得100枚不同的勋章",
+      "hidden": false,
+      "group_id": 3,
+      "group_name": "使命召唤®：黑色行动 7"
+    },
+    {
+      "api_name": "sat_wc_completecampaign",
+      "name": "化噩梦为美梦",
+      "description": "完成《黑色行动7》合作战役",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_turbocharged",
+      "name": "涡轮增压",
+      "description": "在合作战役中，把一个特遣队员的战斗评级升至满级",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_loremaster",
+      "name": "情报大师",
+      "description": "在合作战役中收集所有情报",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_purveyoroffinegoods",
+      "name": "珍品商人",
+      "description": "在合作战役中，用异域武器完成250次击杀",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_mission1",
+      "name": "再见故人",
+      "description": "在合作战役中完成“泄漏危机”",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_mission2and3",
+      "name": "黑暗之心",
+      "description": "在合作战役中完成“追查内线”和“扭曲梦魇”",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_mission4and5",
+      "name": "这船够大",
+      "description": "在合作战役中完成“局势升级”和“暗影突袭”",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_mission6and7",
+      "name": "个头越大…",
+      "description": "在合作战役中完成“全面失控”和“破裂幻境”",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_mission8and9",
+      "name": "逃出生天",
+      "description": "在合作战役中完成“隔离孤岛”和“绝地突围”",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_mission10and11",
+      "name": "顶住压力",
+      "description": "在合作战役中完成“临界时刻”和“封锁行动”",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_dontdieonme",
+      "name": "不许你死",
+      "description": "在合作战役中复苏一个队友",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_glide800m",
+      "name": "展翅滑翔",
+      "description": "在合作战役中，用翼装连续滑翔800米",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_capricorn_stealth",
+      "name": "幽影潜行",
+      "description": "在“暗影突袭”中潜行穿过游艇甲板",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_wc_complete10assignments",
+      "name": "任劳任怨",
+      "description": "在合作战役的四级区域中完成10个任务",
+      "hidden": false,
+      "group_id": 2,
+      "group_name": "使命召唤®：黑色行动 7 - 合作战役"
+    },
+    {
+      "api_name": "sat_mp_maximumoverdrive",
+      "name": "全面拓展",
+      "description": "同时为杀伤型装备、战术型装备、战场升级和3个连续得分奖励装备拓展",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_frontlineoffensive",
+      "name": "前线攻势",
+      "description": "打赢25场多人游戏比赛",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_destroyer",
+      "name": "杀人如麻",
+      "description": "在多人游戏中完成1000次歼敌",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_glamorshot",
+      "name": "万众瞩目",
+      "description": "跻身全场最佳3次",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_takingnames",
+      "name": "收集名片",
+      "description": "完成任意多人游戏种类中的全部6个名片挑战",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_archenemy",
+      "name": "冤家路窄",
+      "description": "击杀您的死敌10次",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_perfected",
+      "name": "完美搭配",
+      "description": "在多人游戏中，在激活战斗混合特长时完成100次歼敌",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_callingforbackup",
+      "name": "呼叫支援",
+      "description": "在多人游戏中呼叫50个连续得分奖励",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_notinmyhouse",
+      "name": "不许放肆",
+      "description": "用反器材无人机一局比赛中摧毁5件物品",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_legitimatestrategy",
+      "name": "正经战略",
+      "description": "在防守目标区域时，在不离开区域的情况下完成3次击杀",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_readyforaction",
+      "name": "准备战斗",
+      "description": "在《黑色行动7》中完成多人游戏训练场",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_pathfinder",
+      "name": "远程猎手",
+      "description": "用尖刺无人机从30米外完成一次直接命中击杀",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_farsight",
+      "name": "目光长远",
+      "description": "用连续得分奖励掘墓人一次消灭3个敌人",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_mp_freshmoves",
+      "name": "全新动作",
+      "description": "在借助墙面起跳的过程中腾空完成一次击杀",
+      "hidden": false,
+      "group_id": 5,
+      "group_name": "使命召唤®：黑色行动 7 - 多人游戏"
+    },
+    {
+      "api_name": "sat_zm_dusttodust",
+      "name": "化为灰烬",
+      "description": "完成“诅咒余烬”的主线任务",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_corpseaplenty",
+      "name": "尸横遍野",
+      "description": "消灭一万个丧尸",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_survivalfittest",
+      "name": "适者生存",
+      "description": "在求生地图上存活至第30回合",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_expertcurator",
+      "name": "大收藏家",
+      "description": "在“诅咒余烬”中解锁3件神器",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_hoarder",
+      "name": "囤积狂人",
+      "description": "完成任意丧尸模式种类中的全部6个名片挑战",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_mixologist",
+      "name": "调酒大师",
+      "description": "饮用4种不同的精心调制的饮料",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_chewonthis",
+      "name": "大嚼特嚼",
+      "description": "在一场比赛中吃掉15个泡泡糖",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_intesitea",
+      "name": "强效浓茶",
+      "description": "用灵光发动的最后一击消灭一个精英丧尸",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_youlikeupgrades",
+      "name": "喜欢升级",
+      "description": "完成老特西的全面升级",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_goodsoldiers",
+      "name": "优质战士",
+      "description": "找出战争英雄的秘密",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_poisonparadise",
+      "name": "剧毒天堂",
+      "description": "暴击击杀50个被变异毒藤减速的丧尸",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_yoursoulismine",
+      "name": "夺取魂魄",
+      "description": "使用门徒注射产生的生命汲取效果击杀50个丧尸",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_scientificbreakthrough",
+      "name": "科技突破",
+      "description": "为战场升级、特长和弹药特效各添加2个小型改造",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_zm_enforcedfreedom",
+      "name": "爆裂解脱",
+      "description": "用爆裂焰火造成的爆炸击杀100个丧尸",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_doa_reunited",
+      "name": "和费多利娜重聚",
+      "description": "在死亡行动街机模式中，击败银背老爸并救下亲爱的朋友",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_doa_foreverfated",
+      "name": "永恒宿命",
+      "description": "在死亡行动街机模式中，在命运之屋中找到您的命运",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "sat_doa_fowlfivepiece",
+      "name": "家禽五件套",
+      "description": "在死亡行动街机中，把5只鸡连成一排",
+      "hidden": false,
+      "group_id": 4,
+      "group_name": "使命召唤®：黑色行动 7 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_global_return_king",
+      "name": "王者归来",
+      "description": "进入巅峰1阶",
+      "hidden": false,
+      "group_id": 11,
+      "group_name": "使命召唤®：黑色行动 6"
+    },
+    {
+      "api_name": "t10_global_showoff",
+      "name": "炫耀",
+      "description": "获得任意武器的大师奖章",
+      "hidden": false,
+      "group_id": 11,
+      "group_name": "使命召唤®：黑色行动 6"
+    },
+    {
+      "api_name": "t10_global_camosforever",
+      "name": "迷彩永恒",
+      "description": "解锁一个钻石或欧珀迷彩",
+      "hidden": false,
+      "group_id": 11,
+      "group_name": "使命召唤®：黑色行动 6"
+    },
+    {
+      "api_name": "t10_sp_complete_any",
+      "name": "任务结束",
+      "description": "以任意难度完成剧情战役",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_complete_veteran",
+      "name": "楷模凯斯",
+      "description": "以老兵难度完成剧情战役",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_intro",
+      "name": "意外之举",
+      "description": "在剧情战役中以任意难度完成''主教吃掉城堡''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_contract",
+      "name": "招募人才",
+      "description": "在剧情战役中以任意难度完成''血海深仇''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_union",
+      "name": "爆炸新闻",
+      "description": "在剧情战役中以任意难度完成''最高通缉''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_sandbox",
+      "name": "地堡杀手",
+      "description": "在剧情战役中以任意难度完成''狩猎时刻''和''摇篮''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_redacted",
+      "name": "头脑游戏",
+      "description": "在剧情战役中以任意难度完成''真相浮现''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_heist",
+      "name": "大奖到手",
+      "description": "在剧情战役中以任意难度完成''一掷千金''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_storm",
+      "name": "航班取消",
+      "description": "在剧情战役中以任意难度完成''插翅难飞''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_sabotage",
+      "name": "安慰奖励",
+      "description": "在剧情战役中以任意难度完成''隐秘行动''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_interrogation",
+      "name": "处以极刑",
+      "description": "在剧情战役中以任意难度完成''分离焦虑''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_mission_safehouse",
+      "name": "魂归大海",
+      "description": "在剧情战役中以任意难度完成''危局绝杀''",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_contract_covert",
+      "name": "隐秘特工",
+      "description": "在''血海深仇''中，在不被发现的情况下抵达''公会''开会地点",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_union_takedowns",
+      "name": "派对结束",
+      "description": "在''最高通缉''中，在不被发现的情况下制服5个安保人员",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_sandbox_full",
+      "name": "彻底清除",
+      "description": "在''狩猎时刻''中完成战术地图上的所有重要地点",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_sabotage_target",
+      "name": "刺穿猛禽",
+      "description": "在''隐秘行动''中让防空导弹攻击它自己和直升机",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_storm_crush",
+      "name": "全面碾压",
+      "description": "在''插翅难飞''中驾驶坦克碾压25个敌人",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_safehouse_apc",
+      "name": "大卫对巨人",
+      "description": "在''危局绝杀''中用遥控炸弹车摧毁装甲运兵车",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_safehouse_purchase",
+      "name": "腰缠万贯",
+      "description": "在剧情战役中购买所有安全屋和玩家升级选项",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_safehouse_puzzles",
+      "name": "梅森解谜",
+      "description": "在剧情战役中解开安全屋的全部谜题",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_remote_knife",
+      "name": "搜索摧毁",
+      "description": "在剧情战役中用一把遥控飞刀从50米外击杀2个敌人",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_adrenaline",
+      "name": "快速反应",
+      "description": "在剧情战役中，在一次肾上腺素注射的有效期间完成5次爆头击杀",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_takedowns",
+      "name": "近战专家",
+      "description": "在剧情战役中制服10个敌人",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_sp_killstreak",
+      "name": "大肆杀戮",
+      "description": "在剧情战役中用一个连续得分奖励击杀至少5个敌人",
+      "hidden": false,
+      "group_id": 6,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_palehorse",
+      "name": "死神降临",
+      "description": "在多人游戏中完成500次歼敌",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_podiumfinish",
+      "name": "登台领奖",
+      "description": "打赢25场多人游戏比赛",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_rushhour",
+      "name": "高峰时刻",
+      "description": "在多人游戏中用一辆遥控炸弹车完成一次双杀",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_redcarpet",
+      "name": "红地毯",
+      "description": "在多人游戏中跻身全场最佳3次",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_doingyourpart",
+      "name": "履行职责",
+      "description": "在多人游戏完成训练场培训",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_betrayal",
+      "name": "背叛",
+      "description": "在使用潜伏特工的时候从近距离从背后杀死一个敌人",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_heavyordinance",
+      "name": "重火力专家",
+      "description": "在多人游戏中用发射器摧毁50个空中连续得分奖励",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_mp_stylishkill",
+      "name": "风格击杀",
+      "description": "在多人游戏中在有激活的战斗专精特长时完成75次歼敌",
+      "hidden": false,
+      "group_id": 9,
+      "group_name": "使命召唤®：黑色行动 6 - 多人游戏"
+    },
+    {
+      "api_name": "t10_zm_complete_quartz_mq",
+      "name": "再无莫迪",
+      "description": "离开监狱，但这是有代价的",
+      "hidden": true,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_culinary_delight",
+      "name": "大快朵颐",
+      "description": "在终劫岛吃掉一条用特殊食材烹饪的鱼",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_treasure_hunter",
+      "name": "寻宝者",
+      "description": "在终劫岛中找到最终的护身符",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_complete_garnet_mq",
+      "name": "别了，黑暗以太",
+      "description": "帮助迷失的科学家完成实验",
+      "hidden": true,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_world_domination",
+      "name": "征服世界",
+      "description": "在逸水镇中化身为超级反派",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_deadwood",
+      "name": "死亡球道",
+      "description": "在逸水镇中的体育运动中获得高分",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_knowyourenemy",
+      "name": "以毒攻毒",
+      "description": "在丧尸模式用变异注射完成100次击杀",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_cyberized",
+      "name": "赛博科技",
+      "description": "在丧尸模式中，研究10件物品的所有改造",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "t10_zm_annihilation",
+      "name": "彻底毁灭",
+      "description": "在丧尸模式中完成100次精英丧尸歼敌",
+      "hidden": false,
+      "group_id": 10,
+      "group_name": "使命召唤®：黑色行动 6 - 丧尸模式"
+    },
+    {
+      "api_name": "jup_sp_boundandmagged",
+      "name": "多多益善",
+      "description": "在开放式战斗任务中，找到并使用所有重火力装备",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_timeforanewplan",
+      "name": "精挑细选",
+      "description": "在所有开放式战斗任务中，自定义自己的作战配置",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_professionalhoarder",
+      "name": "装备精良",
+      "description": "在开放式战斗任务中，收集所有补给箱中的武器和战场升级",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_partyfavors",
+      "name": "样品使用",
+      "description": "在开放式战斗任务中，使用5件不同的重火力装备",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_engineeringdegree",
+      "name": "暴力驾驶",
+      "description": "驾驶后部放有哨戒机枪的载具，并让它击杀5个敌人",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_iliketopretendihaveaplan",
+      "name": "标记了，就是你！",
+      "description": "在开放式战斗任务中，用望远镜标记60个敌人或物品",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_suit_up",
+      "name": "刀枪不入",
+      "description": "在开放式战斗任务中，找到所有插板装具升级",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_haveyoutriedturningitoff",
+      "name": "建议重启",
+      "description": "用电击陷阱关闭一座敌人的哨戒机枪",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_thatsonewaytodoit",
+      "name": "轻而易举",
+      "description": "用迫击炮打击摧毁空中的敌方直升机",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_heycatch",
+      "name": "快接着",
+      "description": "投掷燃料罐命中敌人并将其炸飞",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_frequentflier",
+      "name": "飞行常客",
+      "description": "低空跳伞后用降落伞在空中移动至少150米",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_driveby",
+      "name": "线上作业",
+      "description": "在使用滑索的过程中击杀10个敌人",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_whatthehellkindofnameis",
+      "name": "毫不留情",
+      "description": "打通剧情战役",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_141ready",
+      "name": "141就绪",
+      "description": "以老兵难度打通剧情战役",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_deathpenalty",
+      "name": "执行死刑",
+      "description": "在“627行动”中，在降下圆形监狱的过程中击杀12个敌人",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_fightorflight",
+      "name": "随风漂浮",
+      "description": "在“贵重货物”中，从起重机上跳伞抵达港口管理员大楼的楼顶",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_jackofallweapons",
+      "name": "直升机帽子戏法",
+      "description": "在“快速反应”中，用不同的重火力装备摧毁所有直升机",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_cccollateral",
+      "name": "一穿二",
+      "description": "在“毒箭离弦”中，在不触发警报的情况下累计5次用EBR-14一枪击毙两个敌人",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_oldhabitsdiehard",
+      "name": "重回一线",
+      "description": "在“深度潜伏”中，在不暴露身份的情况下90秒内拿到少校的出入卡",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_shotblocked",
+      "name": "不许开枪",
+      "description": "在“犹如昨日”中，把空中的枪打飞使恐怖分子无法接到",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_enjoythelittlethings",
+      "name": "小破坏",
+      "description": "在“幕后金主”中摧毁别墅车库中的所有车辆",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_fullsweep",
+      "name": "电梯故障",
+      "description": "在“危楼险境”中，在45秒内抵达楼顶",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_hushhush",
+      "name": "雪中天使",
+      "description": "在“冰原破袭”中，近身处决森林中的狙击手",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_hitchhiker",
+      "name": "搭个便车",
+      "description": "在“戈拉水坝”中，在装有炸弹的卡车行进时拆除炸弹",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_sp_yourtaxdollarsatwork",
+      "name": "纳税人买单",
+      "description": "在“危险距离”中用导弹消灭单个敌人",
+      "hidden": false,
+      "group_id": 7,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_mp_thefirststep",
+      "name": "第一步",
+      "description": "达到55级",
+      "hidden": false,
+      "group_id": 13,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 多人游戏"
+    },
+    {
+      "api_name": "jup_ob_andsoitbegins",
+      "name": "好戏开始",
+      "description": "在丧尸模式中成功撤离",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_writeoff",
+      "name": "彻底报废",
+      "description": "在丧尸模式中，用保险武器击杀500个敌人",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_perkaholic",
+      "name": "特长狂",
+      "description": "在丧尸模式中，同时激活9个特长",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_gravestone",
+      "name": "墓碑",
+      "description": "在丧尸模式中，在一次部署中用载具杀死100个丧尸",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_backfromthedead",
+      "name": "起死回生",
+      "description": "在丧尸模式中，从墓碑取回自己的装备",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_helpfulstranger",
+      "name": "乐于助人",
+      "description": "在丧尸模式中，复苏一位其他小队的玩家",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_youcanpetthedog",
+      "name": "喜欢摸狗",
+      "description": "在丧尸模式中摸地狱犬",
+      "hidden": true,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_hiredgun",
+      "name": "职业佣兵",
+      "description": "在丧尸模式中完成20个合同",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_seeingred",
+      "name": "满眼红光",
+      "description": "在丧尸模式中，在一次部署中在高威胁区里完成5个合同",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_theend",
+      "name": "结束了吗？",
+      "description": "在丧尸模式中完成第三章",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_slaughterhouse",
+      "name": "屠宰场",
+      "description": "在丧尸模式中累计击杀5万个敌人",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_conqueror",
+      "name": "征服者",
+      "description": "在丧尸模式中击败一个督军",
+      "hidden": false,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "jup_ob_oneagainstall",
+      "name": "以一敌百",
+      "description": "在丧尸模式中，作为6人小队的成员击杀奥迦斯",
+      "hidden": true,
+      "group_id": 12,
+      "group_name": "《使命召唤®：现代战争® III 2023》- 丧尸模式"
+    },
+    {
+      "api_name": "acrappywaytodie",
+      "name": "一蹲升天",
+      "description": "杀死移动厕所中的敌人。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "backpackguy",
+      "name": "手段多样",
+      "description": "在“逃出生天”中用燃烧瓶、粘性手雷和破片手雷杀死被熏晕或致盲的敌人。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "crocodile",
+      "name": "食人鳄鱼",
+      "description": "在“干点湿活”中从水下射杀3个敌人。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "daredevil",
+      "name": "夜魔侠",
+      "description": "在剧情战役或合作模式中在被一枚闪光弹致盲时杀死2个敌人。\t",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "gentlemanthief",
+      "name": "江洋大盗",
+      "description": "在剧情战役中打开3个保险箱。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "ghostintraining",
+      "name": "犹如幽灵",
+      "description": "在“热闹派对”中在不杀人或触发警报的情况下进入楼顶房间。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "mustbewind",
+      "name": "来去如风",
+      "description": "在“一发千钧”中在敌人没机会开枪的情况下救出人质。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "nessy",
+      "name": "尼斯湖水怪",
+      "description": "在“干点湿活”中在不被发现的情况下进入驳船。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "nobodywasthere",
+      "name": "无人来过",
+      "description": "在“火力侦察”中不触发警报。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "noshootwounded",
+      "name": "无需用枪",
+      "description": "在“独自求生”中不开一枪完成任务。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "notimetolose",
+      "name": "争分夺秒",
+      "description": "在4分钟内完成监控器指示章节。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "onehijack",
+      "name": "新抢的车",
+      "description": "开着夺取的第一辆车和普莱斯会合。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "practicemakesperfect",
+      "name": "熟能生巧",
+      "description": "在“幽灵小队”中在靶场击中所有枪靶。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "spfinish",
+      "name": "举杯庆祝",
+      "description": "以任意难度完成剧情战役。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "testdrive",
+      "name": "免费试驾",
+      "description": "在“暴力手段”中操作5个种类的载具。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "thefloorislava",
+      "name": "脚不沾地",
+      "description": "在“黑暗水域”中在不触碰甲板的情况下向货船前方移动90米。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "vetfinish",
+      "name": "斩掉蛇头",
+      "description": "在老兵或真实难度下完成所有剧情战役任务。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "wallofduty",
+      "name": "使命之盾",
+      "description": "在剧情战役或合作模式中用防暴盾击杀3个敌人。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "fullsse",
+      "name": "全部收下",
+      "description": "在合作模式中找到20份情报碎片。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "noalarmbadsit",
+      "name": "隐秘行动",
+      "description": "在“低调处理”中不触发警报。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "onestarcp",
+      "name": "只是开始",
+      "description": "在合作模式中获得至少一颗星。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "threestarbadsit",
+      "name": "夜战精英",
+      "description": "在“低调处理”中获得三颗星。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "threestarobservatory",
+      "name": "山巅之王",
+      "description": "在“查亚山防御战”中获得三颗星。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    },
+    {
+      "api_name": "threestarvehesc",
+      "name": "地狱之旅",
+      "description": "在“限制区域”获得三颗星。",
+      "hidden": false,
+      "group_id": 8,
+      "group_name": "《使命召唤®：现代战争® II 2022》- 战役和合作模式"
+    }
+  ]
+}

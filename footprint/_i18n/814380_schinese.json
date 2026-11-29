@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "appid": 814380,
+    "language": "schinese",
+    "count": 34,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "ACH00",
+      "name": "只狼",
+      "description": "获得全部战绩",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH01",
+      "name": "死斗的尽头",
+      "description": "击败所有头目",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH02",
+      "name": "纵横苇名",
+      "description": "到达全部地图",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH03",
+      "name": "忍义手之炉火纯青",
+      "description": "将全部忍义手强化至极限",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH04",
+      "name": "登峰造极",
+      "description": "习得全部技能",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH05",
+      "name": "义手忍具一应俱全",
+      "description": "获得全部忍义手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH06",
+      "name": "忍杀忍术应有尽有",
+      "description": "习得全部忍杀忍术",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH07",
+      "name": "体力之巅峰",
+      "description": "将体力强化至极限",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH08",
+      "name": "顶级伤药葫芦",
+      "description": "将“伤药葫芦”强化至极限",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH09",
+      "name": "断绝不死",
+      "description": "到达“断绝不死”之结局",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH10",
+      "name": "复归常人",
+      "description": "到达“复归常人”之结局",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH11",
+      "name": "龙之还乡",
+      "description": "到达“龙之还乡”之结局",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH12",
+      "name": "修罗",
+      "description": "到达“修罗”之结局",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH13",
+      "name": "剑圣 苇名一心",
+      "description": "击败“剑圣 苇名一心”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH14",
+      "name": "秘诀真传",
+      "description": "习得任意流派的绝技",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH15",
+      "name": "琉璃之强化",
+      "description": "使用琉璃强化任意的义手忍具",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH16",
+      "name": "拜刀",
+      "description": "从九郎处受领“楔丸”",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH17",
+      "name": "忍义手",
+      "description": "得到忍义手",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH18",
+      "name": "祭奠帮",
+      "description": "邂逅祭奠帮",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH19",
+      "name": "起死回生",
+      "description": "首次以“起死回生”复苏",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH20",
+      "name": "鬼庭形部雅孝",
+      "description": "击败“鬼庭形部雅孝”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH21",
+      "name": "幻影之蝶",
+      "description": "击败“幻影之蝶”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH22",
+      "name": "苇名弦一郎",
+      "description": "击败“苇名弦一郎”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH23",
+      "name": "狮子猿",
+      "description": "击败“狮子猿”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH24",
+      "name": "狮子猿之断绝不死",
+      "description": "用不死斩断绝“狮子猿”之不死",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH25",
+      "name": "观猴、闻猴、言猴",
+      "description": "抓获“观猴、闻猴、言猴”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH26",
+      "name": "巨型忍者 枭",
+      "description": "击败“巨型忍者 枭”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH27",
+      "name": "超越父亲",
+      "description": "在平田宅邸击败“巨型忍者 枭”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH28",
+      "name": "破戒僧",
+      "description": "击败“破戒僧”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH29",
+      "name": "拜泪",
+      "description": "击败“樱龙”，拜领龙泪",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH30",
+      "name": "苇名一心",
+      "description": "击败“苇名一心”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH31",
+      "name": "怨恨之鬼",
+      "description": "击败“怨恨之鬼”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH32",
+      "name": "白蛇神",
+      "description": "忍杀“白蛇神”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ACH33",
+      "name": "鱼王锦鲤",
+      "description": "忍杀“鱼王锦鲤”",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

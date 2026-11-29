@@ -1,0 +1,634 @@
+{
+  "meta": {
+    "appid": 292030,
+    "language": "schinese",
+    "count": 78,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "LILAC",
+      "name": "丁香与醋栗",
+      "description": "寻找温格堡的叶奈法。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FRIEND_IN_NEED",
+      "name": "患难之交",
+      "description": "寻找并解救丹德里恩。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NECROMANCER",
+      "name": "死灵术",
+      "description": "帮助叶奈法从史凯裘的尸体上获取情报。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FAMILY_COUNSELOR",
+      "name": "家庭顾问",
+      "description": "寻找男爵的妻女。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "SOMETHING_MORE",
+      "name": "未了之事",
+      "description": "寻找希里。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "XENONAUT",
+      "name": "三寸之舌",
+      "description": "前往提尔纳丽雅，说服盖尔背叛艾瑞汀。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_KING",
+      "name": "国王已死",
+      "description": "打败艾瑞汀。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PASSED_THE_TRIAL",
+      "name": "通过试炼",
+      "description": "以任何难度完成游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "RAN_THE_GAUNTLET",
+      "name": "坎坷之旅",
+      "description": "以“想流点血！”或“死而无愧！”难度通关。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WALKED_THE_PATH",
+      "name": "渡尽劫波",
+      "description": "以“死而无憾！”难度通关。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_PROFESSIONAL",
+      "name": "杰洛特：猎魔专家",
+      "description": "完成所有猎魔人的委托。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MAKER",
+      "name": "国王推手",
+      "description": "完成选择史凯利格统治者的支线剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ASSASSIN",
+      "name": "刺王者",
+      "description": "参与刺杀拉多维德国王。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FRIENDS_WITH_BENEFITS",
+      "name": "同床好友",
+      "description": "完成和凯拉·梅兹有关的支线剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FULL_CREW",
+      "name": "全员到齐",
+      "description": "将所有可招募的盟友都招至凯尔莫罕，准备对抗狂猎。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "DENDROLOGIST",
+      "name": "植树专家",
+      "description": "学会一个技能树上的所有技能。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ENEMY_OF_MY_ENEMY",
+      "name": "敌人的敌人",
+      "description": "利用亚克席法印迫使一个敌人杀死另一个敌人，完成 20 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "HUMPTY_DUMPTY",
+      "name": "失足致死",
+      "description": "用阿尔德法印将 10 个敌人从高处震下并摔死。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ENVIRONMENTALLY_UNFRIENDLY",
+      "name": "环境危害",
+      "description": "利用四周环境杀死 50 个敌人（例如沼泽毒气、昆虫或物品等）。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "KAER_MORHEN_TRAINED",
+      "name": "凯尔莫罕出品",
+      "description": "在不被击中或格挡的情况下，连续打出 10 次有效的反击。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CANT_TOUCH_THIS",
+      "name": "你碰不到我！",
+      "description": "在一场战斗中保持无伤（毒性伤害例外），也不使用昆恩法印来杀死 5 个敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_EVILEST_THING",
+      "name": "残虐至极",
+      "description": "用燃烧的敌人来点燃龙之梦炸弹的易燃气体 10 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MUTANT",
+      "name": "变种人",
+      "description": "填满所有突变诱发物能力槽。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BUTCHER_OF_BLAVIKEN",
+      "name": "布拉维坎的屠夫",
+      "description": "在 10 秒内杀死 5 名以上的敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "TRIPLE_THREAT",
+      "name": "三重威胁",
+      "description": "在一场战斗中用 3 种不同方式杀死 3 个敌人（剑、炸弹、十字弓或法印等）。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BRAWLER",
+      "name": "打架好手",
+      "description": "在拳赛中打败史凯利格冠军 - 奥拉夫。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "OVERKILL",
+      "name": "虐杀",
+      "description": "使一个敌人同时流血、中毒和燃烧，重复 10 次。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MASTER_MARKSMAN",
+      "name": "神射手",
+      "description": "用十字弓将 50 个人类和亚人爆头。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WHAT_WAS_THAT",
+      "name": "迅雷不及掩耳",
+      "description": "在 4 秒内攻击、反击、施放法印、丢炸弹（顺序不限）。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EVEN_ODDS",
+      "name": "公平战斗",
+      "description": "杀死一个委托上的两只怪物，不使用法印、魔药、突变诱发物、剑油或炸弹。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GLOBETROTTER",
+      "name": "勇闯天涯",
+      "description": "找到 100 个快速移动点。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "PEST_CONTROL",
+      "name": "为民除害",
+      "description": "摧毁威伦、诺维格瑞地区、或史凯利格的所有怪物巢穴。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "CARD_COLLECTOR",
+      "name": "卡牌收藏家",
+      "description": "取得游戏基础版本中的所有昆特牌。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GWENT_MASTER",
+      "name": "昆特牌大师",
+      "description": "击败泰伯特，赢得在帕西佛罗拉举办的昆特牌大赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "LETS_COOK",
+      "name": "制药师",
+      "description": "学习 12 个魔药配方。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BOMBARDIER",
+      "name": "炸弹专家",
+      "description": "收集 6 种不同类型的炸弹配方。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BOOKWORM",
+      "name": "书呆子",
+      "description": "阅读 30 本书籍、日志或其他文稿。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ARMED_AND_DANGEROUS",
+      "name": "全副武装",
+      "description": "找到并装备一整套猎魔人套装。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "POWER_OVERWHELMING",
+      "name": "能量不灭",
+      "description": "同时拥有全部可能的魔力之所增益。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "BRAWL_MASTER",
+      "name": "打架大师",
+      "description": "完成威伦、史凯利格与诺维格瑞的所有拳赛任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FAST_AND_FURIOUS",
+      "name": "速度与激情",
+      "description": "赢得游戏中所有的赛马比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "MUNCHKIN",
+      "name": "封顶至尊",
+      "description": "角色等级达到 35 级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FIRE_IN_THE_HOLE",
+      "name": "小心炸弹",
+      "description": "利用炸弹摧毁 10 个怪物巢穴。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FIST_OF_THE_SOUTH_STAR",
+      "name": "南方之星的拳头",
+      "description": "在任何一场拳赛中无伤并击败敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "GERALT_AND_FRIENDS",
+      "name": "杰洛特与朋友们",
+      "description": "只用中立牌赢下一局昆特牌。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ALL_IN",
+      "name": "尽遣王牌",
+      "description": "在一局昆特牌里打出 3 张英雄牌，并赢得比赛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "SHRIEKER",
+      "name": "尖叫怪",
+      "description": "完成尖叫怪的委托。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FEARLESS_VAMPIRE_SLAYER",
+      "name": "无畏的吸血鬼杀手",
+      "description": "完成色拉斯提的委托。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WOODLAND_SPIRIT",
+      "name": "林妖",
+      "description": "完成林妖的委托。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "FIEND_OR_FOE",
+      "name": "鹿首魔还是敌人？",
+      "description": "完成莫伍德的委托。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "ASHES_TO_ASHES",
+      "name": "尘归尘",
+      "description": "完成泰雷赞恩的委托。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "THE_DOPPLER_EFFECT",
+      "name": "变形怪效应",
+      "description": "解决诺维格瑞的变形怪麻烦。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_1",
+      "name": "鬼才亲他",
+      "description": "杀死受诅咒变成蟾蜍的王子。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_2",
+      "name": "美好时光",
+      "description": "参与婚礼上的所有活动。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_3",
+      "name": "购物狂",
+      "description": "买下波索迪拍卖行所有的拍卖品。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_4",
+      "name": "重现梦魇",
+      "description": "在画中世界重现所有爱丽丝的梦魇。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_5",
+      "name": "信守承诺",
+      "description": "完成《石之心》资料片剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_6",
+      "name": "以寡敌众",
+      "description": "激怒所有爱丽丝·伊佛瑞克的梦魇，让它们同时攻击你，并将击败它们。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_7",
+      "name": "物归原主",
+      "description": "用敌人射出的箭杀死 3 个弓箭手。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_8",
+      "name": "醉生梦死",
+      "description": "同时让 7 种不同魔药或煎药发挥作用。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_9",
+      "name": "蔷薇拔刺",
+      "description": "打败所有堕落骑士，洗劫他们的营地。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_10",
+      "name": "独领风骚",
+      "description": "搜集所有的欧菲尔护甲和马匹装备，以及至少一把欧菲尔剑。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_11",
+      "name": "牛牛杀手",
+      "description": "杀死 20 头牛。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_12",
+      "name": "极限滑行",
+      "description": "不中断地滑下山坡至少 10 秒。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP1_13",
+      "name": "大获全胜",
+      "description": "以至少 187 的总战力赢得昆特牌局。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_1",
+      "name": "国境之南",
+      "description": "前往陶森特公国。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_2",
+      "name": "葡萄英雄",
+      "description": "获得酿酒葡萄勋章殊荣。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_3",
+      "name": "狱狱寡欢",
+      "description": "在陶森特入狱服刑。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_4",
+      "name": "全能骑士",
+      "description": "在骑士比武大赛所有比赛项目中获得完全胜利。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_5",
+      "name": "五德化身",
+      "description": "从湖中女神手中获得湖女之剑。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_6",
+      "name": "全能庄园改造王",
+      "description": "执行所有发展白乌鸦葡萄园的选择。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_7",
+      "name": "终极收集狂",
+      "description": "找到所有猎魔人学派各自的所有宗师级图纸。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_8",
+      "name": "昆特成瘾",
+      "description": "收集所有史凯利格牌组的卡牌。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_9",
+      "name": "化解愤怒的葡萄",
+      "description": "帮助平息葡萄园间的争端，并获得以你命名的殊荣葡萄酒。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_10",
+      "name": "人要衣装",
+      "description": "穿戴某一猎魔人学派所有装备，解锁加乘效果。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_11",
+      "name": "突变世代杀人武器",
+      "description": "让自己身上出现新突变。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_12",
+      "name": "莎唷娜拉",
+      "description": "用十字弓弩箭杀死遭到冻结的敌人。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "EP2_13",
+      "name": "眼中钉",
+      "description": "发射十字弓弩箭击中哥亚特的眼睛，杀死哥亚特。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

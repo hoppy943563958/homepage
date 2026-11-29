@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "appid": 883710,
+    "language": "schinese",
+    "count": 44,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_1",
+      "name": "欢迎来到亡者之城",
+      "description": "抵达警察局。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_2",
+      "name": "女神之路",
+      "description": "解开女神雕像谜题。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_3",
+      "name": "无尽之雨",
+      "description": "逃出警察局。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_4",
+      "name": "完成侵入",
+      "description": "完成艾达的段落。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_5",
+      "name": "捉迷藏",
+      "description": "完成雪莉的段落。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_6",
+      "name": "亟需洗澡",
+      "description": "逃离下水道。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_7",
+      "name": "英雄崛起",
+      "description": "完成里昂的剧情。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_8",
+      "name": "女杰崛起",
+      "description": "完成克莱尔的剧情。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_9",
+      "name": "破败的保护伞公司",
+      "description": "见证真实结局。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_10",
+      "name": "生存基本功",
+      "description": "结合两件物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_11",
+      "name": "添加方块",
+      "description": "扩充物品栏的槽位。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_12",
+      "name": "进行改装",
+      "description": "改造一把武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_13",
+      "name": "不屑用枪",
+      "description": "使用匕首击败一名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_14",
+      "name": "吃我一记！",
+      "description": "使用次要武器进行反击。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_15",
+      "name": "这样就能挡住它们了",
+      "description": "将一扇窗户用木板封起来。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_16",
+      "name": "灭绝害虫",
+      "description": "摧毁一个浣熊先生。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_17",
+      "name": "一个弧形宝箱",
+      "description": "打开一个便携式保险箱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_18",
+      "name": "首次闯入",
+      "description": "打开一个转盘式保险箱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_19",
+      "name": "用餐愉快",
+      "description": "射击引爆您喂给敌人的榴弹。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_20",
+      "name": "围捕丧尸",
+      "description": "使用次要武器一次杀死 3 名敌人。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_21",
+      "name": "飞靶射击",
+      "description": "射击一只在空中的丧尸犬或舔食者。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_22",
+      "name": "震耳欲聋",
+      "description": "使一只舔食者的听觉失去作用。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_23",
+      "name": "脱帽！",
+      "description": "射下暴君头上的帽子。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_24",
+      "name": "中了吧！",
+      "description": "使用起重机一次击败 G 第二形态。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_25",
+      "name": "宝藏猎人",
+      "description": "利用照片提示，找到 2 个隐藏物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_26",
+      "name": "广大空间",
+      "description": "将物品栏的槽位数扩充到最大。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_27",
+      "name": "老练间谍",
+      "description": "只使用电磁场显像器完成艾达的游戏段落。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_28",
+      "name": "小小逃脱者",
+      "description": "在雪莉的段落中，于 60 秒之内逃出卧室。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_29",
+      "name": "时间充足",
+      "description": "在距离爆炸还剩下至少 4 分钟时，击败 G 第四形态。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_30",
+      "name": "转瞬之间",
+      "description": "在距离爆炸还剩下至少 5 分钟前，击败超级暴君。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_31",
+      "name": "学海无涯",
+      "description": "阅读游戏中所有的文件。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_32",
+      "name": "根除害兽",
+      "description": "摧毁所有的浣熊先生。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_33",
+      "name": "锁匠",
+      "description": "打开游戏中所有的锁和保险箱。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_34",
+      "name": "里昂·S·肯尼迪",
+      "description": "在“标准”或“专家”模式中，以 S 级完成里昂的剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_35",
+      "name": "火热的绯红英雄",
+      "description": "在“标准”或“专家”模式中，以 S 级完成克莱尔的剧情。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_36",
+      "name": "硬派新人",
+      "description": "在“专家”游戏模式中完成里昂的剧情。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_37",
+      "name": "硬派大学生",
+      "description": "在“专家”游戏模式中完成克莱尔的剧情。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_38",
+      "name": "勤俭节约",
+      "description": "在不使用治疗物品的情况下完成游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_39",
+      "name": "极简主义者",
+      "description": "在不开启物品箱的情况下完成游戏。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_40",
+      "name": "低碳足迹",
+      "description": "在单次通关过程中，移动不超过 14000 步。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_41",
+      "name": "死神",
+      "description": "完成“第4幸存者”模式。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_42",
+      "name": "警长历劫",
+      "description": "完成“无路可逃”剧情。（非新训模式）",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_43",
+      "name": "一个不留",
+      "description": "在“幽灵生还者”模式中摧毁所有隐藏的浣熊先生。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "NEW_ACHIEVEMENT_1_44",
+      "name": "瓦伦丁的痕迹",
+      "description": "阅读某个S.T.A.R.S.成员留下的信件",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CLF-C02 知识体系</title>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html" class="active">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CLF-C02 知识体系</h1>
+  <p>AWS Certified Cloud Practitioner 四域骨架：概念、安全、技术服务、计费支持。按权重主攻 Domain 3。</p>
+</header>
+
+
+<div class="callout">
+  <div class="lead">怎么记</div>
+  先记住四根梁和权重，再往每根梁上挂服务对比。刷题卡壳时先问：这题属于哪一域、要对比哪一对概念。
+</div>
+<h2>总览与权重</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Domain</th><th>权重</th><th>一句话</th></tr></thead>
+<tbody>
+<tr><td>1 Cloud Concepts</td><td>24%</td><td>云为什么值、怎么设计</td></tr>
+<tr><td>2 Security &amp; Compliance</td><td>30%</td><td>谁负责、谁有钥匙</td></tr>
+<tr><td>3 Technology &amp; Services</td><td>34%</td><td>用哪个服务、怎么连</td></tr>
+<tr><td>4 Billing &amp; Support</td><td>12%</td><td>怎么付钱、找谁帮</td></tr>
+</tbody>
+</table></div>
+<p>考试 90 分钟 / 65 题 / 过线 700。Domain 3 题最多，存储·计算·网络·监控对照是主战场。</p>
+
+<h2>Domain 1 云概念 24%</h2>
+<div class="row"><div class="t">云的好处</div><div class="d">弹性伸缩 · 高可用 · 敏捷 · 全球部署 · 规模经济 · CapEx→OpEx</div></div>
+<div class="row"><div class="t">Well-Architected 六支柱</div><div class="d">Operational Excellence · Security · Reliability · Performance Efficiency · Cost Optimization · Sustainability</div></div>
+<div class="row"><div class="t">设计原则</div><div class="d">可扩展、松耦合、可从故障恢复、按需实验、可测自动化</div></div>
+<div class="row"><div class="t">迁移粗线条</div><div class="d">评估→迁移（含大批量 Snowball/DataSync）→优化</div></div>
+
+<h2>Domain 2 安全与合规 30%</h2>
+<div class="row"><div class="t">责任共担</div><div class="d">AWS：硬件、机房、虚拟化、托管服务底层；客户：OS 补丁、应用、数据、身份、网络配置</div></div>
+<div class="row"><div class="t">IAM</div><div class="d">User / Group / Role / Policy；最小权限；MFA；控制台=用户名密码，程序=Access Key</div></div>
+<div class="row"><div class="t">网络边界</div><div class="d">Security Group（有状态、只允许）· NACL（无状态、可拒绝）</div></div>
+<div class="row"><div class="t">加密与密钥</div><div class="d">传输中 / 静态加密；SSE-S3 · SSE-KMS；KMS 管密钥</div></div>
+<div class="row"><div class="t">检测与合规</div><div class="d">CloudTrail 审计 · Config 配置合规 · GuardDuty 威胁 · Inspector 漏洞（了解即可）</div></div>
+
+<h2>Domain 3 技术与服务 34%</h2>
+<div class="row"><div class="t">全球基建</div><div class="d">Region · AZ · Edge Location（CloudFront/Route 53）</div></div>
+<div class="row"><div class="t">计算</div><div class="d">EC2 · Lambda · Lightsail · EKS/ECS · Auto Scaling · ELB</div></div>
+<div class="row"><div class="t">存储</div><div class="d">S3 对象 · EBS 块 · EFS 共享文件 · Glacier 冷存 · Instance Store 临时</div></div>
+<div class="row"><div class="t">数据库</div><div class="d">RDS 关系型 · DynamoDB NoSQL · ElastiCache 内存缓存</div></div>
+<div class="row"><div class="t">网络</div><div class="d">VPC · IGW · NAT · SG/NACL · CloudFront · Route 53 · Direct Connect · VPN</div></div>
+<div class="row"><div class="t">集成</div><div class="d">SNS 推送 · SQS 队列 · CloudFormation 模板</div></div>
+<div class="row"><div class="t">监控</div><div class="d">CloudWatch 指标告警 · CloudTrail API 日志</div></div>
+
+<h2>Domain 4 计费与支持 12%</h2>
+<div class="row"><div class="t">定价模型</div><div class="d">On-Demand · Reserved / Savings Plans · Spot（可收回）· Free Tier</div></div>
+<div class="row"><div class="t">成本工具</div><div class="d">Cost Explorer · Budgets · Organizations 多账号账单</div></div>
+<div class="row"><div class="t">支持计划</div><div class="d">Basic → Developer → Business → Enterprise（响应更快、可到约 15 分钟）</div></div>
+
+
+<h2>必背对照表</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>一对</th><th>左边</th><th>右边</th></tr></thead>
+<tbody>
+<tr><td>S3 vs EBS</td><td>对象柜、HTTP 访问</td><td>单机挂载块盘</td></tr>
+<tr><td>EBS vs EFS</td><td>一台机</td><td>多机共享文件</td></tr>
+<tr><td>S3 vs Glacier</td><td>热/温对象</td><td>冷归档最便宜</td></tr>
+<tr><td>IGW vs NAT</td><td>公有双向公网</td><td>私有只出不进</td></tr>
+<tr><td>IAM vs SG</td><td>谁能开柜子</td><td>楼哪些门开着</td></tr>
+<tr><td>CloudWatch vs Trail</td><td>指标仪表盘</td><td>谁调了 API</td></tr>
+<tr><td>Config vs GuardDuty</td><td>配置是否合规</td><td>有没有贼</td></tr>
+<tr><td>Lambda vs EC2</td><td>按次跑腿</td><td>自己养车</td></tr>
+<tr><td>Spot vs RI</td><td>便宜可踢</td><td>承诺打折</td></tr>
+<tr><td>RDS 多 AZ</td><td>高可用切换</td><td>不是为了降价</td></tr>
+</tbody>
+</table></div>
+<p class="kou">口诀：对象柜 / 单机盘 / 共享盘 / 冷仓 / 临时盘；公有大门 / 私有单向门；钥匙 / 门洞；仪表盘 / 录像 / 台账 / 保安。</p>
+
+
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "appid": 2358720,
+    "language": "schinese",
+    "count": 81,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "81001",
+      "name": "下降尘凡第一难",
+      "description": "听罢老猴子的故事，该起程了。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81002",
+      "name": "敲敲打打第二难",
+      "description": "配好披挂，狼虫不怕。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81003",
+      "name": "山中斗狼第三难",
+      "description": "名是假的，不必留情！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81004",
+      "name": "吸存运用第四难",
+      "description": "生前吃人，死后人吃。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81005",
+      "name": "真个壮怀第五难",
+      "description": "旧酿泡新物，壮怀奔前途！",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81006",
+      "name": "长蛇隐迹第六难",
+      "description": "秀士诉了隐情，且先饶他一命。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81007",
+      "name": "得心应手第七难",
+      "description": "好对手，配得好兵器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81008",
+      "name": "余韵远传第八难",
+      "description": "三钟响，幽魂藏。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81009",
+      "name": "禅院逢友第九难",
+      "description": "长老终于等到了东土的老爷。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81010",
+      "name": "黑熊烧山第十难",
+      "description": "什么不好学，你偏学放火？",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81011",
+      "name": "捘些泥丸十一难",
+      "description": "丹药虽好，不可当饭吃！",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81012",
+      "name": "老老小小十二难",
+      "description": "滚汤泼老鼠，一窝儿都是死。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81013",
+      "name": "尺木为牢十三难",
+      "description": "木生炉烟，劫数难免。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81014",
+      "name": "石中有声十四难",
+      "description": "无甚好话，不听也罢。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81015",
+      "name": "不济于谷十五难",
+      "description": "声振波浑，难把命存。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81016",
+      "name": "击石取钥十六难",
+      "description": "此石古怪，内藏厉害。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81017",
+      "name": "六字显真十七难",
+      "description": "寻遍佛头，撞上石头。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81018",
+      "name": "沙尘无量十八难",
+      "description": "虎与人，风里尘。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81019",
+      "name": "黄金引路十九难",
+      "description": "醉酒的家伙说，此地有黄金……你信？",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81020",
+      "name": "父父子子二十难",
+      "description": "父，兄，弟，这下都会过了。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81021",
+      "name": "沙海平浪二十一难",
+      "description": "虫随鼓声来，又随浪声去。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81022",
+      "name": "金丹等闲二十二难",
+      "description": "炉里有火，火里有丹。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81023",
+      "name": "好大风呵二十三难",
+      "description": "大盗不死，圣人不止。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81024",
+      "name": "千里报国二十四难",
+      "description": "可怜可怜，鼠村走来这么远……",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81025",
+      "name": "静息妙音二十五难",
+      "description": "听经红眼，必是经儿错了。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81026",
+      "name": "亢宿应劫二十六难",
+      "description": "从此，斗牛宫又少了一位星君。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81027",
+      "name": "苦海成冰二十七难",
+      "description": "夕照剑辙，过刚则折。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81028",
+      "name": "龟蛇盘结二十八难",
+      "description": "殒命是苦，独活亦是苦。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81029",
+      "name": "画里乾坤二十九难",
+      "description": "茅舍篱笆，种田养花，自在来往，画里为家。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81030",
+      "name": "捶打神功三十难",
+      "description": "百炼熔炉出精钢，久战沙场成勇将。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81031",
+      "name": "铁刀高架三十一难",
+      "description": "说是切磋切磋，结果又砍又剁。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81032",
+      "name": "新种新苗三十二难",
+      "description": "田中不荒，用时不忙。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81033",
+      "name": "别有洞天三十三难",
+      "description": "作怪的豪侠，隐迹的瓜，奇妙的术法，意外的他。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81034",
+      "name": "有情众生三十四难",
+      "description": "各是其所是，各非其所非。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81035",
+      "name": "魔将神归三十五难",
+      "description": "这四个精魄，着实令人眼馋……",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81036",
+      "name": "四大弟子三十六难",
+      "description": "可惜了这些名字。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81037",
+      "name": "三打马猴三十七难",
+      "description": "怕甚么远走高飞，等甚么因缘际会。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81038",
+      "name": "胡说胡说三十八难",
+      "description": "这胖和尚，输在讲话太多。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81039",
+      "name": "脸上有泥三十九难",
+      "description": "杀个怪虫儿，得面怪镜子。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81040",
+      "name": "咬牙恨齿四十难",
+      "description": "一生粗莽，满身腌臜，跌在泥中，哼哼哈哈。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81041",
+      "name": "情深不寿四十一难",
+      "description": "更无一个肯回头！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81042",
+      "name": "堕龙化纹四十二难",
+      "description": "细碎粘衣，朝露日晞。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81043",
+      "name": "缫丝为线四十三难",
+      "description": "八只手又何如，先打你二十个见面孤拐。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81044",
+      "name": "歪门邪道四十四难",
+      "description": "似这般丑陋可得长生？不要也罢。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81045",
+      "name": "齐齐整整四十五难",
+      "description": "这一家子，也算团圆了。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81046",
+      "name": "昂首绝唱四十六难",
+      "description": "消磨日月，生死有缘，长长短短，各有天年。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81047",
+      "name": "巧线死结四十七难",
+      "description": "她的山外青山，终究没能与他去看。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81048",
+      "name": "开眼闭情四十八难",
+      "description": "眼睛生得再多，看的也是俗尘。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81049",
+      "name": "云游有伴四十九难",
+      "description": "真怪，怎的哪里都能撞见这老头？",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81050",
+      "name": "守炉道人五十难",
+      "description": "咄！哪有道士，这般油头粉面？",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81051",
+      "name": "壮志未酬五十一难",
+      "description": "冠我以名，报之以命！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81052",
+      "name": "种子齐备五十二难",
+      "description": "边吃边种，多来多送。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81053",
+      "name": "草木有灵五十三难",
+      "description": "好采的，不好采的，都采遍了。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81054",
+      "name": "甘心救主五十四难",
+      "description": "提携之恩，为君舍身！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81055",
+      "name": "入定蒲团五十五难",
+      "description": "钟灵毓秀的打坐之地，已尽收眼底。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81056",
+      "name": "两双一对五十六难",
+      "description": "好好好，你们六个，以多欺少。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81057",
+      "name": "大妖尽伏五十七难",
+      "description": "大妖们的精魄，已尽数收入身内。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81058",
+      "name": "冰来火往五十八难",
+      "description": "功行两极，又快又急。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81059",
+      "name": "无火无经五十九难",
+      "description": "有命无运，祸及爹娘，烟消火散，凄凉凄凉。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81060",
+      "name": "琳琅满目六十难",
+      "description": "四样宝贝，都姓孙了！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81061",
+      "name": "折梅见赠六十一难",
+      "description": "一意逆流冷乡心，孰能轻易忘旧情？",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81062",
+      "name": "棋逢对手六十二难",
+      "description": "没了放不下的人，就没有过不去的事。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81063",
+      "name": "十全十美六十三难",
+      "description": "十种变化，十个天涯。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81064",
+      "name": "美禄千钟六十四难",
+      "description": "山中的藏酒，如今都能喝个痛快。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81065",
+      "name": "云中脱险六十五难",
+      "description": "生翅有何稀奇，此物才是第一！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81066",
+      "name": "蛙声一片六十六难",
+      "description": "六只蛙，六般技，稀奇稀奇好稀奇！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81067",
+      "name": "般般件件六十七难",
+      "description": "天下珍奇玩好之物，尽入袋中。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81068",
+      "name": "五蕴结丹六十八难",
+      "description": "竟能炼得此丹，也算全了她的好意。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81069",
+      "name": "当饭吃哩六十九难",
+      "description": "拿去，拿去。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81070",
+      "name": "熟门熟路七十难",
+      "description": "别找了！这山中的妖兽全被你除根了。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81071",
+      "name": "物各有主七十一难",
+      "description": "穿戴停当，使动棍棒，一路打出去！",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81072",
+      "name": "万相归真七十二难",
+      "description": "二心竞斗，只留其一。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81073",
+      "name": "半个不少七十三难",
+      "description": "魑魅魍魉，神仙佛祖都已誊录在册。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81074",
+      "name": "六根齐聚七十四难",
+      "description": "打打杀杀，到头来，还不是白忙一场？",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81075",
+      "name": "法性颇通七十五难",
+      "description": "诸般术法，本来一体。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81076",
+      "name": "收了葫芦七十六难",
+      "description": "葫芦不少，朋友难找。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81077",
+      "name": "心有秘方七十七难",
+      "description": "这些草头方，可做个全本矣。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81078",
+      "name": "饮食周全七十八难",
+      "description": "奇物泡酒，应有尽有。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81079",
+      "name": "衣冠隆盛七十九难",
+      "description": "足鞋斗笠，绣衫羽衣，无拘无束，随心所欲。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81080",
+      "name": "夹枪带棒八十难",
+      "description": "真个是行走的武库，会动的兵器谱！",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "81081",
+      "name": "全始全终八十一难",
+      "description": "九九归真，难满功成。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CCP 今日复习（11/22）</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav class="topnav">
+  <a class="brand" href="index.html">AWS CCP 备考</a>
+  <div class="links">
+    <a href="index.html">首页</a><a href="today.html">今日复习</a><a href="mistakes.html">错题归档</a><a href="bank.html">总错题库</a><a href="map.html">知识地图</a><a href="plan.html">复习计划</a><a href="system.html">知识体系</a><a href="site-map.html">建站对照</a><a href="pdfs.html">PDF 下载</a>
+  </div>
+</nav>
+<main class="wrap">
+
+<header class="hero">
+  <h1>CCP 今日复习（11/22）</h1>
+  <p>今晚两场：先做 8 题加练，成绩 7/8，只错根用户第一步开 MFA（选成了 SCP）；再按考试形态做 65 题模拟。和 11/21 那套不同，本套 65 题全部计分，52 对 13 错。这是等权练习分，不能换算成官方 100–1000 的量表分。用它预测官方分数的参考价值是 0%；诊断价值大约八成。</p>
+</header>
+<div class="meta">
+  <div class="metric"><div class="k">模拟计分</div><div class="v">52/65</div></div>
+  <div class="metric"><div class="k">模拟错误</div><div class="v">13 题</div></div>
+  <div class="metric"><div class="k">加练</div><div class="v">7/8</div></div>
+  <div class="metric"><div class="k">距考试</div><div class="v">约 2 天</div></div>
+</div>
+<div class="callout">
+  <div class="lead">先看结论</div>
+  后 8 题（第 58–65 题）全对，收尾是稳的。但根用户先开 MFA 再次回潮：加练选成了 SCP，模拟则把根访问密钥嵌进了应用。CloudFront 仍被当成万能解——全球静态内容配了 Multi-AZ 或换成 EBS，查 API 和削峰也选了它。Inspector、GuardDuty、Macie 没分清；Multi-AZ 继续当错选项。52/65 不能证明已经到了官方 700 分。
+</div>
+<p><a href="today-1121.html" style="color:var(--accent)">11/21 模拟 56/64</a> · <a href="today-1120-mock.html" style="color:var(--accent)">11/20 模拟 56/65</a> · <a href="mistakes.html" style="color:var(--accent)">错题归档</a> · <a href="today.html" style="color:var(--accent)">11/19 滚动 30 题</a></p>
+
+<h2>和真实考试差在哪</h2>
+<p>官方说明来自 <a href="https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html" style="color:var(--accent)">CLF-C02 考试指南</a> 和 <a href="https://aws.amazon.com/certification/policies/after-testing/" style="color:var(--accent)">考后政策</a>：65 题、90 分钟；其中 50 题计分、15 题不计分且不作标记；题型包括单选和多选，多选会标明要选几个；成绩是 100–1000 的量表分，及格 700，换算公式不公开；四个域按计分题加权，不必每个域都单独及格。未答的计分题按错计，猜错没有额外扣分。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>项目</th><th>真实考试</th><th>今晚这套</th><th>差距</th></tr></thead>
+<tbody>
+<tr><td>题量</td><td>65 题（50 计分 + 15 不计分且不作标记）</td><td>65 题全部计分</td><td>无法知道真考哪 15 题不计分，52/65 不能换算成 700 分</td></tr>
+<tr><td>题型</td><td>单选 + 多选，并标明要选几个</td><td>含多选，且标明数量</td><td>不能复刻官方原题和量表难度</td></tr>
+<tr><td>计分</td><td>量表分 100–1000，及格 700，换算公式不公开</td><td>等权练习分</td><td>只能用来查漏洞，不能报一个官方分。预测官方分数的参考价值是 0%</td></tr>
+<tr><td>领域比重</td><td>四个域按计分题加权</td><td>非官方组卷，偏 D3（D3 28 / D2 18 / D1 10 / D4 9）</td><td>这是本套题的构成，不能当成官方权重</td></tr>
+<tr><td>可回看</td><td>提交前可以返回、标记和改答案</td><td>练习中途也可以回头看题</td><td>这一条对齐</td></tr>
+</tbody>
+</table></div>
+
+<h2>11/22 加练（7/8）</h2>
+<p>8 题里只错 1 题，与 11/21 模拟 Q7 是同一回潮：</p>
+<div class="card"><div><span class="qnum">加练 Q5</span> 你选 B SCP，正解 A 先给根用户开 MFA</div><p>新账户或根用户的第一道控制，是给根用户开启 MFA。</p><p>SCP 需要 Organizations，本身不授予访问权限，也不是根用户的第一步。</p></div>
+
+<h2>模拟错的 13 题</h2>
+<div class="card"><div><span class="qnum">Q5</span> 你选 A，正解 B</div><p>私有子网要出站下载补丁、又不接受互联网主动连入，应使用 NAT Gateway。</p><p>只在私有子网上挂互联网网关不够。</p></div>
+<div class="card"><div><span class="qnum">Q6</span> 你选 C，正解 D</div><p>安全组是有状态的，作用在弹性网卡上，只支持允许规则。</p><p>无状态、作用在子网、同时支持和拒绝的，是网络 ACL。</p></div>
+<div class="card"><div><span class="qnum">Q7</span> 你选 B+C，正解 A+C</div><p>静态内容做全球分发，应是 S3 + CloudFront。多选是全对才计分。</p><p>配了 RDS Multi-AZ，整题算错。Multi-AZ 保的是数据库容灾，不是把海报送到世界各地。</p></div>
+<div class="card"><div><span class="qnum">Q9</span> 你选 B Inspector，正解 A GuardDuty</div><p>持续分析 CloudTrail、VPC 流日志和 DNS 做威胁检测，是 GuardDuty。</p><p>Inspector 是漏洞评估；Macie 是在 S3 里找敏感数据；Shield 是抗 DDoS。</p></div>
+<div class="card"><div><span class="qnum">Q14</span> 你选 B+D，正解 A+D</div><p>根用户应立刻开 MFA，日常运维改用 IAM。</p><p>不要把根访问密钥嵌进应用，也不要关掉 CloudTrail。</p></div>
+<div class="card"><div><span class="qnum">Q19</span> 你选 D CloudFront 访问日志，正解 B CloudTrail</div><p>查谁调用了删除存储桶、终止实例等 API，应使用 CloudTrail。</p><p>CloudWatch 管指标和告警；CloudFront 访问日志不是控制面 API 审计。</p></div>
+<div class="card"><div><span class="qnum">Q28</span> 你选 B CloudFront，正解 A SQS</div><p>削峰、把重活先排队再处理，应使用 SQS。</p><p>CloudFront 是内容缓存，不是解耦队列。</p></div>
+<div class="card"><div><span class="qnum">Q31</span> 你选 C 把 S3 换成 EBS，正解 A CloudFront</div><p>全球静态内容要降延迟，应上 CloudFront。</p><p>静态全球缓存不是数据库 Multi-AZ，也不是把 S3 换成 EBS。11/21 模拟 Q41 选的是 Multi-AZ，同一点换了诱饵。</p></div>
+<div class="card"><div><span class="qnum">Q42</span> 你选 A S3 Standard，正解 D S3 Glacier Deep Archive</div><p>七年几乎不读、可接受数小时取回、要单价尽量低，应是 S3 Glacier Deep Archive。</p><p>S3 Standard 是频繁访问的热数据，不是这一档。</p></div>
+<div class="card"><div><span class="qnum">Q47</span> 你选 B Rekognition，正解 D Trusted Advisor</div><p>成本、安全、性能、容错、服务配额的一站式检查，是 Trusted Advisor。</p><p>Rekognition 是识图和视频分析，不管账户健康检查。</p></div>
+<div class="card"><div><span class="qnum">Q51</span> 你选 B SageMaker，正解 A Elastic Beanstalk</div><p>上传代码后，由 AWS 处理容量、负载均衡、扩展和健康检查，还能看到底层资源，是 Elastic Beanstalk。</p><p>SageMaker 是机器学习平台，不是普通应用的代管运行环境。</p></div>
+<div class="card"><div><span class="qnum">Q56</span> 你选 B Inspector，正解 A Macie</div><p>自动发现 S3 里的身份证号等敏感数据，是 Macie。</p><p>和 Q9 一样，又选成了 Inspector。Inspector 做的是漏洞评估。</p></div>
+<div class="card"><div><span class="qnum">Q57</span> 你选 D RDS Multi-AZ，正解 C Global Accelerator</div><p>全球 TCP/UDP、走 AWS 全球网络就近进入、使用静态任播 IP，应是 Global Accelerator。</p><p>CloudFront 做内容缓存；RDS Multi-AZ 是数据库故障转移。不适合只靠静态缓存的场景，也不是给数据库开多可用区。</p></div>
+
+<h2>反复出错的点，以及对应情境图</h2>
+<div class="scenario"><div class="cap">根用户先开 MFA，日常用 IAM · 回潮。加练 Q5 又选成 SCP（接 11/21 模拟 Q7）；模拟 Q14 把根访问密钥嵌进了应用。SCP 需要 Organizations，不授予访问权限，也不是第一步。不要嵌入根密钥，也不要关 CloudTrail。</div><img src="img/scenarios/35-sg-mfa-scp.jpg" alt="安全组管流量，MFA 管登录，SCP 从组织层限制服务"/><img src="img/scenarios/27-iam-policy-sts-root.jpg" alt="根用户要开 MFA，日常运维用 IAM，不要把根用户当日常账号" style="margin-top:0.8rem"/></div>
+<div class="scenario"><div class="cap">CloudFront ≠ Multi-AZ ≠ EBS · 回潮。模拟 Q7 多选把 S3 换成了 RDS Multi-AZ；Q31 把 S3 换成了 EBS。11/21 模拟 Q41 选的是 Multi-AZ。全球静态内容用 S3 + CloudFront，不是数据库容灾，也不是块盘。</div><img src="img/scenarios/37-cloudfront-vs-multiaz.jpg" alt="全球就近分发不是数据库容灾"/></div>
+<div class="scenario"><div class="cap">CloudTrail ≠ CloudFront 访问日志 · 回潮。模拟 Q19 查谁调用了 DeleteBucket、TerminateInstances，选成了 CloudFront 访问日志。看指标和告警用 CloudWatch；查控制面 API 用 CloudTrail。CloudFront 访问日志不是控制面 API 审计。</div><img src="img/scenarios/19-cloudwatch-cloudtrail.jpg" alt="看指标和告警用 CloudWatch，查谁做了什么用 CloudTrail"/></div>
+<div class="scenario"><div class="cap">削峰解耦用 SQS，不是 CloudFront · 回潮。模拟 Q28 把排队削峰选成了 CloudFront。先入队再处理用 SQS；CloudFront 是内容缓存。</div><img src="img/scenarios/14-sqs-sns.jpg" alt="先存再取用 SQS，一次发布扇出给多人用 SNS"/></div>
+<div class="scenario"><div class="cap">私有出站用 NAT Gateway · 回潮。模拟 Q5 只给私有子网挂了互联网网关。要出站下载补丁、又不接受互联网主动连入，用 NAT Gateway；只挂 IGW 不够。</div><img src="img/scenarios/10-nat-igw.jpg" alt="私有子网只出不进用 NAT 网关，公有子网双向进出用 Internet Gateway"/></div>
+<div class="scenario"><div class="cap">安全组 ↔ 网络 ACL · 新错。模拟 Q6 以为安全组也支持和拒绝。安全组是有状态的，作用在弹性网卡上，只允许；网络 ACL 无状态，作用在子网，允许和拒绝都可以写。</div><img src="img/scenarios/38-sg-vs-nacl.jpg" alt="安全组有状态、作用在网卡、只允许；网络 ACL 无状态、作用在子网、允许和拒绝"/></div>
+<div class="scenario"><div class="cap">GuardDuty ↔ Inspector ↔ Macie · 新错。模拟 Q9 把威胁检测选成 Inspector，Q56 把 S3 里找身份证号也选成 Inspector。持续分析日志做威胁检测是 GuardDuty；在 S3 里发现敏感数据是 Macie；Inspector 是漏洞评估；Shield 抗 DDoS。</div><img src="img/scenarios/39-guardduty-inspector-macie.jpg" alt="威胁检测用 GuardDuty，漏洞评估用 Inspector，S3 敏感数据用 Macie"/></div>
+<div class="scenario"><div class="cap">S3 Glacier Deep Archive · 新错。模拟 Q42 七年几乎不读、可接受数小时取回、要单价尽量低，选成了 S3 Standard。这一档是 Glacier Deep Archive。</div><img src="img/scenarios/40-s3-storage-classes.jpg" alt="七年几乎不读、可接受数小时取回，选 S3 Glacier Deep Archive，不是 S3 Standard"/></div>
+<div class="scenario"><div class="cap">Trusted Advisor ≠ Rekognition · 新错。模拟 Q47 把账户的成本、安全、性能、容错、服务配额检查选成了 Rekognition。一站式检查是 Trusted Advisor；Rekognition 是识图。</div><img src="img/scenarios/41-trusted-advisor-rekognition.jpg" alt="五类账户检查是 Trusted Advisor，不是识图的 Rekognition"/></div>
+<div class="scenario"><div class="cap">Elastic Beanstalk ≠ SageMaker · 新错。模拟 Q51 上传代码后由 AWS 处理容量、负载均衡、扩展和健康检查，还看得到底层资源，选成了 SageMaker。这是 Elastic Beanstalk；SageMaker 是机器学习平台。</div><img src="img/scenarios/42-beanstalk-sagemaker.jpg" alt="上传代码代管运行环境是 Elastic Beanstalk，不是 SageMaker"/></div>
+<div class="scenario"><div class="cap">Global Accelerator ≠ CloudFront ≠ RDS Multi-AZ · 新错。模拟 Q57 全球 TCP/UDP、静态任播 IP、走 AWS 全球网络就近进入，选成了 RDS Multi-AZ。应是 Global Accelerator。CloudFront 做内容缓存；Multi-AZ 是数据库故障转移。Multi-AZ 今晚再次成为错选项（Q7、Q57）。</div><img src="img/scenarios/43-global-accelerator.jpg" alt="全球 TCP/UDP 和静态任播 IP 用 Global Accelerator，不是内容缓存，也不是数据库容灾"/></div>
+
+<h2>接下来优先盯这几组</h2>
+<div class="row"><div class="t">根用户 MFA ↔ SCP ↔ 根密钥</div><div class="d">加练 Q5 和模拟 Q14 回潮，接 11/21 模拟 Q7。第一步是给根用户开 MFA；日常用 IAM；不要把根密钥嵌进应用。SCP 不是第一步。</div></div>
+<div class="row"><div class="t">CloudFront 不是万能解</div><div class="d">Q7、Q19、Q28、Q31。它只做内容缓存和就近分发，不是 Multi-AZ，不是 EBS，不是 API 审计，也不是削峰队列。</div></div>
+<div class="row"><div class="t">GuardDuty ↔ Inspector ↔ Macie</div><div class="d">Q9、Q56 都选成了 Inspector。威胁检测是 GuardDuty；S3 里找敏感数据是 Macie；Inspector 是漏洞评估。</div></div>
+<div class="row"><div class="t">Multi-AZ 错选项</div><div class="d">Q7、Q57 又选了它。数据库故障转移解决不了全球分发，也替代不了 Global Accelerator。</div></div>
+<div class="row"><div class="t">安全组 ↔ 网络 ACL</div><div class="d">Q6。安全组有状态、在网卡上、只允许；网络 ACL 无状态、在子网、允许和拒绝。</div></div>
+<div class="row"><div class="t">NAT Gateway</div><div class="d">Q5。私有子网要出站、不接受主动连入，用 NAT Gateway，只挂 IGW 不够。</div></div>
+<div class="row"><div class="t">Glacier Deep Archive</div><div class="d">Q42。七年几乎不读、可等数小时、要单价尽量低，不是 S3 Standard。</div></div>
+<div class="row"><div class="t">Trusted Advisor ≠ Rekognition</div><div class="d">Q47。五类检查是 Trusted Advisor，识图是 Rekognition。</div></div>
+<div class="row"><div class="t">Elastic Beanstalk ≠ SageMaker</div><div class="d">Q51。上传代码代管容量和健康检查是 Elastic Beanstalk，不是机器学习平台。</div></div>
+<div class="row"><div class="t">Global Accelerator</div><div class="d">Q57。全球 TCP/UDP、静态任播 IP、走 AWS 骨干就近进入，不是缓存，也不是库容灾。</div></div>
+
+<h2>今晚稳住的点</h2>
+<p>第 58–65 题全部选对：把无差别的重活交给托管服务、SNS 发布订阅、费用异常检测、EC2 责任共担里客户管客户操作系统和 IAM、约 80 TB 用 Snowball、EFS 多可用区 NFS、Well-Architected 的可持续性、CloudWatch 与 CloudTrail 的分工。收尾是稳的，隔几天再抽查，防回潮。</p>
+
+</main>
+<footer class="site-foot">
+  CLF-C02 备考专页。页面可直接在手机或电脑里翻阅。
+  <a href="pdfs.html">下载 PDF</a>
+  · <a href="/footprint/">游戏足迹</a>
+  · <a href="/">返回首页</a>
+</footer>
+</body>
+</html>

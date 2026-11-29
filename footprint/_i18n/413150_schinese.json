@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "appid": 413150,
+    "language": "schinese",
+    "count": 49,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "a0",
+      "name": "新手",
+      "description": "赚取15,000g",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "1",
+      "name": "牛仔",
+      "description": "赚取50,000g",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "2",
+      "name": "农场主",
+      "description": "赚取250,000g",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "3",
+      "name": "百万富翁",
+      "description": "赚取1,000,000g",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "4",
+      "name": "千万富翁",
+      "description": "赚取10,000,000g",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "5",
+      "name": "全套收集",
+      "description": "完成博物馆收集。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "6",
+      "name": "新朋友",
+      "description": "与某人达到了5颗心的等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "7",
+      "name": "最好的朋友",
+      "description": "与某人达到了10颗心的等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "9",
+      "name": "深受喜爱的农夫",
+      "description": "与8个人达到了10颗心的等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "11",
+      "name": "拉帮结派",
+      "description": "与4个人达到了5颗心的等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "12",
+      "name": "网络交友",
+      "description": "与10个人达到了5颗心的等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "13",
+      "name": "万人迷",
+      "description": "与20个人达到了5颗心的等级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "15",
+      "name": "厨子",
+      "description": "做出10道不同的料理。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "16",
+      "name": "副主厨师",
+      "description": "做出25道不同的料理。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "17",
+      "name": "美食大厨",
+      "description": "烹饪每种配方",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "18",
+      "name": "节节高升",
+      "description": "升级你的房屋。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "19",
+      "name": "富裕生活",
+      "description": "将房屋升级至最大号。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "20",
+      "name": "自己动手",
+      "description": "制作15个不同的物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "21",
+      "name": "工匠",
+      "description": "制作30个不同的物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "22",
+      "name": "制造大师",
+      "description": "制造每种物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "24",
+      "name": "渔夫",
+      "description": "抓住10种不同的鱼。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "25",
+      "name": "老海员",
+      "description": "抓住24种不同的鱼。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "26",
+      "name": "垂钓大师",
+      "description": "抓住各种不同的鱼。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "27",
+      "name": "捕鱼大师",
+      "description": "抓住100种不同的鱼。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "28",
+      "name": "无主宝藏",
+      "description": "向博物馆捐赠40种不同的物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "29",
+      "name": "听差",
+      "description": "完成10个“需要帮助”任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "30",
+      "name": "帮了大忙",
+      "description": "完成40个“需要帮助”任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "31",
+      "name": "混合栽培",
+      "description": "运送15 份每种作物。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "32",
+      "name": "单一栽培",
+      "description": "运送300 份一种作物。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "34",
+      "name": "全部货物",
+      "description": "寄出每一种物品。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_PrairieKing",
+      "name": "草原之王",
+      "description": "完成“草原之王的任务”。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_TheBottom",
+      "name": "底部",
+      "description": "到达矿井的最底层。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_LocalLegend",
+      "name": "当地传奇",
+      "description": "修复星露谷的社区中心。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_Joja",
+      "name": "Joja公司年度会员",
+      "description": "成为Joja公司的会员并购买所有社区发展福利",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_Stardrop",
+      "name": "星之果实的神秘",
+      "description": "找到所有星之果实。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_FectorsChallenge",
+      "name": "因子挑战",
+      "description": "一命通关'草原大王的旅行'。",
+      "hidden": true,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_FullHouse",
+      "name": "浪漫满屋",
+      "description": "结婚并养育2个孩子。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_SingularTalent",
+      "name": "非凡天赋",
+      "description": "技能到达10级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_MasterOfTheFiveWays",
+      "name": "5种技能大师",
+      "description": "每种技能都达到10级。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "Achievement_KeeperOfTheMysticRings",
+      "name": "城镇守护者",
+      "description": "完成冒险公会猎人会长的全部任务。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "35",
+      "name": "博览群书",
+      "description": "读完所有的书。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "36",
+      "name": "意犹未尽",
+      "description": "看一部电影。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "37",
+      "name": "冠军",
+      "description": "在星露谷集市的比赛中获得第一名。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "38",
+      "name": "难忘的汤",
+      "description": "让州长高兴。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "39",
+      "name": "热心邻居",
+      "description": "帮助森林里的邻居朋友组建家庭。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "41",
+      "name": "深处的危险",
+      "description": "到达“危险”矿井的底层。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "42",
+      "name": "无限力量",
+      "description": "获得最强大的武器。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "44",
+      "name": "完美",
+      "description": "到达山顶。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "40",
+      "name": "遥远的海岸",
+      "description": "到达姜岛。",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}

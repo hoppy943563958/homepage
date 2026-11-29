@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "appid": 447040,
+    "language": "schinese",
+    "count": 55,
+    "groups": 1
+  },
+  "achievements": [
+    {
+      "api_name": "WatchDogs2_Ach_1",
+      "name": "我是谁",
+      "description": "从布鲁姆服务器抹除你的旧身份",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_2",
+      "name": "把你他妈的裤子穿上",
+      "description": "在派对狂欢后购买几件裤子",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_3",
+      "name": "恐吓者",
+      "description": "从 3D 打印机购买一把双手武器",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_4",
+      "name": "潮流上身",
+      "description": "购买鳄鱼脚靠北国度鞋子",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_5",
+      "name": "DedSec-A-Roni",
+      "description": "搭乘电缆车",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_6",
+      "name": "只有上帝可以批判我",
+      "description": "从奴歌的贩卖机购买一件 T 恤",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_7",
+      "name": "狗狗乐园",
+      "description": "抚摸 10 只狗",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_8",
+      "name": "乱入好好玩",
+      "description": "自拍时被他人乱入镜头",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_9",
+      "name": "难忘的驾驶回忆",
+      "description": "驾驶一辆独特的载具",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_10",
+      "name": "我行我素",
+      "description": "劫持一艘船",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_11",
+      "name": "代步工具",
+      "description": "劫持一辆公交车",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_12",
+      "name": "研究员",
+      "description": "收集所有藏在游戏世界中的重要数据",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_13",
+      "name": "犯罪高手",
+      "description": "从 5 星通缉中逃脱",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_14",
+      "name": "微旅行！",
+      "description": "在城市中驾驶伊雷克汽车的梅伦格达 4 公里",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_15",
+      "name": "偷偷打你",
+      "description": "匿踪击倒 30 名敌人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_16",
+      "name": "飞跃羚羊",
+      "description": "在驾驶车辆时达成 140 公尺的长距离跳跃",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_17",
+      "name": "水上新体验",
+      "description": "进行一场帆船竞赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_18",
+      "name": "机器人偶",
+      "description": "黑入一名机器人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_19",
+      "name": "功到自然成",
+      "description": "搭上车辆并连续做出三次飞车跳跃",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_20",
+      "name": "“呕”发事件",
+      "description": "拍下一张某人正在呕吐的照片",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_21",
+      "name": "让我来开",
+      "description": "从车顶黑入车辆并移动达 200 公尺",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_22",
+      "name": "帮派之一",
+      "description": "完成 5 次 DedSec 事件",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_23",
+      "name": "天生杀手",
+      "description": "在赏金猎人模式中解决 1 名猎人",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_24",
+      "name": "拜托马可仕，别伤了他们",
+      "description": "在赏金猎人中成功解决 5 名逃犯",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_25",
+      "name": "携手合作",
+      "description": "成功完成一次在线多人合作行动",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_26",
+      "name": "喂食狂欢",
+      "description": "对位于海特－艾许伯里地区，装扮成甜甜圈的人使用“报警”的黑入能力",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_27",
+      "name": "当个菜鸟",
+      "description": "成功入侵另一名黑客",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_28",
+      "name": "业余摄影师",
+      "description": "拍摄 25 张侦察姬景点的照片",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_29",
+      "name": "一人车队",
+      "description": "在汽车经销店购买 25 辆车",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_30",
+      "name": "改良我的电动卡丁车",
+      "description": "取得所有电动卡丁车的升级",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_31",
+      "name": "程序逍遥游",
+      "description": "购买所有 App 商店里的 App",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_32",
+      "name": "遨游四方",
+      "description": "参加一场无人机竞赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_33",
+      "name": "绝不停止",
+      "description": "参加一场摩托车竞赛",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_34",
+      "name": "狡猾的狐狸",
+      "description": "完成行动：暗影",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_35",
+      "name": "加入高空炒饭俱乐部",
+      "description": "完成行动：黑入世界",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_36",
+      "name": "收拾残局",
+      "description": "完成行动：镜中世界",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_37",
+      "name": "宝贝，你的钱在我这",
+      "description": "完成行动：无利可图",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_38",
+      "name": "驾驭骑士",
+      "description": "完成行动：网络车神",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_39",
+      "name": "没有地方像 HAUM 一样",
+      "description": "完成行动：甜蜜的家庭",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_41",
+      "name": "告密者",
+      "description": "完成行动：铩羽奴歌",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_42",
+      "name": "奉公守法",
+      "description": "完成行动：情况紧急",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_43",
+      "name": "催眠",
+      "description": "完成行动：尽收眼底",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_44",
+      "name": "老派正义",
+      "description": "完成行动：以眼还眼",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_45",
+      "name": "大搞破坏",
+      "description": "完成行动：黑客战争",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_46",
+      "name": "每一句话都很重要",
+      "description": "完成行动：控制盲从者",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_47",
+      "name": "小小蜘蛛",
+      "description": "完成行动：机器人大战",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_48",
+      "name": "你上贼船啦！",
+      "description": "完成行动：上海风云",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_49",
+      "name": "再“揭”再厉",
+      "description": "完成行动：黑入 Ubisoft",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_50",
+      "name": "黑入世界",
+      "description": "启动世纪之骇",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_51",
+      "name": "不是送比萨的",
+      "description": "完成行动：不好的药",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_52",
+      "name": "你的生命评价",
+      "description": "完成行动：自动操控",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_53",
+      "name": "奈米般的胜利",
+      "description": "完成行动：刻薄的进展",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_54",
+      "name": "获取奖赏",
+      "description": "完成行动：脱身",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_55",
+      "name": "升得真快",
+      "description": "完成行动：莫斯科布局",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    },
+    {
+      "api_name": "WatchDogs2_Ach_56",
+      "name": "最终决战",
+      "description": "在决斗模式中获得最多连胜奖励",
+      "hidden": false,
+      "group_id": 0,
+      "group_name": ""
+    }
+  ]
+}
